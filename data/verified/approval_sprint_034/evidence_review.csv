@@ -1,0 +1,830 @@
+record_id,entity_type,entity_id,field_name,candidate_value,source_id,source_locator,evidence_summary,assessment,checked_at,issue_note
+B49W1E0001,Person,P000593,name,生原 秀将,B49W1S0001,基本情報 > 選手名：生原秀将,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0002,Person,P000593,birth_date,1994-05-24,B49W1S0002,基礎情報 > 生年月日：1994年5月24日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「生原秀将」（版ID 111561787）
+B49W1E0003,Person,P000594,name,大塚 勇人,B49W1S0003,基本情報 > 選手名：大塚勇人,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0004,Person,P000594,birth_date,1990-04-03,B49W1S0004,基礎情報 > 生年月日：1990年4月3日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚勇人」（版ID 110519564）
+B49W1E0005,Person,P000595,name,谷 直樹,B49W1S0005,基本情報 > 選手名：谷直樹,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0006,Person,P000595,birth_date,1988-07-03,B49W1S0006,基礎情報 > 生年月日：1988年7月3日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「谷直樹」（版ID 110951937）
+B49W1E0007,Person,P000596,name,西村 文男,B49W1S0007,基本情報 > 選手名：西村文男,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0008,Person,P000596,birth_date,1986-09-24,B49W1S0008,基礎情報 > 生年月日：1986年9月24日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）
+B49W1E0009,Person,P000597,name,菅野 翔太,B49W1S0009,基本情報 > 選手名：菅野翔太,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0010,Person,P000597,birth_date,1992-01-12,B49W1S0010,基礎情報 > 生年月日：1992年1月12日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菅野翔太」（版ID 109499859）
+B49W1E0011,Person,P000598,name,橋本 尚明,B49W1S0011,基本情報 > 選手名：橋本尚明,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0012,Person,P000598,birth_date,1992-09-21,B49W1S0012,基礎情報 > 生年月日：1992年9月21日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「橋本尚明」（版ID 111667536）
+B49W1E0013,Person,P000599,name,菊地 祥平,B49W1S0013,基本情報 > 選手名：菊地祥平,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0014,Person,P000599,birth_date,1984-08-27,B49W1S0014,基礎情報 > 生年月日：1984年8月27日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菊地祥平」（版ID 111513584）
+B49W1E0015,Person,P000600,name,石井 峻平,B49W1S0015,基本情報 > 選手名：石井峻平,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0016,Person,P000600,birth_date,1995-07-13,B49W1S0016,基礎情報 > 生年月日：1995年7月13日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「石井峻平」（版ID 109772600）
+B49W1E0017,Person,P000601,name,大塚 裕土,B49W1S0017,基本情報 > 選手名：大塚裕土,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0018,Person,P000601,birth_date,1987-08-23,B49W1S0018,基礎情報 > 生年月日：1987年8月23日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚裕土」（版ID 111432120）
+B49W1E0019,Person,P000602,name,狩俣 昌也,B49W1S0019,基本情報 > 選手名：狩俣昌也,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0020,Person,P000602,birth_date,1988-04-28,B49W1S0020,基礎情報 > 生年月日：1988年4月28日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「狩俣昌也」（版ID 111511500）
+B49W1E0021,Person,P000603,name,山下 泰弘,B49W1S0021,基本情報 > 選手名：山下泰弘,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0022,Person,P000603,birth_date,1986-05-19,B49W1S0022,基礎情報 > 生年月日：1986年5月19日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山下泰弘」（版ID 111565264）
+B49W1E0023,Person,P000604,name,菊池 真人,B49W1S0023,基本情報 > 選手名：菊池真人,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0024,Person,P000604,birth_date,1989-06-18,B49W1S0024,基礎情報 > 生年月日：1989年6月18日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菊池真人」（版ID 106272402）
+B49W1E0025,Person,P000605,name,太田 敦也,B49W1S0025,基本情報 > 選手名：太田敦也,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0026,Person,P000605,birth_date,1984-06-04,B49W1S0026,基礎情報 > 生年月日：1984年6月4日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「太田敦也」（版ID 111513834）
+B49W1E0027,Person,P000606,name,柏木 真介,B49W1S0027,基本情報 > 選手名：柏木真介,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0028,Person,P000606,birth_date,1981-12-22,B49W1S0028,基礎情報 > 生年月日：1981年12月22日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「柏木真介」（版ID 111572518）
+B49W1E0029,Person,P000607,name,山本 柊輔,B49W1S0029,基本情報 > 選手名：山本柊輔,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0030,Person,P000607,birth_date,1993-11-04,B49W1S0030,基礎情報 > 生年月日：1993年11月4日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山本柊輔」（版ID 105262011）
+B49W1E0031,Person,P000608,name,満原 優樹,B49W1S0031,基本情報 > 選手名：満原優樹,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0032,Person,P000608,birth_date,1989-12-27,B49W1S0032,基礎情報 > 生年月日：1989年12月27日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「満原優樹」（版ID 108407700）
+B49W1E0033,Person,P000609,name,中務 敏宏,B49W1S0033,基本情報 > 選手名：中務敏宏,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0034,Person,P000609,birth_date,1986-04-18,B49W1S0034,基礎情報 > 生年月日：1986年4月18日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中務敏宏」（版ID 111561724）
+B49W1E0035,Person,P000610,name,中西 良太,B49W1S0035,基本情報 > 選手名：中西良太,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0036,Person,P000610,birth_date,1988-12-24,B49W1S0036,基礎情報 > 生年月日：1988年12月24日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）
+B49W1E0037,Person,P000611,name,アイラ・ブラウン,B49W1S0037,基本情報 > 選手名：アイラ・ブラウン,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0038,Person,P000611,birth_date,1982-08-03,B49W1S0038,基礎情報 > 生年月日：1982年8月3日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）
+B49W1E0039,Person,P000612,name,下山 大地,B49W1S0039,基本情報 > 選手名：下山大地,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0040,Person,P000612,birth_date,1989-08-08,B49W1S0040,基礎情報 > 生年月日：1989年8月8日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「下山大地」（版ID 107470331）
+B49W1E0041,Person,P000613,name,伊藤 駿,B49W1S0041,基本情報 > 選手名：伊藤駿,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0042,Person,P000613,birth_date,1990-02-14,B49W1S0042,基礎情報 > 生年月日：1990年2月14日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「伊藤駿」（版ID 111540592）
+B49W1E0043,Person,P000614,name,藤高 宗一郎,B49W1S0043,基本情報 > 選手名：藤髙宗一郎,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0044,Person,P000614,birth_date,1991-10-11,B49W1S0044,基礎情報 > 生年月日：1991年10月11日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）
+B49W1E0045,Person,P000615,name,池田 雄一,B49W1S0045,基本情報 > 選手名：池田雄一,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0046,Person,P000615,birth_date,1983-07-13,B49W1S0046,基礎情報 > 生年月日：1983年7月13日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）
+B49W1E0047,Person,P000616,name,柳川 龍之介,B49W1S0047,基本情報 > 選手名：柳川龍之介,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0048,Person,P000616,birth_date,1991-06-11,B49W1S0048,基礎情報 > 生年月日：1991年6月11日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「柳川龍之介」（版ID 111541647）
+B49W1E0049,Person,P000617,name,桜井 良太,B49W1S0049,基本情報 > 選手名：桜井良太,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0050,Person,P000617,birth_date,1983-03-13,B49W1S0050,基礎情報 > 生年月日：1983年3月13日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「桜井良太」（版ID 111796334）
+B49W1E0051,Person,P000618,name,田中 成也,B49W1S0051,基本情報 > 選手名：田中成也,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0052,Person,P000618,birth_date,1991-08-24,B49W1S0052,基礎情報 > 生年月日：1991年8月24日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「田中成也」（版ID 111565345）
+B49W1E0053,Person,P000619,name,坂田 央,B49W1S0053,基本情報 > 選手名：坂田央,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0054,Person,P000619,birth_date,1991-09-18,B49W1S0054,基礎情報 > 生年月日：1991年9月18日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂田央」（版ID 111513896）
+B49W1E0055,Person,P000620,name,松崎 賢人,B49W1S0055,基本情報 > 選手名：松崎賢人,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0056,Person,P000620,birth_date,1988-05-17,B49W1S0056,基礎情報 > 生年月日：1988年5月17日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「松崎賢人」（版ID 109726621）
+B49W1E0057,Person,P000621,name,眞庭 城聖,B49W1S0057,基本情報 > 選手名：眞庭城聖,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0058,Person,P000621,birth_date,1986-05-27,B49W1S0058,基礎情報 > 生年月日：1986年5月27日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「眞庭城聖」（版ID 102457090）
+B49W1E0059,Person,P000622,name,鈴木 大,B49W1S0059,基本情報 > 選手名：鈴木大,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0060,Person,P000622,birth_date,1990-09-12,B49W1S0060,基礎情報 > 生年月日：1990年9月12日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）
+B49W1E0061,Person,P000623,name,綿貫 瞬,B49W1S0061,基本情報 > 選手名：綿貫瞬,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0062,Person,P000623,birth_date,1987-11-02,B49W1S0062,基礎情報 > 生年月日：1987年11月2日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「綿貫瞬」（版ID 104276198）
+B49W1E0063,Person,P000624,name,根来 新之助,B49W1S0063,基本情報 > 選手名：根來新之助,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0064,Person,P000624,birth_date,1987-08-19,B49W1S0064,基礎情報 > 生年月日：1987年8月19日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「根來新之助」（版ID 110112896）
+B49W1E0065,Person,P000625,name,二ノ宮 康平,B49W1S0065,基本情報 > 選手名：二ノ宮康平,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0066,Person,P000625,birth_date,1988-08-01,B49W1S0066,基礎情報 > 生年月日：1988年8月1日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「二ノ宮康平」（版ID 111561424）
+B49W1E0067,Person,P000626,name,福田 真生,B49W1S0067,基本情報 > 選手名：福田真生,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0068,Person,P000626,birth_date,1989-07-26,B49W1S0068,基礎情報 > 生年月日：1989年7月26日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「福田真生」（版ID 111540608）
+B49W1E0069,Person,P000627,name,仁平 拓海,B49W1S0069,基本情報 > 選手名：仁平拓海,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0070,Person,P000627,birth_date,1994-06-20,B49W1S0070,基礎情報 > 生年月日：1994年6月20日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「仁平拓海」（版ID 111514020）
+B49W1E0071,Person,P000628,name,武藤 修平,B49W1S0071,基本情報 > 選手名：武藤修平,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0072,Person,P000628,birth_date,1991-12-27,B49W1S0072,基礎情報 > 生年月日：1991年12月27日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「武藤修平」（版ID 111562008）
+B49W1E0073,Person,P000629,name,坂井 レオ,B49W1S0073,基本情報 > 選手名：坂井レオ,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0074,Person,P000629,birth_date,1993-08-29,B49W1S0074,基礎情報 > 生年月日：1993年8月29日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂井レオ」（版ID 111273176）
+B49W1E0075,Person,P000630,name,西山 達哉,B49W1S0075,基本情報 > 選手名：西山達哉,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0076,Person,P000630,birth_date,1988-07-20,B49W1S0076,基礎情報 > 生年月日：1988年7月20日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西山達哉」（版ID 106495051）
+B49W1E0077,Person,P000631,name,村越 圭佑,B49W1S0077,基本情報 > 選手名：村越圭佑,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0078,Person,P000631,birth_date,1994-03-16,B49W1S0078,基礎情報 > 生年月日：1994年3月16日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「村越圭佑」（版ID 109788989）
+B49W1E0079,Person,P000632,name,ナナー ダニエル弾,B49W1S0079,基本情報 > 選手名：ナナーダニエル弾,公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
+B49W1E0080,Person,P000632,birth_date,1997-06-02,B49W1S0080,基礎情報 > 生年月日：1997年6月2日,Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）
+B49W1E0081,Career,C003198,organization_id,ORG000047,B49W1S0001,クラブ所属履歴 > 「2016-17 栃木」〜「2017-18 栃木」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 703に対応）,SUPPORTED,2026-12-01,
+B49W1E0082,Career,C003198,role,Player,B49W1S0001,クラブ所属履歴 > 「2016-17 栃木」〜「2017-18 栃木」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0083,Career,C003198,start,2016,B49W1S0001,クラブ所属履歴 > 「2016-17 栃木」〜「2017-18 栃木」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 703に対応）,SUPPORTED,2026-12-01,
+B49W1E0084,Career,C003198,end,2018,B49W1S0001,クラブ所属履歴 > 「2016-17 栃木」〜「2017-18 栃木」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 703に対応）,SUPPORTED,2026-12-01,
+B49W1E0085,Career,C003199,organization_id,ORG000130,B49W1S0001,クラブ所属履歴 > 「2018-19 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0086,Career,C003199,role,Player,B49W1S0001,クラブ所属履歴 > 「2018-19 三河」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0087,Career,C003199,start,2018,B49W1S0001,クラブ所属履歴 > 「2018-19 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0088,Career,C003199,end,2019,B49W1S0001,クラブ所属履歴 > 「2018-19 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0089,Career,C003200,organization_id,ORG000055,B49W1S0001,クラブ所属履歴 > 「2019-20 横浜」〜「2021-22 横浜BC」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0090,Career,C003200,role,Player,B49W1S0001,クラブ所属履歴 > 「2019-20 横浜」〜「2021-22 横浜BC」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0091,Career,C003200,start,2019,B49W1S0001,クラブ所属履歴 > 「2019-20 横浜」〜「2021-22 横浜BC」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0092,Career,C003200,end,2022,B49W1S0001,クラブ所属履歴 > 「2019-20 横浜」〜「2021-22 横浜BC」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0093,Career,C003201,organization_id,ORG000150,B49W1S0001,クラブ所属履歴 > 「2022-23 信州」〜「2025-26 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0094,Career,C003201,role,Player,B49W1S0001,クラブ所属履歴 > 「2022-23 信州」〜「2025-26 信州」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0095,Career,C003201,start,2022,B49W1S0001,クラブ所属履歴 > 「2022-23 信州」〜「2025-26 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0096,Career,C003201,end,2026,B49W1S0001,クラブ所属履歴 > 「2022-23 信州」〜「2025-26 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0097,Career,C003202,organization_id,ORG000743,B49W1S0002,基礎情報 > 高校：徳島市立高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「生原秀将」（版ID 111561787）
+B49W1E0098,Career,C003202,role,Player,B49W1S0002,基礎情報 > 高校：徳島市立高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「生原秀将」（版ID 111561787）
+B49W1E0099,Career,C003203,organization_id,ORG000166,B49W1S0002,基礎情報 > 大学：筑波大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「生原秀将」（版ID 111561787）
+B49W1E0100,Career,C003203,role,Player,B49W1S0002,基礎情報 > 大学：筑波大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「生原秀将」（版ID 111561787）
+B49W1E0101,Career,C003204,organization_id,ORG000180,B49W1S0003,クラブ所属履歴 > 「2016-17 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0102,Career,C003204,role,Player,B49W1S0003,クラブ所属履歴 > 「2016-17 FE名古屋」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0103,Career,C003204,start,2016,B49W1S0003,クラブ所属履歴 > 「2016-17 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0104,Career,C003204,end,2017,B49W1S0003,クラブ所属履歴 > 「2016-17 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0105,Career,C003205,organization_id,ORG000137,B49W1S0003,クラブ所属履歴 > 「2017-18 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0106,Career,C003205,role,Player,B49W1S0003,クラブ所属履歴 > 「2017-18 秋田」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0107,Career,C003205,start,2017,B49W1S0003,クラブ所属履歴 > 「2017-18 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0108,Career,C003205,end,2018,B49W1S0003,クラブ所属履歴 > 「2017-18 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0109,Career,C003206,organization_id,ORG000043,B49W1S0003,クラブ所属履歴 > 「2017-18 西宮」〜「2018-19 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0110,Career,C003206,role,Player,B49W1S0003,クラブ所属履歴 > 「2017-18 西宮」〜「2018-19 西宮」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0111,Career,C003206,start,2017,B49W1S0003,クラブ所属履歴 > 「2017-18 西宮」〜「2018-19 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0112,Career,C003206,end,2019,B49W1S0003,クラブ所属履歴 > 「2017-18 西宮」〜「2018-19 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0113,Career,C003207,organization_id,ORG000182,B49W1S0003,クラブ所属履歴 > 「2019-20 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0114,Career,C003207,role,Player,B49W1S0003,クラブ所属履歴 > 「2019-20 青森」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0115,Career,C003207,start,2019,B49W1S0003,クラブ所属履歴 > 「2019-20 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0116,Career,C003207,end,2020,B49W1S0003,クラブ所属履歴 > 「2019-20 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0117,Career,C003208,organization_id,ORG000171,B49W1S0003,クラブ所属履歴 > 「2020-21 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0118,Career,C003208,role,Player,B49W1S0003,クラブ所属履歴 > 「2020-21 奈良」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0119,Career,C003208,start,2020,B49W1S0003,クラブ所属履歴 > 「2020-21 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0120,Career,C003208,end,2021,B49W1S0003,クラブ所属履歴 > 「2020-21 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0121,Career,C003209,organization_id,ORG000040,B49W1S0003,クラブ所属履歴 > 「2021-22 福岡」〜「2022-23 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0122,Career,C003209,role,Player,B49W1S0003,クラブ所属履歴 > 「2021-22 福岡」〜「2022-23 福岡」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0123,Career,C003209,start,2021,B49W1S0003,クラブ所属履歴 > 「2021-22 福岡」〜「2022-23 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0124,Career,C003209,end,2023,B49W1S0003,クラブ所属履歴 > 「2021-22 福岡」〜「2022-23 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0125,Career,C003210,organization_id,ORG000227,B49W1S0003,クラブ所属履歴 > 「2023-24 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0126,Career,C003210,role,Player,B49W1S0003,クラブ所属履歴 > 「2023-24 静岡」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0127,Career,C003210,start,2023,B49W1S0003,クラブ所属履歴 > 「2023-24 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0128,Career,C003210,end,2024,B49W1S0003,クラブ所属履歴 > 「2023-24 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0129,Career,C003211,organization_id,ORG000171,B49W1S0003,クラブ所属履歴 > 「2024-25 奈良」〜「2025-26 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0130,Career,C003211,role,Player,B49W1S0003,クラブ所属履歴 > 「2024-25 奈良」〜「2025-26 奈良」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0131,Career,C003211,start,2024,B49W1S0003,クラブ所属履歴 > 「2024-25 奈良」〜「2025-26 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0132,Career,C003211,end,2026,B49W1S0003,クラブ所属履歴 > 「2024-25 奈良」〜「2025-26 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0133,Career,C003212,organization_id,ORG000127,B49W1S0004,基礎情報 > 高校：福岡大学附属大濠高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚勇人」（版ID 110519564）
+B49W1E0134,Career,C003212,role,Player,B49W1S0004,基礎情報 > 高校：福岡大学附属大濠高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚勇人」（版ID 110519564）
+B49W1E0135,Career,C003213,organization_id,ORG000136,B49W1S0004,基礎情報 > 大学：早稲田大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚勇人」（版ID 110519564）
+B49W1E0136,Career,C003213,role,Player,B49W1S0004,基礎情報 > 大学：早稲田大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚勇人」（版ID 110519564）
+B49W1E0137,Career,C003214,organization_id,ORG000043,B49W1S0005,クラブ所属履歴 > 「2016-17 西宮」〜「2025-26 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0138,Career,C003214,role,Player,B49W1S0005,クラブ所属履歴 > 「2016-17 西宮」〜「2025-26 神戸」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0139,Career,C003214,start,2016,B49W1S0005,クラブ所属履歴 > 「2016-17 西宮」〜「2025-26 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0140,Career,C003214,end,2026,B49W1S0005,クラブ所属履歴 > 「2016-17 西宮」〜「2025-26 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0141,Career,C003215,organization_id,ORG000744,B49W1S0006,基礎情報 > 高校：兵庫県立川西緑台高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「谷直樹」（版ID 110951937）
+B49W1E0142,Career,C003215,role,Player,B49W1S0006,基礎情報 > 高校：兵庫県立川西緑台高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「谷直樹」（版ID 110951937）
+B49W1E0143,Career,C003216,organization_id,ORG000745,B49W1S0006,基礎情報 > 大学：甲南大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「谷直樹」（版ID 110951937）
+B49W1E0144,Career,C003216,role,Player,B49W1S0006,基礎情報 > 大学：甲南大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「谷直樹」（版ID 110951937）
+B49W1E0145,Career,C003217,organization_id,ORG000118,B49W1S0007,クラブ所属履歴 > 「2016-17 千葉」〜「2025-26 千葉J」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 704に対応）,SUPPORTED,2026-12-01,
+B49W1E0146,Career,C003217,role,Player,B49W1S0007,クラブ所属履歴 > 「2016-17 千葉」〜「2025-26 千葉J」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0147,Career,C003217,start,2016,B49W1S0007,クラブ所属履歴 > 「2016-17 千葉」〜「2025-26 千葉J」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 704に対応）,SUPPORTED,2026-12-01,
+B49W1E0148,Career,C003217,end,2026,B49W1S0007,クラブ所属履歴 > 「2016-17 千葉」〜「2025-26 千葉J」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 704に対応）,SUPPORTED,2026-12-01,
+B49W1E0149,Career,C003218,organization_id,ORG000120,B49W1S0008,基礎情報 > 高校：北陸高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）
+B49W1E0150,Career,C003218,role,Player,B49W1S0008,基礎情報 > 高校：北陸高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）
+B49W1E0151,Career,C003219,organization_id,ORG000015,B49W1S0008,基礎情報 > 大学：東海大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）
+B49W1E0152,Career,C003219,role,Player,B49W1S0008,基礎情報 > 大学：東海大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）
+B49W1E0153,Career,C003220,organization_id,ORG000202,B49W1S0009,クラブ所属履歴 > 「2016-17 福島」〜「2017-18 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0154,Career,C003220,role,Player,B49W1S0009,クラブ所属履歴 > 「2016-17 福島」〜「2017-18 福島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0155,Career,C003220,start,2016,B49W1S0009,クラブ所属履歴 > 「2016-17 福島」〜「2017-18 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0156,Career,C003220,end,2018,B49W1S0009,クラブ所属履歴 > 「2016-17 福島」〜「2017-18 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0157,Career,C003221,organization_id,ORG000097,B49W1S0009,クラブ所属履歴 > 「2018-19 三遠」〜「2019-20 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0158,Career,C003221,role,Player,B49W1S0009,クラブ所属履歴 > 「2018-19 三遠」〜「2019-20 三遠」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0159,Career,C003221,start,2018,B49W1S0009,クラブ所属履歴 > 「2018-19 三遠」〜「2019-20 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0160,Career,C003221,end,2020,B49W1S0009,クラブ所属履歴 > 「2018-19 三遠」〜「2019-20 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0161,Career,C003222,organization_id,ORG000202,B49W1S0009,クラブ所属履歴 > 「2020-21 福島」〜「2024-25 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0162,Career,C003222,role,Player,B49W1S0009,クラブ所属履歴 > 「2020-21 福島」〜「2024-25 福島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0163,Career,C003222,start,2020,B49W1S0009,クラブ所属履歴 > 「2020-21 福島」〜「2024-25 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0164,Career,C003222,end,2025,B49W1S0009,クラブ所属履歴 > 「2020-21 福島」〜「2024-25 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0165,Career,C003223,organization_id,ORG000135,B49W1S0009,クラブ所属履歴 > 「2025-26 長崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2488に対応）,SUPPORTED,2026-12-01,
+B49W1E0166,Career,C003223,role,Player,B49W1S0009,クラブ所属履歴 > 「2025-26 長崎」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0167,Career,C003223,start,2025,B49W1S0009,クラブ所属履歴 > 「2025-26 長崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2488に対応）,SUPPORTED,2026-12-01,
+B49W1E0168,Career,C003223,end,2026,B49W1S0009,クラブ所属履歴 > 「2025-26 長崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2488に対応）,SUPPORTED,2026-12-01,
+B49W1E0169,Career,C003224,organization_id,ORG000746,B49W1S0010,基礎情報 > 高校：福島工業高校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菅野翔太」（版ID 109499859）
+B49W1E0170,Career,C003224,role,Player,B49W1S0010,基礎情報 > 高校：福島工業高校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菅野翔太」（版ID 109499859）
+B49W1E0171,Career,C003225,organization_id,ORG000747,B49W1S0010,基礎情報 > 大学：東北学院大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菅野翔太」（版ID 109499859）
+B49W1E0172,Career,C003225,role,Player,B49W1S0010,基礎情報 > 大学：東北学院大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菅野翔太」（版ID 109499859）
+B49W1E0173,Career,C003226,organization_id,ORG000142,B49W1S0011,クラブ所属履歴 > 「2016-17 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0174,Career,C003226,role,Player,B49W1S0011,クラブ所属履歴 > 「2016-17 大阪」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0175,Career,C003226,start,2016,B49W1S0011,クラブ所属履歴 > 「2016-17 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0176,Career,C003226,end,2017,B49W1S0011,クラブ所属履歴 > 「2016-17 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0177,Career,C003227,organization_id,ORG000149,B49W1S0011,クラブ所属履歴 > 「2017-18 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0178,Career,C003227,role,Player,B49W1S0011,クラブ所属履歴 > 「2017-18 富山」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0179,Career,C003227,start,2017,B49W1S0011,クラブ所属履歴 > 「2017-18 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0180,Career,C003227,end,2018,B49W1S0011,クラブ所属履歴 > 「2017-18 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0181,Career,C003228,organization_id,ORG000055,B49W1S0011,クラブ所属履歴 > 「2018-19 横浜」〜「2019-20 横浜」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0182,Career,C003228,role,Player,B49W1S0011,クラブ所属履歴 > 「2018-19 横浜」〜「2019-20 横浜」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0183,Career,C003228,start,2018,B49W1S0011,クラブ所属履歴 > 「2018-19 横浜」〜「2019-20 横浜」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0184,Career,C003228,end,2020,B49W1S0011,クラブ所属履歴 > 「2018-19 横浜」〜「2019-20 横浜」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0185,Career,C003229,organization_id,ORG000155,B49W1S0011,クラブ所属履歴 > 「2020-21 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0186,Career,C003229,role,Player,B49W1S0011,クラブ所属履歴 > 「2020-21 島根」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0187,Career,C003229,start,2020,B49W1S0011,クラブ所属履歴 > 「2020-21 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0188,Career,C003229,end,2021,B49W1S0011,クラブ所属履歴 > 「2020-21 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0189,Career,C003230,organization_id,ORG000202,B49W1S0011,クラブ所属履歴 > 「2021-22 福島」〜「2022-23 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0190,Career,C003230,role,Player,B49W1S0011,クラブ所属履歴 > 「2021-22 福島」〜「2022-23 福島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0191,Career,C003230,start,2021,B49W1S0011,クラブ所属履歴 > 「2021-22 福島」〜「2022-23 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0192,Career,C003230,end,2023,B49W1S0011,クラブ所属履歴 > 「2021-22 福島」〜「2022-23 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0193,Career,C003231,organization_id,ORG000227,B49W1S0011,クラブ所属履歴 > 「2023-24 静岡」〜「2025-26 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0194,Career,C003231,role,Player,B49W1S0011,クラブ所属履歴 > 「2023-24 静岡」〜「2025-26 静岡」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0195,Career,C003231,start,2023,B49W1S0011,クラブ所属履歴 > 「2023-24 静岡」〜「2025-26 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0196,Career,C003231,end,2026,B49W1S0011,クラブ所属履歴 > 「2023-24 静岡」〜「2025-26 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0197,Career,C003232,organization_id,ORG000156,B49W1S0012,本文 > 経歴：2008年4月、尽誠学園高校に進学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「橋本尚明」（版ID 111667536）
+B49W1E0198,Career,C003232,role,Player,B49W1S0012,本文 > 経歴：2008年4月、尽誠学園高校に進学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「橋本尚明」（版ID 111667536）
+B49W1E0199,Career,C003233,organization_id,ORG000109,B49W1S0013,クラブ所属履歴 > 「2016-17 A東京」〜「2021-22 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0200,Career,C003233,role,Player,B49W1S0013,クラブ所属履歴 > 「2016-17 A東京」〜「2021-22 A東京」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0201,Career,C003233,start,2016,B49W1S0013,クラブ所属履歴 > 「2016-17 A東京」〜「2021-22 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0202,Career,C003233,end,2022,B49W1S0013,クラブ所属履歴 > 「2016-17 A東京」〜「2021-22 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0203,Career,C003234,organization_id,ORG000190,B49W1S0013,クラブ所属履歴 > 「2022-23 越谷」〜「2023-24 越谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 745に対応）,SUPPORTED,2026-12-01,
+B49W1E0204,Career,C003234,role,Player,B49W1S0013,クラブ所属履歴 > 「2022-23 越谷」〜「2023-24 越谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0205,Career,C003234,start,2022,B49W1S0013,クラブ所属履歴 > 「2022-23 越谷」〜「2023-24 越谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 745に対応）,SUPPORTED,2026-12-01,
+B49W1E0206,Career,C003234,end,2024,B49W1S0013,クラブ所属履歴 > 「2022-23 越谷」〜「2023-24 越谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 745に対応）,SUPPORTED,2026-12-01,
+B49W1E0207,Career,C003235,organization_id,ORG000109,B49W1S0013,クラブ所属履歴 > 「2024-25 A東京」〜「2025-26 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0208,Career,C003235,role,Player,B49W1S0013,クラブ所属履歴 > 「2024-25 A東京」〜「2025-26 A東京」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0209,Career,C003235,start,2024,B49W1S0013,クラブ所属履歴 > 「2024-25 A東京」〜「2025-26 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0210,Career,C003235,end,2026,B49W1S0013,クラブ所属履歴 > 「2024-25 A東京」〜「2025-26 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0211,Career,C003236,organization_id,ORG000471,B49W1S0014,基礎情報 > 高校：日本大学山形高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菊地祥平」（版ID 111513584）
+B49W1E0212,Career,C003236,role,Player,B49W1S0014,基礎情報 > 高校：日本大学山形高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菊地祥平」（版ID 111513584）
+B49W1E0213,Career,C003237,organization_id,ORG000121,B49W1S0014,基礎情報 > 大学：日本大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菊地祥平」（版ID 111513584）
+B49W1E0214,Career,C003237,role,Player,B49W1S0014,基礎情報 > 大学：日本大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菊地祥平」（版ID 111513584）
+B49W1E0215,Career,C003238,organization_id,ORG000046,B49W1S0015,クラブ所属履歴 > 「2017-18 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0216,Career,C003238,role,Player,B49W1S0015,クラブ所属履歴 > 「2017-18 東京Z」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0217,Career,C003238,start,2017,B49W1S0015,クラブ所属履歴 > 「2017-18 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0218,Career,C003238,end,2018,B49W1S0015,クラブ所属履歴 > 「2017-18 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0219,Career,C003239,organization_id,ORG000052,B49W1S0015,クラブ所属履歴 > 「2018-19 新潟」〜「2020-21 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0220,Career,C003239,role,Player,B49W1S0015,クラブ所属履歴 > 「2018-19 新潟」〜「2020-21 新潟」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0221,Career,C003239,start,2018,B49W1S0015,クラブ所属履歴 > 「2018-19 新潟」〜「2020-21 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0222,Career,C003239,end,2021,B49W1S0015,クラブ所属履歴 > 「2018-19 新潟」〜「2020-21 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0223,Career,C003240,organization_id,ORG000091,B49W1S0015,クラブ所属履歴 > 「2021-22 愛媛」〜「2022-23 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0224,Career,C003240,role,Player,B49W1S0015,クラブ所属履歴 > 「2021-22 愛媛」〜「2022-23 愛媛」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0225,Career,C003240,start,2021,B49W1S0015,クラブ所属履歴 > 「2021-22 愛媛」〜「2022-23 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0226,Career,C003240,end,2023,B49W1S0015,クラブ所属履歴 > 「2021-22 愛媛」〜「2022-23 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0227,Career,C003241,organization_id,ORG000171,B49W1S0015,クラブ所属履歴 > 「2023-24 奈良」〜「2025-26 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0228,Career,C003241,role,Player,B49W1S0015,クラブ所属履歴 > 「2023-24 奈良」〜「2025-26 奈良」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0229,Career,C003241,start,2023,B49W1S0015,クラブ所属履歴 > 「2023-24 奈良」〜「2025-26 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0230,Career,C003241,end,2026,B49W1S0015,クラブ所属履歴 > 「2023-24 奈良」〜「2025-26 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0231,Career,C003242,organization_id,ORG000748,B49W1S0016,基礎情報 > 高校：新潟県立長岡大手高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「石井峻平」（版ID 109772600）
+B49W1E0232,Career,C003242,role,Player,B49W1S0016,基礎情報 > 高校：新潟県立長岡大手高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「石井峻平」（版ID 109772600）
+B49W1E0233,Career,C003243,organization_id,ORG000212,B49W1S0016,基礎情報 > 大学：駒澤大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「石井峻平」（版ID 109772600）
+B49W1E0234,Career,C003243,role,Player,B49W1S0016,基礎情報 > 大学：駒澤大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「石井峻平」（版ID 109772600）
+B49W1E0235,Career,C003244,organization_id,ORG000114,B49W1S0017,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0236,Career,C003244,role,Player,B49W1S0017,クラブ所属履歴 > 「2016-17 SR渋谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0237,Career,C003244,start,2016,B49W1S0017,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0238,Career,C003244,end,2017,B49W1S0017,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0239,Career,C003245,organization_id,ORG000149,B49W1S0017,クラブ所属履歴 > 「2017-18 富山」〜「2018-19 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0240,Career,C003245,role,Player,B49W1S0017,クラブ所属履歴 > 「2017-18 富山」〜「2018-19 富山」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0241,Career,C003245,start,2017,B49W1S0017,クラブ所属履歴 > 「2017-18 富山」〜「2018-19 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0242,Career,C003245,end,2019,B49W1S0017,クラブ所属履歴 > 「2017-18 富山」〜「2018-19 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0243,Career,C003246,organization_id,ORG000122,B49W1S0017,クラブ所属履歴 > 「2019-20 川崎」〜「2020-21 川崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 727に対応）,SUPPORTED,2026-12-01,
+B49W1E0244,Career,C003246,role,Player,B49W1S0017,クラブ所属履歴 > 「2019-20 川崎」〜「2020-21 川崎」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0245,Career,C003246,start,2019,B49W1S0017,クラブ所属履歴 > 「2019-20 川崎」〜「2020-21 川崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 727に対応）,SUPPORTED,2026-12-01,
+B49W1E0246,Career,C003246,end,2021,B49W1S0017,クラブ所属履歴 > 「2019-20 川崎」〜「2020-21 川崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 727に対応）,SUPPORTED,2026-12-01,
+B49W1E0247,Career,C003247,organization_id,ORG000144,B49W1S0017,クラブ所属履歴 > 「2021-22 A千葉」〜「2025-26 A千葉」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2486に対応）,SUPPORTED,2026-12-01,
+B49W1E0248,Career,C003247,role,Player,B49W1S0017,クラブ所属履歴 > 「2021-22 A千葉」〜「2025-26 A千葉」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0249,Career,C003247,start,2021,B49W1S0017,クラブ所属履歴 > 「2021-22 A千葉」〜「2025-26 A千葉」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2486に対応）,SUPPORTED,2026-12-01,
+B49W1E0250,Career,C003247,end,2026,B49W1S0017,クラブ所属履歴 > 「2021-22 A千葉」〜「2025-26 A千葉」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2486に対応）,SUPPORTED,2026-12-01,
+B49W1E0251,Career,C003248,organization_id,ORG000243,B49W1S0018,基礎情報 > 高校（東海大学付属第四高等学校）：東海大学付属札幌高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚裕土」（版ID 111432120）
+B49W1E0252,Career,C003248,role,Player,B49W1S0018,基礎情報 > 高校（東海大学付属第四高等学校）：東海大学付属札幌高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚裕土」（版ID 111432120）
+B49W1E0253,Career,C003249,organization_id,ORG000015,B49W1S0018,基礎情報 > 大学：東海大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚裕土」（版ID 111432120）
+B49W1E0254,Career,C003249,role,Player,B49W1S0018,基礎情報 > 大学：東海大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「大塚裕土」（版ID 111432120）
+B49W1E0255,Career,C003250,organization_id,ORG000130,B49W1S0019,クラブ所属履歴 > 「2016-17 三河」〜「2018-19 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0256,Career,C003250,role,Player,B49W1S0019,クラブ所属履歴 > 「2016-17 三河」〜「2018-19 三河」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0257,Career,C003250,start,2016,B49W1S0019,クラブ所属履歴 > 「2016-17 三河」〜「2018-19 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0258,Career,C003250,end,2019,B49W1S0019,クラブ所属履歴 > 「2016-17 三河」〜「2018-19 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0259,Career,C003251,organization_id,ORG000153,B49W1S0019,クラブ所属履歴 > 「2019-20 滋賀」〜「2020-21 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0260,Career,C003251,role,Player,B49W1S0019,クラブ所属履歴 > 「2019-20 滋賀」〜「2020-21 滋賀」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0261,Career,C003251,start,2019,B49W1S0019,クラブ所属履歴 > 「2019-20 滋賀」〜「2020-21 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0262,Career,C003251,end,2021,B49W1S0019,クラブ所属履歴 > 「2019-20 滋賀」〜「2020-21 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0263,Career,C003252,organization_id,ORG000135,B49W1S0019,クラブ所属履歴 > 「2021-22 長崎」〜「2025-26 長崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2488に対応）,SUPPORTED,2026-12-01,
+B49W1E0264,Career,C003252,role,Player,B49W1S0019,クラブ所属履歴 > 「2021-22 長崎」〜「2025-26 長崎」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0265,Career,C003252,start,2021,B49W1S0019,クラブ所属履歴 > 「2021-22 長崎」〜「2025-26 長崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2488に対応）,SUPPORTED,2026-12-01,
+B49W1E0266,Career,C003252,end,2026,B49W1S0019,クラブ所属履歴 > 「2021-22 長崎」〜「2025-26 長崎」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2488に対応）,SUPPORTED,2026-12-01,
+B49W1E0267,Career,C003253,organization_id,ORG000272,B49W1S0020,基礎情報 > 高校（興南高校）：興南高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「狩俣昌也」（版ID 111511500）
+B49W1E0268,Career,C003253,role,Player,B49W1S0020,基礎情報 > 高校（興南高校）：興南高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「狩俣昌也」（版ID 111511500）
+B49W1E0269,Career,C003254,organization_id,ORG000404,B49W1S0020,基礎情報 > 大学：国際武道大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「狩俣昌也」（版ID 111511500）
+B49W1E0270,Career,C003254,role,Player,B49W1S0020,基礎情報 > 大学：国際武道大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「狩俣昌也」（版ID 111511500）
+B49W1E0271,Career,C003255,organization_id,ORG000040,B49W1S0021,クラブ所属履歴 > 「2016-17 福岡」〜「2018-19 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0272,Career,C003255,role,Player,B49W1S0021,クラブ所属履歴 > 「2016-17 福岡」〜「2018-19 福岡」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0273,Career,C003255,start,2016,B49W1S0021,クラブ所属履歴 > 「2016-17 福岡」〜「2018-19 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0274,Career,C003255,end,2019,B49W1S0021,クラブ所属履歴 > 「2016-17 福岡」〜「2018-19 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0275,Career,C003256,organization_id,ORG000155,B49W1S0021,クラブ所属履歴 > 「2019-20 島根」〜「2021-22 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0276,Career,C003256,role,Player,B49W1S0021,クラブ所属履歴 > 「2019-20 島根」〜「2021-22 島根」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0277,Career,C003256,start,2019,B49W1S0021,クラブ所属履歴 > 「2019-20 島根」〜「2021-22 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0278,Career,C003256,end,2022,B49W1S0021,クラブ所属履歴 > 「2019-20 島根」〜「2021-22 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0279,Career,C003257,organization_id,ORG000048,B49W1S0021,クラブ所属履歴 > 「2022-23 佐賀」〜「2025-26 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0280,Career,C003257,role,Player,B49W1S0021,クラブ所属履歴 > 「2022-23 佐賀」〜「2025-26 佐賀」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0281,Career,C003257,start,2022,B49W1S0021,クラブ所属履歴 > 「2022-23 佐賀」〜「2025-26 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0282,Career,C003257,end,2026,B49W1S0021,クラブ所属履歴 > 「2022-23 佐賀」〜「2025-26 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0283,Career,C003258,organization_id,ORG000127,B49W1S0022,基礎情報 > 高校：福岡大学附属大濠高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山下泰弘」（版ID 111565264）
+B49W1E0284,Career,C003258,role,Player,B49W1S0022,基礎情報 > 高校：福岡大学附属大濠高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山下泰弘」（版ID 111565264）
+B49W1E0285,Career,C003259,organization_id,ORG000124,B49W1S0022,基礎情報 > 大学：明治大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山下泰弘」（版ID 111565264）
+B49W1E0286,Career,C003259,role,Player,B49W1S0022,基礎情報 > 大学：明治大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山下泰弘」（版ID 111565264）
+B49W1E0287,Career,C003260,organization_id,ORG000132,B49W1S0023,クラブ所属履歴 > 「2016-17 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0288,Career,C003260,role,Player,B49W1S0023,クラブ所属履歴 > 「2016-17 仙台」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0289,Career,C003260,start,2016,B49W1S0023,クラブ所属履歴 > 「2016-17 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0290,Career,C003260,end,2017,B49W1S0023,クラブ所属履歴 > 「2016-17 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0291,Career,C003261,organization_id,ORG000114,B49W1S0023,クラブ所属履歴 > 「2017-18 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0292,Career,C003261,role,Player,B49W1S0023,クラブ所属履歴 > 「2017-18 SR渋谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0293,Career,C003261,start,2017,B49W1S0023,クラブ所属履歴 > 「2017-18 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0294,Career,C003261,end,2018,B49W1S0023,クラブ所属履歴 > 「2017-18 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0295,Career,C003262,organization_id,ORG000054,B49W1S0023,クラブ所属履歴 > 「2018-19 名古屋D」〜「2024-25 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0296,Career,C003262,role,Player,B49W1S0023,クラブ所属履歴 > 「2018-19 名古屋D」〜「2024-25 名古屋D」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0297,Career,C003262,start,2018,B49W1S0023,クラブ所属履歴 > 「2018-19 名古屋D」〜「2024-25 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0298,Career,C003262,end,2025,B49W1S0023,クラブ所属履歴 > 「2018-19 名古屋D」〜「2024-25 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0299,Career,C003263,organization_id,ORG000749,B49W1S0024,基礎情報 > 高校：日本大学東北高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菊池真人」（版ID 106272402）
+B49W1E0300,Career,C003263,role,Player,B49W1S0024,基礎情報 > 高校：日本大学東北高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「菊池真人」（版ID 106272402）
+B49W1E0301,Career,C003264,organization_id,ORG000097,B49W1S0025,クラブ所属履歴 > 「2016-17 三遠」〜「2024-25 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0302,Career,C003264,role,Player,B49W1S0025,クラブ所属履歴 > 「2016-17 三遠」〜「2024-25 三遠」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0303,Career,C003264,start,2016,B49W1S0025,クラブ所属履歴 > 「2016-17 三遠」〜「2024-25 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0304,Career,C003264,end,2025,B49W1S0025,クラブ所属履歴 > 「2016-17 三遠」〜「2024-25 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0305,Career,C003265,organization_id,ORG000275,B49W1S0026,本文 > 経歴：2000年4月、千葉県の柏市立柏高等学校に進学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「太田敦也」（版ID 111513834）
+B49W1E0306,Career,C003265,role,Player,B49W1S0026,本文 > 経歴：2000年4月、千葉県の柏市立柏高等学校に進学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「太田敦也」（版ID 111513834）
+B49W1E0307,Career,C003266,organization_id,ORG000121,B49W1S0026,基礎情報 > 出身：日本大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「太田敦也」（版ID 111513834）
+B49W1E0308,Career,C003266,role,Player,B49W1S0026,基礎情報 > 出身：日本大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「太田敦也」（版ID 111513834）
+B49W1E0309,Career,C003267,organization_id,ORG000130,B49W1S0027,クラブ所属履歴 > 「2016-17 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0310,Career,C003267,role,Player,B49W1S0027,クラブ所属履歴 > 「2016-17 三河」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0311,Career,C003267,start,2016,B49W1S0027,クラブ所属履歴 > 「2016-17 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0312,Career,C003267,end,2017,B49W1S0027,クラブ所属履歴 > 「2016-17 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0313,Career,C003268,organization_id,ORG000054,B49W1S0027,クラブ所属履歴 > 「2017-18 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0314,Career,C003268,role,Player,B49W1S0027,クラブ所属履歴 > 「2017-18 名古屋D」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0315,Career,C003268,start,2017,B49W1S0027,クラブ所属履歴 > 「2017-18 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0316,Career,C003268,end,2018,B49W1S0027,クラブ所属履歴 > 「2017-18 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0317,Career,C003269,organization_id,ORG000052,B49W1S0027,クラブ所属履歴 > 「2018-19 新潟」〜「2019-20 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0318,Career,C003269,role,Player,B49W1S0027,クラブ所属履歴 > 「2018-19 新潟」〜「2019-20 新潟」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0319,Career,C003269,start,2018,B49W1S0027,クラブ所属履歴 > 「2018-19 新潟」〜「2019-20 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0320,Career,C003269,end,2020,B49W1S0027,クラブ所属履歴 > 「2018-19 新潟」〜「2019-20 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0321,Career,C003270,organization_id,ORG000130,B49W1S0027,クラブ所属履歴 > 「2020-21 三河」〜「2023-24 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0322,Career,C003270,role,Player,B49W1S0027,クラブ所属履歴 > 「2020-21 三河」〜「2023-24 三河」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0323,Career,C003270,start,2020,B49W1S0027,クラブ所属履歴 > 「2020-21 三河」〜「2023-24 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0324,Career,C003270,end,2024,B49W1S0027,クラブ所属履歴 > 「2020-21 三河」〜「2023-24 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0325,Career,C003271,organization_id,ORG000097,B49W1S0027,クラブ所属履歴 > 「2024-25 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0326,Career,C003271,role,Player,B49W1S0027,クラブ所属履歴 > 「2024-25 三遠」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0327,Career,C003271,start,2024,B49W1S0027,クラブ所属履歴 > 「2024-25 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0328,Career,C003271,end,2025,B49W1S0027,クラブ所属履歴 > 「2024-25 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0329,Career,C003272,organization_id,ORG000181,B49W1S0029,クラブ所属履歴 > 「2016-17 山形」〜「2017-18 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0330,Career,C003272,role,Player,B49W1S0029,クラブ所属履歴 > 「2016-17 山形」〜「2017-18 山形」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0331,Career,C003272,start,2016,B49W1S0029,クラブ所属履歴 > 「2016-17 山形」〜「2017-18 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0332,Career,C003272,end,2018,B49W1S0029,クラブ所属履歴 > 「2016-17 山形」〜「2017-18 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0333,Career,C003273,organization_id,ORG000092,B49W1S0029,クラブ所属履歴 > 「2018-19 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0334,Career,C003273,role,Player,B49W1S0029,クラブ所属履歴 > 「2018-19 北海道」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0335,Career,C003273,start,2018,B49W1S0029,クラブ所属履歴 > 「2018-19 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0336,Career,C003273,end,2019,B49W1S0029,クラブ所属履歴 > 「2018-19 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0337,Career,C003274,organization_id,ORG000109,B49W1S0029,クラブ所属履歴 > 「2019-20 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0338,Career,C003274,role,Player,B49W1S0029,クラブ所属履歴 > 「2019-20 A東京」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0339,Career,C003274,start,2019,B49W1S0029,クラブ所属履歴 > 「2019-20 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0340,Career,C003274,end,2020,B49W1S0029,クラブ所属履歴 > 「2019-20 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0341,Career,C003275,organization_id,ORG000097,B49W1S0029,クラブ所属履歴 > 「2020-21 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0342,Career,C003275,role,Player,B49W1S0029,クラブ所属履歴 > 「2020-21 三遠」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0343,Career,C003275,start,2020,B49W1S0029,クラブ所属履歴 > 「2020-21 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0344,Career,C003275,end,2021,B49W1S0029,クラブ所属履歴 > 「2020-21 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0345,Career,C003276,organization_id,ORG000091,B49W1S0029,クラブ所属履歴 > 「2021-22 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0346,Career,C003276,role,Player,B49W1S0029,クラブ所属履歴 > 「2021-22 愛媛」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0347,Career,C003276,start,2021,B49W1S0029,クラブ所属履歴 > 「2021-22 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0348,Career,C003276,end,2022,B49W1S0029,クラブ所属履歴 > 「2021-22 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0349,Career,C003277,organization_id,ORG000067,B49W1S0029,クラブ所属履歴 > 「2022-23 熊本」〜「2024-25 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0350,Career,C003277,role,Player,B49W1S0029,クラブ所属履歴 > 「2022-23 熊本」〜「2024-25 熊本」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0351,Career,C003277,start,2022,B49W1S0029,クラブ所属履歴 > 「2022-23 熊本」〜「2024-25 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0352,Career,C003277,end,2025,B49W1S0029,クラブ所属履歴 > 「2022-23 熊本」〜「2024-25 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0353,Career,C003278,organization_id,ORG000750,B49W1S0030,基礎情報 > 高校：静岡県立清水東高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山本柊輔」（版ID 105262011）
+B49W1E0354,Career,C003278,role,Player,B49W1S0030,基礎情報 > 高校：静岡県立清水東高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山本柊輔」（版ID 105262011）
+B49W1E0355,Career,C003279,organization_id,ORG000166,B49W1S0030,基礎情報 > 大学：筑波大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山本柊輔」（版ID 105262011）
+B49W1E0356,Career,C003279,role,Player,B49W1S0030,基礎情報 > 大学：筑波大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「山本柊輔」（版ID 105262011）
+B49W1E0357,Career,C003280,organization_id,ORG000114,B49W1S0031,クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0358,Career,C003280,role,Player,B49W1S0031,クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0359,Career,C003280,start,2016,B49W1S0031,クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0360,Career,C003280,end,2019,B49W1S0031,クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0361,Career,C003281,organization_id,ORG000106,B49W1S0031,クラブ所属履歴 > 「2019-20 琉球」〜「2021-22 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0362,Career,C003281,role,Player,B49W1S0031,クラブ所属履歴 > 「2019-20 琉球」〜「2021-22 琉球」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0363,Career,C003281,start,2019,B49W1S0031,クラブ所属履歴 > 「2019-20 琉球」〜「2021-22 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0364,Career,C003281,end,2022,B49W1S0031,クラブ所属履歴 > 「2019-20 琉球」〜「2021-22 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0365,Career,C003282,organization_id,ORG000048,B49W1S0031,クラブ所属履歴 > 「2022-23 佐賀」〜「2024-25 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0366,Career,C003282,role,Player,B49W1S0031,クラブ所属履歴 > 「2022-23 佐賀」〜「2024-25 佐賀」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0367,Career,C003282,start,2022,B49W1S0031,クラブ所属履歴 > 「2022-23 佐賀」〜「2024-25 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0368,Career,C003282,end,2025,B49W1S0031,クラブ所属履歴 > 「2022-23 佐賀」〜「2024-25 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0369,Career,C003283,organization_id,ORG000159,B49W1S0032,基礎情報 > 高校：秋田県立能代工業高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「満原優樹」（版ID 108407700）
+B49W1E0370,Career,C003283,role,Player,B49W1S0032,基礎情報 > 高校：秋田県立能代工業高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「満原優樹」（版ID 108407700）
+B49W1E0371,Career,C003284,organization_id,ORG000015,B49W1S0032,基礎情報 > 大学：東海大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「満原優樹」（版ID 108407700）
+B49W1E0372,Career,C003284,role,Player,B49W1S0032,基礎情報 > 大学：東海大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「満原優樹」（版ID 108407700）
+B49W1E0373,Career,C003285,organization_id,ORG000054,B49W1S0033,クラブ所属履歴 > 「2016-17 名古屋D」〜「2024-25 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0374,Career,C003285,role,Player,B49W1S0033,クラブ所属履歴 > 「2016-17 名古屋D」〜「2024-25 名古屋D」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0375,Career,C003285,start,2016,B49W1S0033,クラブ所属履歴 > 「2016-17 名古屋D」〜「2024-25 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0376,Career,C003285,end,2025,B49W1S0033,クラブ所属履歴 > 「2016-17 名古屋D」〜「2024-25 名古屋D」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）,SUPPORTED,2026-12-01,
+B49W1E0377,Career,C003286,organization_id,ORG000116,B49W1S0033,クラブ所属履歴 > 「2025-26 徳島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2890に対応）,SUPPORTED,2026-12-01,
+B49W1E0378,Career,C003286,role,Player,B49W1S0033,クラブ所属履歴 > 「2025-26 徳島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0379,Career,C003286,start,2025,B49W1S0033,クラブ所属履歴 > 「2025-26 徳島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2890に対応）,SUPPORTED,2026-12-01,
+B49W1E0380,Career,C003286,end,2026,B49W1S0033,クラブ所属履歴 > 「2025-26 徳島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2890に対応）,SUPPORTED,2026-12-01,
+B49W1E0381,Career,C003287,organization_id,ORG000751,B49W1S0034,基礎情報 > 高校：大阪府立八尾高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中務敏宏」（版ID 111561724）
+B49W1E0382,Career,C003287,role,Player,B49W1S0034,基礎情報 > 高校：大阪府立八尾高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中務敏宏」（版ID 111561724）
+B49W1E0383,Career,C003288,organization_id,ORG000166,B49W1S0034,基礎情報 > 大学：筑波大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中務敏宏」（版ID 111561724）
+B49W1E0384,Career,C003288,role,Player,B49W1S0034,基礎情報 > 大学：筑波大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中務敏宏」（版ID 111561724）
+B49W1E0385,Career,C003289,organization_id,ORG000067,B49W1S0035,クラブ所属履歴 > 「2016-17 熊本」〜「2019-20 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0386,Career,C003289,role,Player,B49W1S0035,クラブ所属履歴 > 「2016-17 熊本」〜「2019-20 熊本」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0387,Career,C003289,start,2016,B49W1S0035,クラブ所属履歴 > 「2016-17 熊本」〜「2019-20 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0388,Career,C003289,end,2020,B49W1S0035,クラブ所属履歴 > 「2016-17 熊本」〜「2019-20 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0389,Career,C003290,organization_id,ORG000048,B49W1S0035,クラブ所属履歴 > 「2020-21 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0390,Career,C003290,role,Player,B49W1S0035,クラブ所属履歴 > 「2020-21 佐賀」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0391,Career,C003290,start,2020,B49W1S0035,クラブ所属履歴 > 「2020-21 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0392,Career,C003290,end,2021,B49W1S0035,クラブ所属履歴 > 「2020-21 佐賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）,SUPPORTED,2026-12-01,
+B49W1E0393,Career,C003291,organization_id,ORG000043,B49W1S0035,クラブ所属履歴 > 「2021-22 西宮」〜「2024-25 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0394,Career,C003291,role,Player,B49W1S0035,クラブ所属履歴 > 「2021-22 西宮」〜「2024-25 神戸」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0395,Career,C003291,start,2021,B49W1S0035,クラブ所属履歴 > 「2021-22 西宮」〜「2024-25 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0396,Career,C003291,end,2025,B49W1S0035,クラブ所属履歴 > 「2021-22 西宮」〜「2024-25 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0397,Career,C003292,organization_id,ORG000475,B49W1S0036,基礎情報 > 高校：高知中央高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）
+B49W1E0398,Career,C003292,role,Player,B49W1S0036,基礎情報 > 高校：高知中央高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）
+B49W1E0399,Career,C003293,organization_id,ORG000020,B49W1S0036,基礎情報 > 大学：日本体育大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）
+B49W1E0400,Career,C003293,role,Player,B49W1S0036,基礎情報 > 大学：日本体育大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）
+B49W1E0401,Career,C003294,organization_id,ORG000114,B49W1S0037,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0402,Career,C003294,role,Player,B49W1S0037,クラブ所属履歴 > 「2016-17 SR渋谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0403,Career,C003294,start,2016,B49W1S0037,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0404,Career,C003294,end,2017,B49W1S0037,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0405,Career,C003295,organization_id,ORG000106,B49W1S0037,クラブ所属履歴 > 「2017-18 琉球」〜「2018-19 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0406,Career,C003295,role,Player,B49W1S0037,クラブ所属履歴 > 「2017-18 琉球」〜「2018-19 琉球」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0407,Career,C003295,start,2017,B49W1S0037,クラブ所属履歴 > 「2017-18 琉球」〜「2018-19 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0408,Career,C003295,end,2019,B49W1S0037,クラブ所属履歴 > 「2017-18 琉球」〜「2018-19 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0409,Career,C003296,organization_id,ORG000142,B49W1S0037,クラブ所属履歴 > 「2019-20 大阪」〜「2022-23 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0410,Career,C003296,role,Player,B49W1S0037,クラブ所属履歴 > 「2019-20 大阪」〜「2022-23 大阪」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0411,Career,C003296,start,2019,B49W1S0037,クラブ所属履歴 > 「2019-20 大阪」〜「2022-23 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0412,Career,C003296,end,2023,B49W1S0037,クラブ所属履歴 > 「2019-20 大阪」〜「2022-23 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0413,Career,C003297,organization_id,ORG000118,B49W1S0037,クラブ所属履歴 > 「2023-24 千葉J」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 704に対応）,SUPPORTED,2026-12-01,
+B49W1E0414,Career,C003297,role,Player,B49W1S0037,クラブ所属履歴 > 「2023-24 千葉J」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0415,Career,C003297,start,2023,B49W1S0037,クラブ所属履歴 > 「2023-24 千葉J」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 704に対応）,SUPPORTED,2026-12-01,
+B49W1E0416,Career,C003297,end,2024,B49W1S0037,クラブ所属履歴 > 「2023-24 千葉J」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 704に対応）,SUPPORTED,2026-12-01,
+B49W1E0417,Career,C003298,organization_id,ORG000040,B49W1S0037,クラブ所属履歴 > 「2024-25 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0418,Career,C003298,role,Player,B49W1S0037,クラブ所属履歴 > 「2024-25 福岡」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0419,Career,C003298,start,2024,B49W1S0037,クラブ所属履歴 > 「2024-25 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0420,Career,C003298,end,2025,B49W1S0037,クラブ所属履歴 > 「2024-25 福岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）,SUPPORTED,2026-12-01,
+B49W1E0421,Career,C003299,organization_id,ORG000110,B49W1S0037,クラブ所属履歴 > 「2024-25 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0422,Career,C003299,role,Player,B49W1S0037,クラブ所属履歴 > 「2024-25 広島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0423,Career,C003299,start,2024,B49W1S0037,クラブ所属履歴 > 「2024-25 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0424,Career,C003299,end,2025,B49W1S0037,クラブ所属履歴 > 「2024-25 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0425,Career,C003300,organization_id,ORG000042,B49W1S0037,クラブ所属履歴 > 「2025-26 京都」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）,SUPPORTED,2026-12-01,
+B49W1E0426,Career,C003300,role,Player,B49W1S0037,クラブ所属履歴 > 「2025-26 京都」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0427,Career,C003300,start,2025,B49W1S0037,クラブ所属履歴 > 「2025-26 京都」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）,SUPPORTED,2026-12-01,
+B49W1E0428,Career,C003300,end,2026,B49W1S0037,クラブ所属履歴 > 「2025-26 京都」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）,SUPPORTED,2026-12-01,
+B49W1E0429,Career,C003301,organization_id,ORG000109,B49W1S0037,クラブ所属履歴 > 「2025-26 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0430,Career,C003301,role,Player,B49W1S0037,クラブ所属履歴 > 「2025-26 A東京」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0431,Career,C003301,start,2025,B49W1S0037,クラブ所属履歴 > 「2025-26 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0432,Career,C003301,end,2026,B49W1S0037,クラブ所属履歴 > 「2025-26 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0433,Career,C003302,organization_id,ORG000202,B49W1S0037,クラブ所属履歴 > 「2026-27 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）。2026-27在籍中,SUPPORTED,2026-12-01,
+B49W1E0434,Career,C003302,role,Player,B49W1S0037,クラブ所属履歴 > 「2026-27 福島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0435,Career,C003302,start,2026,B49W1S0037,クラブ所属履歴 > 「2026-27 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）。2026-27在籍中,SUPPORTED,2026-12-01,
+B49W1E0436,Career,C003303,organization_id,ORG000752,B49W1S0038,基礎情報 > 高校：ウィリス高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）
+B49W1E0437,Career,C003303,role,Player,B49W1S0038,基礎情報 > 高校：ウィリス高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）
+B49W1E0438,Career,C003304,organization_id,ORG000753,B49W1S0038,基礎情報 > 大学：フェニックス・カレッジ,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）
+B49W1E0439,Career,C003304,role,Player,B49W1S0038,基礎情報 > 大学：フェニックス・カレッジ,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）
+B49W1E0440,Career,C003305,organization_id,ORG000158,B49W1S0038,基礎情報 > 大学：ゴンザガ大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）
+B49W1E0441,Career,C003305,role,Player,B49W1S0038,基礎情報 > 大学：ゴンザガ大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）
+B49W1E0442,Career,C003306,organization_id,ORG000182,B49W1S0039,クラブ所属履歴 > 「2016-17 青森」〜「2017-18 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0443,Career,C003306,role,Player,B49W1S0039,クラブ所属履歴 > 「2016-17 青森」〜「2017-18 青森」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0444,Career,C003306,start,2016,B49W1S0039,クラブ所属履歴 > 「2016-17 青森」〜「2017-18 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0445,Career,C003306,end,2018,B49W1S0039,クラブ所属履歴 > 「2016-17 青森」〜「2017-18 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0446,Career,C003307,organization_id,ORG000137,B49W1S0039,クラブ所属履歴 > 「2018-19 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0447,Career,C003307,role,Player,B49W1S0039,クラブ所属履歴 > 「2018-19 秋田」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0448,Career,C003307,start,2018,B49W1S0039,クラブ所属履歴 > 「2018-19 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0449,Career,C003307,end,2019,B49W1S0039,クラブ所属履歴 > 「2018-19 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0450,Career,C003308,organization_id,ORG000182,B49W1S0039,クラブ所属履歴 > 「2019-20 青森」〜「2022-23 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0451,Career,C003308,role,Player,B49W1S0039,クラブ所属履歴 > 「2019-20 青森」〜「2022-23 青森」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0452,Career,C003308,start,2019,B49W1S0039,クラブ所属履歴 > 「2019-20 青森」〜「2022-23 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0453,Career,C003308,end,2023,B49W1S0039,クラブ所属履歴 > 「2019-20 青森」〜「2022-23 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0454,Career,C003309,organization_id,ORG000100,B49W1S0039,クラブ所属履歴 > 「2023-24 山口」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2487に対応）,SUPPORTED,2026-12-01,
+B49W1E0455,Career,C003309,role,Player,B49W1S0039,クラブ所属履歴 > 「2023-24 山口」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0456,Career,C003309,start,2023,B49W1S0039,クラブ所属履歴 > 「2023-24 山口」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2487に対応）,SUPPORTED,2026-12-01,
+B49W1E0457,Career,C003309,end,2024,B49W1S0039,クラブ所属履歴 > 「2023-24 山口」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2487に対応）,SUPPORTED,2026-12-01,
+B49W1E0458,Career,C003310,organization_id,ORG000046,B49W1S0039,クラブ所属履歴 > 「2024-25 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0459,Career,C003310,role,Player,B49W1S0039,クラブ所属履歴 > 「2024-25 東京Z」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0460,Career,C003310,start,2024,B49W1S0039,クラブ所属履歴 > 「2024-25 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0461,Career,C003310,end,2025,B49W1S0039,クラブ所属履歴 > 「2024-25 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0462,Career,C003311,organization_id,ORG000182,B49W1S0039,クラブ所属履歴 > 「2024-25 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0463,Career,C003311,role,Player,B49W1S0039,クラブ所属履歴 > 「2024-25 青森」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0464,Career,C003311,start,2024,B49W1S0039,クラブ所属履歴 > 「2024-25 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0465,Career,C003311,end,2025,B49W1S0039,クラブ所属履歴 > 「2024-25 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0466,Career,C003312,organization_id,ORG000754,B49W1S0040,基礎情報 > 高校：青森県立弘前高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「下山大地」（版ID 107470331）
+B49W1E0467,Career,C003312,role,Player,B49W1S0040,基礎情報 > 高校：青森県立弘前高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「下山大地」（版ID 107470331）
+B49W1E0468,Career,C003313,organization_id,ORG000755,B49W1S0040,基礎情報 > 大学：岩手大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「下山大地」（版ID 107470331）
+B49W1E0469,Career,C003313,role,Player,B49W1S0040,基礎情報 > 大学：岩手大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「下山大地」（版ID 107470331）
+B49W1E0470,Career,C003314,organization_id,ORG000114,B49W1S0041,クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0471,Career,C003314,role,Player,B49W1S0041,クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0472,Career,C003314,start,2016,B49W1S0041,クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0473,Career,C003314,end,2019,B49W1S0041,クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0474,Career,C003315,organization_id,ORG000137,B49W1S0041,クラブ所属履歴 > 「2019-20 秋田」〜「2022-23 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0475,Career,C003315,role,Player,B49W1S0041,クラブ所属履歴 > 「2019-20 秋田」〜「2022-23 秋田」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0476,Career,C003315,start,2019,B49W1S0041,クラブ所属履歴 > 「2019-20 秋田」〜「2022-23 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0477,Career,C003315,end,2023,B49W1S0041,クラブ所属履歴 > 「2019-20 秋田」〜「2022-23 秋田」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）,SUPPORTED,2026-12-01,
+B49W1E0478,Career,C003316,organization_id,ORG000149,B49W1S0041,クラブ所属履歴 > 「2023-24 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0479,Career,C003316,role,Player,B49W1S0041,クラブ所属履歴 > 「2023-24 富山」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0480,Career,C003316,start,2023,B49W1S0041,クラブ所属履歴 > 「2023-24 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0481,Career,C003316,end,2024,B49W1S0041,クラブ所属履歴 > 「2023-24 富山」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）,SUPPORTED,2026-12-01,
+B49W1E0482,Career,C003317,organization_id,ORG000147,B49W1S0042,本文：明成高、青山学院大学でいずれも主将を務める,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「伊藤駿」（版ID 111540592）
+B49W1E0483,Career,C003317,role,Player,B49W1S0042,本文：明成高、青山学院大学でいずれも主将を務める,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「伊藤駿」（版ID 111540592）
+B49W1E0484,Career,C003318,organization_id,ORG000030,B49W1S0042,本文：明成高、青山学院大学でいずれも主将を務める,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「伊藤駿」（版ID 111540592）
+B49W1E0485,Career,C003318,role,Player,B49W1S0042,本文：明成高、青山学院大学でいずれも主将を務める,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「伊藤駿」（版ID 111540592）
+B49W1E0486,Career,C003319,organization_id,ORG000114,B49W1S0043,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0487,Career,C003319,role,Player,B49W1S0043,クラブ所属履歴 > 「2016-17 SR渋谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0488,Career,C003319,start,2016,B49W1S0043,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0489,Career,C003319,end,2017,B49W1S0043,クラブ所属履歴 > 「2016-17 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0490,Career,C003320,organization_id,ORG000142,B49W1S0043,クラブ所属履歴 > 「2017-18 大阪」〜「2019-20 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0491,Career,C003320,role,Player,B49W1S0043,クラブ所属履歴 > 「2017-18 大阪」〜「2019-20 大阪」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0492,Career,C003320,start,2017,B49W1S0043,クラブ所属履歴 > 「2017-18 大阪」〜「2019-20 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0493,Career,C003320,end,2020,B49W1S0043,クラブ所属履歴 > 「2017-18 大阪」〜「2019-20 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0494,Career,C003321,organization_id,ORG000171,B49W1S0043,クラブ所属履歴 > 「2020-21 奈良」〜「2023-24 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0495,Career,C003321,role,Player,B49W1S0043,クラブ所属履歴 > 「2020-21 奈良」〜「2023-24 奈良」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0496,Career,C003321,start,2020,B49W1S0043,クラブ所属履歴 > 「2020-21 奈良」〜「2023-24 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0497,Career,C003321,end,2024,B49W1S0043,クラブ所属履歴 > 「2020-21 奈良」〜「2023-24 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0498,Career,C003322,organization_id,ORG000439,B49W1S0044,基礎情報 > 高校：大阪商業大学高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）
+B49W1E0499,Career,C003322,role,Player,B49W1S0044,基礎情報 > 高校：大阪商業大学高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）
+B49W1E0500,Career,C003323,organization_id,ORG000301,B49W1S0044,基礎情報 > 大学：関西大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）
+B49W1E0501,Career,C003323,role,Player,B49W1S0044,基礎情報 > 大学：関西大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）
+B49W1E0502,Career,C003324,organization_id,ORG000052,B49W1S0045,クラブ所属履歴 > 「2016-17 新潟」〜「2024-25 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0503,Career,C003324,role,Player,B49W1S0045,クラブ所属履歴 > 「2016-17 新潟」〜「2024-25 新潟」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0504,Career,C003324,start,2016,B49W1S0045,クラブ所属履歴 > 「2016-17 新潟」〜「2024-25 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0505,Career,C003324,end,2025,B49W1S0045,クラブ所属履歴 > 「2016-17 新潟」〜「2024-25 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0506,Career,C003325,organization_id,ORG000348,B49W1S0046,基礎情報 > 高校：新潟県立新潟商業高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）
+B49W1E0507,Career,C003325,role,Player,B49W1S0046,基礎情報 > 高校：新潟県立新潟商業高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）
+B49W1E0508,Career,C003326,organization_id,ORG000015,B49W1S0046,基礎情報 > 大学：東海大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）
+B49W1E0509,Career,C003326,role,Player,B49W1S0046,基礎情報 > 大学：東海大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）
+B49W1E0510,Career,C003327,organization_id,ORG000132,B49W1S0047,クラブ所属履歴 > 「2016-17 仙台」〜「2017-18 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0511,Career,C003327,role,Player,B49W1S0047,クラブ所属履歴 > 「2016-17 仙台」〜「2017-18 仙台」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0512,Career,C003327,start,2016,B49W1S0047,クラブ所属履歴 > 「2016-17 仙台」〜「2017-18 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0513,Career,C003327,end,2018,B49W1S0047,クラブ所属履歴 > 「2016-17 仙台」〜「2017-18 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0514,Career,C003328,organization_id,ORG000205,B49W1S0047,クラブ所属履歴 > 「2018-19 金沢」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 750に対応）,SUPPORTED,2026-12-01,
+B49W1E0515,Career,C003328,role,Player,B49W1S0047,クラブ所属履歴 > 「2018-19 金沢」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0516,Career,C003328,start,2018,B49W1S0047,クラブ所属履歴 > 「2018-19 金沢」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 750に対応）,SUPPORTED,2026-12-01,
+B49W1E0517,Career,C003328,end,2019,B49W1S0047,クラブ所属履歴 > 「2018-19 金沢」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 750に対応）,SUPPORTED,2026-12-01,
+B49W1E0518,Career,C003329,organization_id,ORG000097,B49W1S0047,クラブ所属履歴 > 「2019-20 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0519,Career,C003329,role,Player,B49W1S0047,クラブ所属履歴 > 「2019-20 三遠」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0520,Career,C003329,start,2019,B49W1S0047,クラブ所属履歴 > 「2019-20 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0521,Career,C003329,end,2020,B49W1S0047,クラブ所属履歴 > 「2019-20 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0522,Career,C003330,organization_id,ORG000181,B49W1S0047,クラブ所属履歴 > 「2020-21 山形」〜「2023-24 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0523,Career,C003330,role,Player,B49W1S0047,クラブ所属履歴 > 「2020-21 山形」〜「2023-24 山形」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0524,Career,C003330,start,2020,B49W1S0047,クラブ所属履歴 > 「2020-21 山形」〜「2023-24 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0525,Career,C003330,end,2024,B49W1S0047,クラブ所属履歴 > 「2020-21 山形」〜「2023-24 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0526,Career,C003331,organization_id,ORG000133,B49W1S0048,基礎情報 > 高校：仙台市立仙台高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「柳川龍之介」（版ID 111541647）
+B49W1E0527,Career,C003331,role,Player,B49W1S0048,基礎情報 > 高校：仙台市立仙台高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「柳川龍之介」（版ID 111541647）
+B49W1E0528,Career,C003332,organization_id,ORG000093,B49W1S0048,基礎情報 > 大学：白鷗大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「柳川龍之介」（版ID 111541647）
+B49W1E0529,Career,C003332,role,Player,B49W1S0048,基礎情報 > 大学：白鷗大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「柳川龍之介」（版ID 111541647）
+B49W1E0530,Career,C003333,organization_id,ORG000092,B49W1S0049,クラブ所属履歴 > 「2016-17 北海道」〜「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0531,Career,C003333,role,Player,B49W1S0049,クラブ所属履歴 > 「2016-17 北海道」〜「2023-24 北海道」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0532,Career,C003333,start,2016,B49W1S0049,クラブ所属履歴 > 「2016-17 北海道」〜「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0533,Career,C003333,end,2024,B49W1S0049,クラブ所属履歴 > 「2016-17 北海道」〜「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0534,Career,C003334,organization_id,ORG000131,B49W1S0050,基礎情報 > 高校：三重県立四日市工業高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「桜井良太」（版ID 111796334）
+B49W1E0535,Career,C003334,role,Player,B49W1S0050,基礎情報 > 高校：三重県立四日市工業高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「桜井良太」（版ID 111796334）
+B49W1E0536,Career,C003335,organization_id,ORG000354,B49W1S0050,基礎情報 > 大学：愛知学泉大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「桜井良太」（版ID 111796334）
+B49W1E0537,Career,C003335,role,Player,B49W1S0050,基礎情報 > 大学：愛知学泉大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「桜井良太」（版ID 111796334）
+B49W1E0538,Career,C003336,organization_id,ORG000110,B49W1S0051,クラブ所属履歴 > 「2016-17 広島」〜「2020-21 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0539,Career,C003336,role,Player,B49W1S0051,クラブ所属履歴 > 「2016-17 広島」〜「2020-21 広島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0540,Career,C003336,start,2016,B49W1S0051,クラブ所属履歴 > 「2016-17 広島」〜「2020-21 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0541,Career,C003336,end,2021,B49W1S0051,クラブ所属履歴 > 「2016-17 広島」〜「2020-21 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0542,Career,C003337,organization_id,ORG000132,B49W1S0051,クラブ所属履歴 > 「2021-22 仙台」〜「2022-23 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0543,Career,C003337,role,Player,B49W1S0051,クラブ所属履歴 > 「2021-22 仙台」〜「2022-23 仙台」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0544,Career,C003337,start,2021,B49W1S0051,クラブ所属履歴 > 「2021-22 仙台」〜「2022-23 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0545,Career,C003337,end,2023,B49W1S0051,クラブ所属履歴 > 「2021-22 仙台」〜「2022-23 仙台」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）,SUPPORTED,2026-12-01,
+B49W1E0546,Career,C003338,organization_id,ORG000052,B49W1S0051,クラブ所属履歴 > 「2023-24 新潟」〜「2024-25 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0547,Career,C003338,role,Player,B49W1S0051,クラブ所属履歴 > 「2023-24 新潟」〜「2024-25 新潟」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0548,Career,C003338,start,2023,B49W1S0051,クラブ所属履歴 > 「2023-24 新潟」〜「2024-25 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0549,Career,C003338,end,2025,B49W1S0051,クラブ所属履歴 > 「2023-24 新潟」〜「2024-25 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0550,Career,C003339,organization_id,ORG000756,B49W1S0052,基礎情報 > 高校：新潟市立高志高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「田中成也」（版ID 111565345）
+B49W1E0551,Career,C003339,role,Player,B49W1S0052,基礎情報 > 高校：新潟市立高志高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「田中成也」（版ID 111565345）
+B49W1E0552,Career,C003340,organization_id,ORG000124,B49W1S0052,基礎情報 > 大学：明治大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「田中成也」（版ID 111565345）
+B49W1E0553,Career,C003340,role,Player,B49W1S0052,基礎情報 > 大学：明治大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「田中成也」（版ID 111565345）
+B49W1E0554,Career,C003341,organization_id,ORG000110,B49W1S0053,クラブ所属履歴 > 「2016-17 広島」〜「2017-18 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0555,Career,C003341,role,Player,B49W1S0053,クラブ所属履歴 > 「2016-17 広島」〜「2017-18 広島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0556,Career,C003341,start,2016,B49W1S0053,クラブ所属履歴 > 「2016-17 広島」〜「2017-18 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0557,Career,C003341,end,2018,B49W1S0053,クラブ所属履歴 > 「2016-17 広島」〜「2017-18 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0558,Career,C003342,organization_id,ORG000155,B49W1S0053,クラブ所属履歴 > 「2018-19 島根」〜「2019-20 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0559,Career,C003342,role,Player,B49W1S0053,クラブ所属履歴 > 「2018-19 島根」〜「2019-20 島根」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0560,Career,C003342,start,2018,B49W1S0053,クラブ所属履歴 > 「2018-19 島根」〜「2019-20 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0561,Career,C003342,end,2020,B49W1S0053,クラブ所属履歴 > 「2018-19 島根」〜「2019-20 島根」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）,SUPPORTED,2026-12-01,
+B49W1E0562,Career,C003343,organization_id,ORG000091,B49W1S0053,クラブ所属履歴 > 「2020-21 愛媛」〜「2023-24 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0563,Career,C003343,role,Player,B49W1S0053,クラブ所属履歴 > 「2020-21 愛媛」〜「2023-24 愛媛」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0564,Career,C003343,start,2020,B49W1S0053,クラブ所属履歴 > 「2020-21 愛媛」〜「2023-24 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0565,Career,C003343,end,2024,B49W1S0053,クラブ所属履歴 > 「2020-21 愛媛」〜「2023-24 愛媛」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）,SUPPORTED,2026-12-01,
+B49W1E0566,Career,C003344,organization_id,ORG000232,B49W1S0054,基礎情報 > 高校：日本大学豊山高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂田央」（版ID 111513896）
+B49W1E0567,Career,C003344,role,Player,B49W1S0054,基礎情報 > 高校：日本大学豊山高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂田央」（版ID 111513896）
+B49W1E0568,Career,C003345,organization_id,ORG000121,B49W1S0054,基礎情報 > 大学：日本大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂田央」（版ID 111513896）
+B49W1E0569,Career,C003345,role,Player,B49W1S0054,基礎情報 > 大学：日本大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂田央」（版ID 111513896）
+B49W1E0570,Career,C003346,organization_id,ORG000043,B49W1S0055,クラブ所属履歴 > 「2016-17 西宮」〜「2023-24 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0571,Career,C003346,role,Player,B49W1S0055,クラブ所属履歴 > 「2016-17 西宮」〜「2023-24 神戸」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0572,Career,C003346,start,2016,B49W1S0055,クラブ所属履歴 > 「2016-17 西宮」〜「2023-24 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0573,Career,C003346,end,2024,B49W1S0055,クラブ所属履歴 > 「2016-17 西宮」〜「2023-24 神戸」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0574,Career,C003347,organization_id,ORG000477,B49W1S0056,基礎情報 > 高校：育英高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「松崎賢人」（版ID 109726621）
+B49W1E0575,Career,C003347,role,Player,B49W1S0056,基礎情報 > 高校：育英高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「松崎賢人」（版ID 109726621）
+B49W1E0576,Career,C003348,organization_id,ORG000031,B49W1S0056,基礎情報 > 大学：拓殖大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「松崎賢人」（版ID 109726621）
+B49W1E0577,Career,C003348,role,Player,B49W1S0056,基礎情報 > 大学：拓殖大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「松崎賢人」（版ID 109726621）
+B49W1E0578,Career,C003349,organization_id,ORG000103,B49W1S0057,クラブ所属履歴 > 「2016-17 茨城」〜「2020-21 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0579,Career,C003349,role,Player,B49W1S0057,クラブ所属履歴 > 「2016-17 茨城」〜「2020-21 茨城」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0580,Career,C003349,start,2016,B49W1S0057,クラブ所属履歴 > 「2016-17 茨城」〜「2020-21 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0581,Career,C003349,end,2021,B49W1S0057,クラブ所属履歴 > 「2016-17 茨城」〜「2020-21 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0582,Career,C003350,organization_id,ORG000181,B49W1S0057,クラブ所属履歴 > 「2021-22 山形」〜「2022-23 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0583,Career,C003350,role,Player,B49W1S0057,クラブ所属履歴 > 「2021-22 山形」〜「2022-23 山形」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0584,Career,C003350,start,2021,B49W1S0057,クラブ所属履歴 > 「2021-22 山形」〜「2022-23 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0585,Career,C003350,end,2023,B49W1S0057,クラブ所属履歴 > 「2021-22 山形」〜「2022-23 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0586,Career,C003351,organization_id,ORG000153,B49W1S0057,クラブ所属履歴 > 「2023-24 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0587,Career,C003351,role,Player,B49W1S0057,クラブ所属履歴 > 「2023-24 滋賀」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0588,Career,C003351,start,2023,B49W1S0057,クラブ所属履歴 > 「2023-24 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0589,Career,C003351,end,2024,B49W1S0057,クラブ所属履歴 > 「2023-24 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0590,Career,C003352,organization_id,ORG000757,B49W1S0058,基礎情報 > 高校：福岡市立福翔高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「眞庭城聖」（版ID 102457090）
+B49W1E0591,Career,C003352,role,Player,B49W1S0058,基礎情報 > 高校：福岡市立福翔高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「眞庭城聖」（版ID 102457090）
+B49W1E0592,Career,C003353,organization_id,ORG000020,B49W1S0058,基礎情報 > 大学：日本体育大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「眞庭城聖」（版ID 102457090）
+B49W1E0593,Career,C003353,role,Player,B49W1S0058,基礎情報 > 大学：日本体育大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「眞庭城聖」（版ID 102457090）
+B49W1E0594,Career,C003354,organization_id,ORG000150,B49W1S0059,クラブ所属履歴 > 「2016-17 信州」〜「2017-18 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0595,Career,C003354,role,Player,B49W1S0059,クラブ所属履歴 > 「2016-17 信州」〜「2017-18 信州」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0596,Career,C003354,start,2016,B49W1S0059,クラブ所属履歴 > 「2016-17 信州」〜「2017-18 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0597,Career,C003354,end,2018,B49W1S0059,クラブ所属履歴 > 「2016-17 信州」〜「2017-18 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0598,Career,C003355,organization_id,ORG000202,B49W1S0059,クラブ所属履歴 > 「2018-19 福島」〜「2020-21 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0599,Career,C003355,role,Player,B49W1S0059,クラブ所属履歴 > 「2018-19 福島」〜「2020-21 福島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0600,Career,C003355,start,2018,B49W1S0059,クラブ所属履歴 > 「2018-19 福島」〜「2020-21 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0601,Career,C003355,end,2021,B49W1S0059,クラブ所属履歴 > 「2018-19 福島」〜「2020-21 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0602,Career,C003356,organization_id,ORG000171,B49W1S0059,クラブ所属履歴 > 「2021-22 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0603,Career,C003356,role,Player,B49W1S0059,クラブ所属履歴 > 「2021-22 奈良」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0604,Career,C003356,start,2021,B49W1S0059,クラブ所属履歴 > 「2021-22 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0605,Career,C003356,end,2022,B49W1S0059,クラブ所属履歴 > 「2021-22 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0606,Career,C003357,organization_id,ORG000181,B49W1S0059,クラブ所属履歴 > 「2022-23 山形」〜「2023-24 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0607,Career,C003357,role,Player,B49W1S0059,クラブ所属履歴 > 「2022-23 山形」〜「2023-24 山形」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0608,Career,C003357,start,2022,B49W1S0059,クラブ所属履歴 > 「2022-23 山形」〜「2023-24 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0609,Career,C003357,end,2024,B49W1S0059,クラブ所属履歴 > 「2022-23 山形」〜「2023-24 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0610,Career,C003358,organization_id,ORG000471,B49W1S0060,基礎情報 > 高校：日本大学山形高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）
+B49W1E0611,Career,C003358,role,Player,B49W1S0060,基礎情報 > 高校：日本大学山形高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）
+B49W1E0612,Career,C003359,organization_id,ORG000105,B49W1S0060,基礎情報 > 大学：新潟経営大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）
+B49W1E0613,Career,C003359,role,Player,B49W1S0060,基礎情報 > 大学：新潟経営大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）
+B49W1E0614,Career,C003360,organization_id,ORG000142,B49W1S0061,クラブ所属履歴 > 「2016-17 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0615,Career,C003360,role,Player,B49W1S0061,クラブ所属履歴 > 「2016-17 大阪」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0616,Career,C003360,start,2016,B49W1S0061,クラブ所属履歴 > 「2016-17 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0617,Career,C003360,end,2017,B49W1S0061,クラブ所属履歴 > 「2016-17 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0618,Career,C003361,organization_id,ORG000042,B49W1S0061,クラブ所属履歴 > 「2017-18 京都」〜「2019-20 京都」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）,SUPPORTED,2026-12-01,
+B49W1E0619,Career,C003361,role,Player,B49W1S0061,クラブ所属履歴 > 「2017-18 京都」〜「2019-20 京都」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0620,Career,C003361,start,2017,B49W1S0061,クラブ所属履歴 > 「2017-18 京都」〜「2019-20 京都」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）,SUPPORTED,2026-12-01,
+B49W1E0621,Career,C003361,end,2020,B49W1S0061,クラブ所属履歴 > 「2017-18 京都」〜「2019-20 京都」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）,SUPPORTED,2026-12-01,
+B49W1E0622,Career,C003362,organization_id,ORG000046,B49W1S0061,クラブ所属履歴 > 「2020-21 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0623,Career,C003362,role,Player,B49W1S0061,クラブ所属履歴 > 「2020-21 東京Z」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0624,Career,C003362,start,2020,B49W1S0061,クラブ所属履歴 > 「2020-21 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0625,Career,C003362,end,2021,B49W1S0061,クラブ所属履歴 > 「2020-21 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0626,Career,C003363,organization_id,ORG000052,B49W1S0061,クラブ所属履歴 > 「2021-22 新潟」〜「2022-23 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0627,Career,C003363,role,Player,B49W1S0061,クラブ所属履歴 > 「2021-22 新潟」〜「2022-23 新潟」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0628,Career,C003363,start,2021,B49W1S0061,クラブ所属履歴 > 「2021-22 新潟」〜「2022-23 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0629,Career,C003363,end,2023,B49W1S0061,クラブ所属履歴 > 「2021-22 新潟」〜「2022-23 新潟」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）,SUPPORTED,2026-12-01,
+B49W1E0630,Career,C003364,organization_id,ORG000092,B49W1S0061,クラブ所属履歴 > 「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0631,Career,C003364,role,Player,B49W1S0061,クラブ所属履歴 > 「2023-24 北海道」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0632,Career,C003364,start,2023,B49W1S0061,クラブ所属履歴 > 「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0633,Career,C003364,end,2024,B49W1S0061,クラブ所属履歴 > 「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0634,Career,C003365,organization_id,ORG000758,B49W1S0062,基礎情報 > 高校：神奈川県立霧が丘高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「綿貫瞬」（版ID 104276198）
+B49W1E0635,Career,C003365,role,Player,B49W1S0062,基礎情報 > 高校：神奈川県立霧が丘高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「綿貫瞬」（版ID 104276198）
+B49W1E0636,Career,C003366,organization_id,ORG000210,B49W1S0062,基礎情報 > 大学：神奈川大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「綿貫瞬」（版ID 104276198）
+B49W1E0637,Career,C003366,role,Player,B49W1S0062,基礎情報 > 大学：神奈川大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「綿貫瞬」（版ID 104276198）
+B49W1E0638,Career,C003367,organization_id,ORG000142,B49W1S0063,クラブ所属履歴 > 「2016-17 大阪」〜「2018-19 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0639,Career,C003367,role,Player,B49W1S0063,クラブ所属履歴 > 「2016-17 大阪」〜「2018-19 大阪」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0640,Career,C003367,start,2016,B49W1S0063,クラブ所属履歴 > 「2016-17 大阪」〜「2018-19 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0641,Career,C003367,end,2019,B49W1S0063,クラブ所属履歴 > 「2016-17 大阪」〜「2018-19 大阪」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）,SUPPORTED,2026-12-01,
+B49W1E0642,Career,C003368,organization_id,ORG000130,B49W1S0063,クラブ所属履歴 > 「2019-20 三河」〜「2021-22 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0643,Career,C003368,role,Player,B49W1S0063,クラブ所属履歴 > 「2019-20 三河」〜「2021-22 三河」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0644,Career,C003368,start,2019,B49W1S0063,クラブ所属履歴 > 「2019-20 三河」〜「2021-22 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0645,Career,C003368,end,2022,B49W1S0063,クラブ所属履歴 > 「2019-20 三河」〜「2021-22 三河」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）,SUPPORTED,2026-12-01,
+B49W1E0646,Career,C003369,organization_id,ORG000097,B49W1S0063,クラブ所属履歴 > 「2022-23 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0647,Career,C003369,role,Player,B49W1S0063,クラブ所属履歴 > 「2022-23 三遠」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0648,Career,C003369,start,2022,B49W1S0063,クラブ所属履歴 > 「2022-23 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0649,Career,C003369,end,2023,B49W1S0063,クラブ所属履歴 > 「2022-23 三遠」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）,SUPPORTED,2026-12-01,
+B49W1E0650,Career,C003370,organization_id,ORG000180,B49W1S0063,クラブ所属履歴 > 「2023-24 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0651,Career,C003370,role,Player,B49W1S0063,クラブ所属履歴 > 「2023-24 FE名古屋」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0652,Career,C003370,start,2023,B49W1S0063,クラブ所属履歴 > 「2023-24 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0653,Career,C003370,end,2024,B49W1S0063,クラブ所属履歴 > 「2023-24 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0654,Career,C003371,organization_id,ORG000224,B49W1S0063,クラブ所属履歴 > 「2024-25 香川」〜「2025-26 香川」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 722に対応）,SUPPORTED,2026-12-01,
+B49W1E0655,Career,C003371,role,Player,B49W1S0063,クラブ所属履歴 > 「2024-25 香川」〜「2025-26 香川」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0656,Career,C003371,start,2024,B49W1S0063,クラブ所属履歴 > 「2024-25 香川」〜「2025-26 香川」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 722に対応）,SUPPORTED,2026-12-01,
+B49W1E0657,Career,C003371,end,2026,B49W1S0063,クラブ所属履歴 > 「2024-25 香川」〜「2025-26 香川」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 722に対応）,SUPPORTED,2026-12-01,
+B49W1E0658,Career,C003372,organization_id,ORG000759,B49W1S0064,基礎情報 > 高校：大阪府立岸和田高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「根來新之助」（版ID 110112896）
+B49W1E0659,Career,C003372,role,Player,B49W1S0064,基礎情報 > 高校：大阪府立岸和田高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「根來新之助」（版ID 110112896）
+B49W1E0660,Career,C003373,organization_id,ORG000168,B49W1S0064,基礎情報 > 大学：天理大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「根來新之助」（版ID 110112896）
+B49W1E0661,Career,C003373,role,Player,B49W1S0064,基礎情報 > 大学：天理大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「根來新之助」（版ID 110112896）
+B49W1E0662,Career,C003374,organization_id,ORG000109,B49W1S0065,クラブ所属履歴 > 「2016-17 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0663,Career,C003374,role,Player,B49W1S0065,クラブ所属履歴 > 「2016-17 A東京」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0664,Career,C003374,start,2016,B49W1S0065,クラブ所属履歴 > 「2016-17 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0665,Career,C003374,end,2017,B49W1S0065,クラブ所属履歴 > 「2016-17 A東京」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）,SUPPORTED,2026-12-01,
+B49W1E0666,Career,C003375,organization_id,ORG000106,B49W1S0065,クラブ所属履歴 > 「2017-18 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0667,Career,C003375,role,Player,B49W1S0065,クラブ所属履歴 > 「2017-18 琉球」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0668,Career,C003375,start,2017,B49W1S0065,クラブ所属履歴 > 「2017-18 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0669,Career,C003375,end,2018,B49W1S0065,クラブ所属履歴 > 「2017-18 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0670,Career,C003376,organization_id,ORG000153,B49W1S0065,クラブ所属履歴 > 「2018-19 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0671,Career,C003376,role,Player,B49W1S0065,クラブ所属履歴 > 「2018-19 滋賀」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0672,Career,C003376,start,2018,B49W1S0065,クラブ所属履歴 > 「2018-19 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0673,Career,C003376,end,2019,B49W1S0065,クラブ所属履歴 > 「2018-19 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0674,Career,C003377,organization_id,ORG000103,B49W1S0065,クラブ所属履歴 > 「2019-20 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0675,Career,C003377,role,Player,B49W1S0065,クラブ所属履歴 > 「2019-20 茨城」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0676,Career,C003377,start,2019,B49W1S0065,クラブ所属履歴 > 「2019-20 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0677,Career,C003377,end,2020,B49W1S0065,クラブ所属履歴 > 「2019-20 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0678,Career,C003378,organization_id,ORG000190,B49W1S0065,クラブ所属履歴 > 「2020-21 越谷」〜「2023-24 越谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 745に対応）,SUPPORTED,2026-12-01,
+B49W1E0679,Career,C003378,role,Player,B49W1S0065,クラブ所属履歴 > 「2020-21 越谷」〜「2023-24 越谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0680,Career,C003378,start,2020,B49W1S0065,クラブ所属履歴 > 「2020-21 越谷」〜「2023-24 越谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 745に対応）,SUPPORTED,2026-12-01,
+B49W1E0681,Career,C003378,end,2024,B49W1S0065,クラブ所属履歴 > 「2020-21 越谷」〜「2023-24 越谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 745に対応）,SUPPORTED,2026-12-01,
+B49W1E0682,Career,C003379,organization_id,ORG000293,B49W1S0066,基礎情報 > 高校：京北高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「二ノ宮康平」（版ID 111561424）
+B49W1E0683,Career,C003379,role,Player,B49W1S0066,基礎情報 > 高校：京北高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「二ノ宮康平」（版ID 111561424）
+B49W1E0684,Career,C003380,organization_id,ORG000185,B49W1S0066,基礎情報 > 大学：慶應義塾大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「二ノ宮康平」（版ID 111561424）
+B49W1E0685,Career,C003380,role,Player,B49W1S0066,基礎情報 > 大学：慶應義塾大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「二ノ宮康平」（版ID 111561424）
+B49W1E0686,Career,C003381,organization_id,ORG000067,B49W1S0067,クラブ所属履歴 > 「2016-17 熊本」〜「2018-19 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0687,Career,C003381,role,Player,B49W1S0067,クラブ所属履歴 > 「2016-17 熊本」〜「2018-19 熊本」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0688,Career,C003381,start,2016,B49W1S0067,クラブ所属履歴 > 「2016-17 熊本」〜「2018-19 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0689,Career,C003381,end,2019,B49W1S0067,クラブ所属履歴 > 「2016-17 熊本」〜「2018-19 熊本」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）,SUPPORTED,2026-12-01,
+B49W1E0690,Career,C003382,organization_id,ORG000106,B49W1S0067,クラブ所属履歴 > 「2019-20 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0691,Career,C003382,role,Player,B49W1S0067,クラブ所属履歴 > 「2019-20 琉球」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0692,Career,C003382,start,2019,B49W1S0067,クラブ所属履歴 > 「2019-20 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0693,Career,C003382,end,2020,B49W1S0067,クラブ所属履歴 > 「2019-20 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0694,Career,C003383,organization_id,ORG000043,B49W1S0067,クラブ所属履歴 > 「2020-21 西宮」〜「2021-22 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0695,Career,C003383,role,Player,B49W1S0067,クラブ所属履歴 > 「2020-21 西宮」〜「2021-22 西宮」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0696,Career,C003383,start,2020,B49W1S0067,クラブ所属履歴 > 「2020-21 西宮」〜「2021-22 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0697,Career,C003383,end,2022,B49W1S0067,クラブ所属履歴 > 「2020-21 西宮」〜「2021-22 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0698,Career,C003384,organization_id,ORG000182,B49W1S0067,クラブ所属履歴 > 「2022-23 青森」〜「2023-24 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0699,Career,C003384,role,Player,B49W1S0067,クラブ所属履歴 > 「2022-23 青森」〜「2023-24 青森」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0700,Career,C003384,start,2022,B49W1S0067,クラブ所属履歴 > 「2022-23 青森」〜「2023-24 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0701,Career,C003384,end,2024,B49W1S0067,クラブ所属履歴 > 「2022-23 青森」〜「2023-24 青森」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）,SUPPORTED,2026-12-01,
+B49W1E0702,Career,C003385,organization_id,ORG000760,B49W1S0068,本文：北海道大麻高等学校、青山学院大学を経て,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「福田真生」（版ID 111540608）
+B49W1E0703,Career,C003385,role,Player,B49W1S0068,本文：北海道大麻高等学校、青山学院大学を経て,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「福田真生」（版ID 111540608）
+B49W1E0704,Career,C003386,organization_id,ORG000030,B49W1S0068,本文：北海道大麻高等学校、青山学院大学を経て,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「福田真生」（版ID 111540608）
+B49W1E0705,Career,C003386,role,Player,B49W1S0068,本文：北海道大麻高等学校、青山学院大学を経て,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「福田真生」（版ID 111540608）
+B49W1E0706,Career,C003387,organization_id,ORG000143,B49W1S0069,クラブ所属履歴 > 「2016-17 群馬」〜「2017-18 群馬」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 713に対応）,SUPPORTED,2026-12-01,
+B49W1E0707,Career,C003387,role,Player,B49W1S0069,クラブ所属履歴 > 「2016-17 群馬」〜「2017-18 群馬」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0708,Career,C003387,start,2016,B49W1S0069,クラブ所属履歴 > 「2016-17 群馬」〜「2017-18 群馬」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 713に対応）,SUPPORTED,2026-12-01,
+B49W1E0709,Career,C003387,end,2018,B49W1S0069,クラブ所属履歴 > 「2016-17 群馬」〜「2017-18 群馬」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 713に対応）,SUPPORTED,2026-12-01,
+B49W1E0710,Career,C003388,organization_id,ORG000171,B49W1S0069,クラブ所属履歴 > 「2018-19 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0711,Career,C003388,role,Player,B49W1S0069,クラブ所属履歴 > 「2018-19 奈良」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0712,Career,C003388,start,2018,B49W1S0069,クラブ所属履歴 > 「2018-19 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0713,Career,C003388,end,2019,B49W1S0069,クラブ所属履歴 > 「2018-19 奈良」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）,SUPPORTED,2026-12-01,
+B49W1E0714,Career,C003389,organization_id,ORG000046,B49W1S0069,クラブ所属履歴 > 「2019-20 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0715,Career,C003389,role,Player,B49W1S0069,クラブ所属履歴 > 「2019-20 東京Z」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0716,Career,C003389,start,2019,B49W1S0069,クラブ所属履歴 > 「2019-20 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0717,Career,C003389,end,2020,B49W1S0069,クラブ所属履歴 > 「2019-20 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0718,Career,C003390,organization_id,ORG000173,B49W1S0069,クラブ所属履歴 > 「2020-21 岩手」〜「2025-26 岩手」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 709に対応）,SUPPORTED,2026-12-01,
+B49W1E0719,Career,C003390,role,Player,B49W1S0069,クラブ所属履歴 > 「2020-21 岩手」〜「2025-26 岩手」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0720,Career,C003390,start,2020,B49W1S0069,クラブ所属履歴 > 「2020-21 岩手」〜「2025-26 岩手」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 709に対応）,SUPPORTED,2026-12-01,
+B49W1E0721,Career,C003390,end,2026,B49W1S0069,クラブ所属履歴 > 「2020-21 岩手」〜「2025-26 岩手」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 709に対応）,SUPPORTED,2026-12-01,
+B49W1E0722,Career,C003391,organization_id,ORG000119,B49W1S0070,基礎情報 > 高校：洛南高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「仁平拓海」（版ID 111514020）
+B49W1E0723,Career,C003391,role,Player,B49W1S0070,基礎情報 > 高校：洛南高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「仁平拓海」（版ID 111514020）
+B49W1E0724,Career,C003392,organization_id,ORG000121,B49W1S0070,基礎情報 > 大学：日本大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「仁平拓海」（版ID 111514020）
+B49W1E0725,Career,C003392,role,Player,B49W1S0070,基礎情報 > 大学：日本大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「仁平拓海」（版ID 111514020）
+B49W1E0726,Career,C003393,organization_id,ORG000180,B49W1S0071,クラブ所属履歴 > 「2016-17 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0727,Career,C003393,role,Player,B49W1S0071,クラブ所属履歴 > 「2016-17 FE名古屋」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0728,Career,C003393,start,2016,B49W1S0071,クラブ所属履歴 > 「2016-17 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0729,Career,C003393,end,2017,B49W1S0071,クラブ所属履歴 > 「2016-17 FE名古屋」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）,SUPPORTED,2026-12-01,
+B49W1E0730,Career,C003394,organization_id,ORG000202,B49W1S0071,クラブ所属履歴 > 「2017-18 福島」〜「2020-21 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0731,Career,C003394,role,Player,B49W1S0071,クラブ所属履歴 > 「2017-18 福島」〜「2020-21 福島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0732,Career,C003394,start,2017,B49W1S0071,クラブ所属履歴 > 「2017-18 福島」〜「2020-21 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0733,Career,C003394,end,2021,B49W1S0071,クラブ所属履歴 > 「2017-18 福島」〜「2020-21 福島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）,SUPPORTED,2026-12-01,
+B49W1E0734,Career,C003395,organization_id,ORG000101,B49W1S0071,クラブ所属履歴 > 「2021-22 鹿児島」〜「2025-26 鹿児島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 725に対応）,SUPPORTED,2026-12-01,
+B49W1E0735,Career,C003395,role,Player,B49W1S0071,クラブ所属履歴 > 「2021-22 鹿児島」〜「2025-26 鹿児島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0736,Career,C003395,start,2021,B49W1S0071,クラブ所属履歴 > 「2021-22 鹿児島」〜「2025-26 鹿児島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 725に対応）,SUPPORTED,2026-12-01,
+B49W1E0737,Career,C003395,end,2026,B49W1S0071,クラブ所属履歴 > 「2021-22 鹿児島」〜「2025-26 鹿児島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 725に対応）,SUPPORTED,2026-12-01,
+B49W1E0738,Career,C003396,organization_id,ORG000159,B49W1S0072,基礎情報 > 高校：秋田県立能代工業高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「武藤修平」（版ID 111562008）
+B49W1E0739,Career,C003396,role,Player,B49W1S0072,基礎情報 > 高校：秋田県立能代工業高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「武藤修平」（版ID 111562008）
+B49W1E0740,Career,C003397,organization_id,ORG000166,B49W1S0072,基礎情報 > 大学：筑波大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「武藤修平」（版ID 111562008）
+B49W1E0741,Career,C003397,role,Player,B49W1S0072,基礎情報 > 大学：筑波大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「武藤修平」（版ID 111562008）
+B49W1E0742,Career,C003398,organization_id,ORG000043,B49W1S0073,クラブ所属履歴 > 「2016-17 西宮」〜「2017-18 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0743,Career,C003398,role,Player,B49W1S0073,クラブ所属履歴 > 「2016-17 西宮」〜「2017-18 西宮」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0744,Career,C003398,start,2016,B49W1S0073,クラブ所属履歴 > 「2016-17 西宮」〜「2017-18 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0745,Career,C003398,end,2018,B49W1S0073,クラブ所属履歴 > 「2016-17 西宮」〜「2017-18 西宮」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）,SUPPORTED,2026-12-01,
+B49W1E0746,Career,C003399,organization_id,ORG000110,B49W1S0073,クラブ所属履歴 > 「2018-19 広島」〜「2019-20 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0747,Career,C003399,role,Player,B49W1S0073,クラブ所属履歴 > 「2018-19 広島」〜「2019-20 広島」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0748,Career,C003399,start,2018,B49W1S0073,クラブ所属履歴 > 「2018-19 広島」〜「2019-20 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0749,Career,C003399,end,2020,B49W1S0073,クラブ所属履歴 > 「2018-19 広島」〜「2019-20 広島」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）,SUPPORTED,2026-12-01,
+B49W1E0750,Career,C003400,organization_id,ORG000046,B49W1S0073,クラブ所属履歴 > 「2020-21 東京Z」〜「2021-22 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0751,Career,C003400,role,Player,B49W1S0073,クラブ所属履歴 > 「2020-21 東京Z」〜「2021-22 東京Z」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0752,Career,C003400,start,2020,B49W1S0073,クラブ所属履歴 > 「2020-21 東京Z」〜「2021-22 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0753,Career,C003400,end,2022,B49W1S0073,クラブ所属履歴 > 「2020-21 東京Z」〜「2021-22 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0754,Career,C003401,organization_id,ORG000115,B49W1S0073,クラブ所属履歴 > 「2022-23 立川」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2727に対応）,SUPPORTED,2026-12-01,
+B49W1E0755,Career,C003401,role,Player,B49W1S0073,クラブ所属履歴 > 「2022-23 立川」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0756,Career,C003401,start,2022,B49W1S0073,クラブ所属履歴 > 「2022-23 立川」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2727に対応）,SUPPORTED,2026-12-01,
+B49W1E0757,Career,C003401,end,2023,B49W1S0073,クラブ所属履歴 > 「2022-23 立川」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2727に対応）,SUPPORTED,2026-12-01,
+B49W1E0758,Career,C003402,organization_id,ORG000163,B49W1S0073,クラブ所属履歴 > 「2023-24 湘南」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2728に対応）,SUPPORTED,2026-12-01,
+B49W1E0759,Career,C003402,role,Player,B49W1S0073,クラブ所属履歴 > 「2023-24 湘南」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0760,Career,C003402,start,2023,B49W1S0073,クラブ所属履歴 > 「2023-24 湘南」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2728に対応）,SUPPORTED,2026-12-01,
+B49W1E0761,Career,C003402,end,2024,B49W1S0073,クラブ所属履歴 > 「2023-24 湘南」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2728に対応）,SUPPORTED,2026-12-01,
+B49W1E0762,Career,C003403,organization_id,ORG000153,B49W1S0073,クラブ所属履歴 > 「2025-26 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0763,Career,C003403,role,Player,B49W1S0073,クラブ所属履歴 > 「2025-26 滋賀」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0764,Career,C003403,start,2025,B49W1S0073,クラブ所属履歴 > 「2025-26 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0765,Career,C003403,end,2026,B49W1S0073,クラブ所属履歴 > 「2025-26 滋賀」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）,SUPPORTED,2026-12-01,
+B49W1E0766,Career,C003404,organization_id,ORG000761,B49W1S0074,基礎情報 > 高校：大阪府立豊島高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂井レオ」（版ID 111273176）
+B49W1E0767,Career,C003404,role,Player,B49W1S0074,基礎情報 > 高校：大阪府立豊島高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂井レオ」（版ID 111273176）
+B49W1E0768,Career,C003405,organization_id,ORG000188,B49W1S0074,基礎情報 > 大学：京都産業大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂井レオ」（版ID 111273176）
+B49W1E0769,Career,C003405,role,Player,B49W1S0074,基礎情報 > 大学：京都産業大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「坂井レオ」（版ID 111273176）
+B49W1E0770,Career,C003406,organization_id,ORG000090,B49W1S0075,クラブ所属履歴 > 「2016-17 東京EX」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）,SUPPORTED,2026-12-01,
+B49W1E0771,Career,C003406,role,Player,B49W1S0075,クラブ所属履歴 > 「2016-17 東京EX」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0772,Career,C003406,start,2016,B49W1S0075,クラブ所属履歴 > 「2016-17 東京EX」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）,SUPPORTED,2026-12-01,
+B49W1E0773,Career,C003406,end,2017,B49W1S0075,クラブ所属履歴 > 「2016-17 東京EX」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）,SUPPORTED,2026-12-01,
+B49W1E0774,Career,C003407,organization_id,ORG000046,B49W1S0075,クラブ所属履歴 > 「2017-18 東京Z」〜「2018-19 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0775,Career,C003407,role,Player,B49W1S0075,クラブ所属履歴 > 「2017-18 東京Z」〜「2018-19 東京Z」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0776,Career,C003407,start,2017,B49W1S0075,クラブ所属履歴 > 「2017-18 東京Z」〜「2018-19 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0777,Career,C003407,end,2019,B49W1S0075,クラブ所属履歴 > 「2017-18 東京Z」〜「2018-19 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0778,Career,C003408,organization_id,ORG000150,B49W1S0075,クラブ所属履歴 > 「2019-20 信州」〜「2021-22 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0779,Career,C003408,role,Player,B49W1S0075,クラブ所属履歴 > 「2019-20 信州」〜「2021-22 信州」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0780,Career,C003408,start,2019,B49W1S0075,クラブ所属履歴 > 「2019-20 信州」〜「2021-22 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0781,Career,C003408,end,2022,B49W1S0075,クラブ所属履歴 > 「2019-20 信州」〜「2021-22 信州」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）,SUPPORTED,2026-12-01,
+B49W1E0782,Career,C003409,organization_id,ORG000090,B49W1S0075,クラブ所属履歴 > 「2022-23 横浜EX」〜「2025-26 横浜EX」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）,SUPPORTED,2026-12-01,
+B49W1E0783,Career,C003409,role,Player,B49W1S0075,クラブ所属履歴 > 「2022-23 横浜EX」〜「2025-26 横浜EX」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0784,Career,C003409,start,2022,B49W1S0075,クラブ所属履歴 > 「2022-23 横浜EX」〜「2025-26 横浜EX」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）,SUPPORTED,2026-12-01,
+B49W1E0785,Career,C003409,end,2026,B49W1S0075,クラブ所属履歴 > 「2022-23 横浜EX」〜「2025-26 横浜EX」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）,SUPPORTED,2026-12-01,
+B49W1E0786,Career,C003410,organization_id,ORG000159,B49W1S0076,基礎情報 > 高校：秋田県立能代工業高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西山達哉」（版ID 106495051）
+B49W1E0787,Career,C003410,role,Player,B49W1S0076,基礎情報 > 高校：秋田県立能代工業高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西山達哉」（版ID 106495051）
+B49W1E0788,Career,C003411,organization_id,ORG000212,B49W1S0076,基礎情報 > 大学：駒澤大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西山達哉」（版ID 106495051）
+B49W1E0789,Career,C003411,role,Player,B49W1S0076,基礎情報 > 大学：駒澤大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「西山達哉」（版ID 106495051）
+B49W1E0790,Career,C003412,organization_id,ORG000046,B49W1S0077,クラブ所属履歴 > 「2016-17 東京Z」〜「2019-20 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0791,Career,C003412,role,Player,B49W1S0077,クラブ所属履歴 > 「2016-17 東京Z」〜「2019-20 東京Z」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0792,Career,C003412,start,2016,B49W1S0077,クラブ所属履歴 > 「2016-17 東京Z」〜「2019-20 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0793,Career,C003412,end,2020,B49W1S0077,クラブ所属履歴 > 「2016-17 東京Z」〜「2019-20 東京Z」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）,SUPPORTED,2026-12-01,
+B49W1E0794,Career,C003413,organization_id,ORG000227,B49W1S0077,クラブ所属履歴 > 「2020-21 静岡」〜「2022-23 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0795,Career,C003413,role,Player,B49W1S0077,クラブ所属履歴 > 「2020-21 静岡」〜「2022-23 静岡」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0796,Career,C003413,start,2020,B49W1S0077,クラブ所属履歴 > 「2020-21 静岡」〜「2022-23 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0797,Career,C003413,end,2023,B49W1S0077,クラブ所属履歴 > 「2020-21 静岡」〜「2022-23 静岡」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）,SUPPORTED,2026-12-01,
+B49W1E0798,Career,C003414,organization_id,ORG000114,B49W1S0077,クラブ所属履歴 > 「2023-24 SR渋谷」〜「2024-25 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0799,Career,C003414,role,Player,B49W1S0077,クラブ所属履歴 > 「2023-24 SR渋谷」〜「2024-25 SR渋谷」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0800,Career,C003414,start,2023,B49W1S0077,クラブ所属履歴 > 「2023-24 SR渋谷」〜「2024-25 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0801,Career,C003414,end,2025,B49W1S0077,クラブ所属履歴 > 「2023-24 SR渋谷」〜「2024-25 SR渋谷」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）,SUPPORTED,2026-12-01,
+B49W1E0802,Career,C003415,organization_id,ORG000103,B49W1S0077,クラブ所属履歴 > 「2025-26 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0803,Career,C003415,role,Player,B49W1S0077,クラブ所属履歴 > 「2025-26 茨城」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0804,Career,C003415,start,2025,B49W1S0077,クラブ所属履歴 > 「2025-26 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0805,Career,C003415,end,2026,B49W1S0077,クラブ所属履歴 > 「2025-26 茨城」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）,SUPPORTED,2026-12-01,
+B49W1E0806,Career,C003416,organization_id,ORG000127,B49W1S0078,基礎情報 > 高校：福岡大学附属大濠高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「村越圭佑」（版ID 109788989）
+B49W1E0807,Career,C003416,role,Player,B49W1S0078,基礎情報 > 高校：福岡大学附属大濠高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「村越圭佑」（版ID 109788989）
+B49W1E0808,Career,C003417,organization_id,ORG000166,B49W1S0078,基礎情報 > 大学：筑波大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「村越圭佑」（版ID 109788989）
+B49W1E0809,Career,C003417,role,Player,B49W1S0078,基礎情報 > 大学：筑波大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「村越圭佑」（版ID 109788989）
+B49W1E0810,Career,C003418,organization_id,ORG000106,B49W1S0079,クラブ所属履歴 > 「2018-19 琉球」〜「2020-21 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0811,Career,C003418,role,Player,B49W1S0079,クラブ所属履歴 > 「2018-19 琉球」〜「2020-21 琉球」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0812,Career,C003418,start,2018,B49W1S0079,クラブ所属履歴 > 「2018-19 琉球」〜「2020-21 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0813,Career,C003418,end,2021,B49W1S0079,クラブ所属履歴 > 「2018-19 琉球」〜「2020-21 琉球」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）,SUPPORTED,2026-12-01,
+B49W1E0814,Career,C003419,organization_id,ORG000181,B49W1S0079,クラブ所属履歴 > 「2020-21 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0815,Career,C003419,role,Player,B49W1S0079,クラブ所属履歴 > 「2020-21 山形」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0816,Career,C003419,start,2020,B49W1S0079,クラブ所属履歴 > 「2020-21 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0817,Career,C003419,end,2021,B49W1S0079,クラブ所属履歴 > 「2020-21 山形」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）,SUPPORTED,2026-12-01,
+B49W1E0818,Career,C003420,organization_id,ORG000092,B49W1S0079,クラブ所属履歴 > 「2021-22 北海道」〜「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0819,Career,C003420,role,Player,B49W1S0079,クラブ所属履歴 > 「2021-22 北海道」〜「2023-24 北海道」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0820,Career,C003420,start,2021,B49W1S0079,クラブ所属履歴 > 「2021-22 北海道」〜「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0821,Career,C003420,end,2024,B49W1S0079,クラブ所属履歴 > 「2021-22 北海道」〜「2023-24 北海道」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）,SUPPORTED,2026-12-01,
+B49W1E0822,Career,C003421,organization_id,ORG000055,B49W1S0079,クラブ所属履歴 > 「2024-25 横浜BC」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0823,Career,C003421,role,Player,B49W1S0079,クラブ所属履歴 > 「2024-25 横浜BC」,選手としての所属,SUPPORTED,2026-12-01,
+B49W1E0824,Career,C003421,start,2024,B49W1S0079,クラブ所属履歴 > 「2024-25 横浜BC」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0825,Career,C003421,end,2025,B49W1S0079,クラブ所属履歴 > 「2024-25 横浜BC」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）,SUPPORTED,2026-12-01,
+B49W1E0826,Career,C003422,organization_id,ORG000762,B49W1S0080,基礎情報 > 高校：横須賀学院高等学校,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）
+B49W1E0827,Career,C003422,role,Player,B49W1S0080,基礎情報 > 高校：横須賀学院高等学校,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）
+B49W1E0828,Career,C003423,organization_id,ORG000030,B49W1S0080,基礎情報 > 大学：青山学院大学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）
+B49W1E0829,Career,C003423,role,Player,B49W1S0080,基礎情報 > 大学：青山学院大学,選手としての所属,SUPPORTED,2026-12-01,公式未確認：Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）
