@@ -36,7 +36,7 @@ Yuichiの指示（2026-09-29）「公開サイトにデプロイしてから、�
 | --- | --- | ---: | --- |
 | B.PREMIER（26クラブ） | batch_032（＋batch_007 wave_11の再確認25名） | 143 | Approval Sprint 009 承認・Master反映済み（2026-09-30） |
 | B.ONE（25クラブ） | batch_033（Yuichiの指示、2026-09-30） | 182 | Approval Sprint 010 承認・Master反映済み（2026-09-30） |
-| B.NEXT | 未着手 | — | — |
+| B.NEXT（4クラブ、日本国籍36名） | batch_048（Yuichiの指示、2026-12-01） | 22 | Approval Sprint 033 資料作成済み・HUMAN APPROVAL待ち（既登録12名、未登録2名：佐藤凰臥はプロフィール空欄、井手優希はP000075と同一人物） |
 
 ## 再利用のための型
 
