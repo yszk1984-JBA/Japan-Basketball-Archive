@@ -1,0 +1,3291 @@
+{
+ "batch": "049",
+ "sprint": "034",
+ "date": "2026-12-01",
+ "prefix": "B49W1",
+ "title": "B.LEAGUE（B1・B2）での所属が終わった選手 第1弾（在籍5シーズン以上、40名）",
+ "tier": "Tier 2",
+ "tier_reason": "生年月日・出身校の根拠がWikipedia日本語版（公式以外）だけのため（エスカレーション条件）。クラブ所属はB.LEAGUE公式の所属履歴",
+ "sources": {
+  "prof_10822": {
+   "title": "生原秀将 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=10822"
+  },
+  "wiki_10822": {
+   "title": "Wikipedia日本語版「生原秀将」（版ID 111561787）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111561787"
+  },
+  "prof_8518": {
+   "title": "大塚勇人 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8518"
+  },
+  "wiki_8518": {
+   "title": "Wikipedia日本語版「大塚勇人」（版ID 110519564）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=110519564"
+  },
+  "prof_8536": {
+   "title": "谷直樹 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8536"
+  },
+  "wiki_8536": {
+   "title": "Wikipedia日本語版「谷直樹」（版ID 110951937）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=110951937"
+  },
+  "prof_8580": {
+   "title": "西村文男 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8580"
+  },
+  "wiki_8580": {
+   "title": "Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=110527099"
+  },
+  "prof_8677": {
+   "title": "菅野翔太 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8677"
+  },
+  "wiki_8677": {
+   "title": "Wikipedia日本語版「菅野翔太」（版ID 109499859）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=109499859"
+  },
+  "prof_8684": {
+   "title": "橋本尚明 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8684"
+  },
+  "wiki_8684": {
+   "title": "Wikipedia日本語版「橋本尚明」（版ID 111667536）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111667536"
+  },
+  "prof_9032": {
+   "title": "菊地祥平 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=9032"
+  },
+  "wiki_9032": {
+   "title": "Wikipedia日本語版「菊地祥平」（版ID 111513584）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111513584"
+  },
+  "prof_15757": {
+   "title": "石井峻平 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=15757"
+  },
+  "wiki_15757": {
+   "title": "Wikipedia日本語版「石井峻平」（版ID 109772600）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=109772600"
+  },
+  "prof_8449": {
+   "title": "大塚裕土 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8449"
+  },
+  "wiki_8449": {
+   "title": "Wikipedia日本語版「大塚裕土」（版ID 111432120）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111432120"
+  },
+  "prof_8590": {
+   "title": "狩俣昌也 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8590"
+  },
+  "wiki_8590": {
+   "title": "Wikipedia日本語版「狩俣昌也」（版ID 111511500）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111511500"
+  },
+  "prof_9310": {
+   "title": "山下泰弘 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=9310"
+  },
+  "wiki_9310": {
+   "title": "Wikipedia日本語版「山下泰弘」（版ID 111565264）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111565264"
+  },
+  "prof_8479": {
+   "title": "菊池真人 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8479"
+  },
+  "wiki_8479": {
+   "title": "Wikipedia日本語版「菊池真人」（版ID 106272402）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=106272402"
+  },
+  "prof_8565": {
+   "title": "太田敦也 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8565"
+  },
+  "wiki_8565": {
+   "title": "Wikipedia日本語版「太田敦也」（版ID 111513834）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111513834"
+  },
+  "prof_8588": {
+   "title": "柏木真介 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8588"
+  },
+  "wiki_8588": {
+   "title": "Wikipedia日本語版「柏木真介」（版ID 111572518）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111572518"
+  },
+  "prof_8614": {
+   "title": "山本柊輔 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8614"
+  },
+  "wiki_8614": {
+   "title": "Wikipedia日本語版「山本柊輔」（版ID 105262011）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=105262011"
+  },
+  "prof_8662": {
+   "title": "満原優樹 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8662"
+  },
+  "wiki_8662": {
+   "title": "Wikipedia日本語版「満原優樹」（版ID 108407700）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=108407700"
+  },
+  "prof_8739": {
+   "title": "中務敏宏 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8739"
+  },
+  "wiki_8739": {
+   "title": "Wikipedia日本語版「中務敏宏」（版ID 111561724）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111561724"
+  },
+  "prof_9347": {
+   "title": "中西良太 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=9347"
+  },
+  "wiki_9347": {
+   "title": "Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111509619"
+  },
+  "prof_8452": {
+   "title": "アイラ・ブラウン 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8452"
+  },
+  "wiki_8452": {
+   "title": "Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111810701"
+  },
+  "prof_8542": {
+   "title": "下山大地 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8542"
+  },
+  "wiki_8542": {
+   "title": "Wikipedia日本語版「下山大地」（版ID 107470331）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=107470331"
+  },
+  "prof_8446": {
+   "title": "伊藤駿 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8446"
+  },
+  "wiki_8446": {
+   "title": "Wikipedia日本語版「伊藤駿」（版ID 111540592）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111540592"
+  },
+  "prof_8451": {
+   "title": "藤髙宗一郎 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8451"
+  },
+  "wiki_8451": {
+   "title": "Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=109482739"
+  },
+  "prof_8476": {
+   "title": "池田雄一 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8476"
+  },
+  "wiki_8476": {
+   "title": "Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=109646944"
+  },
+  "prof_8478": {
+   "title": "柳川龍之介 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8478"
+  },
+  "wiki_8478": {
+   "title": "Wikipedia日本語版「柳川龍之介」（版ID 111541647）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111541647"
+  },
+  "prof_8509": {
+   "title": "桜井良太 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8509"
+  },
+  "wiki_8509": {
+   "title": "Wikipedia日本語版「桜井良太」（版ID 111796334）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111796334"
+  },
+  "prof_8528": {
+   "title": "田中成也 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8528"
+  },
+  "wiki_8528": {
+   "title": "Wikipedia日本語版「田中成也」（版ID 111565345）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111565345"
+  },
+  "prof_8531": {
+   "title": "坂田央 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8531"
+  },
+  "wiki_8531": {
+   "title": "Wikipedia日本語版「坂田央」（版ID 111513896）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111513896"
+  },
+  "prof_8535": {
+   "title": "松崎賢人 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8535"
+  },
+  "wiki_8535": {
+   "title": "Wikipedia日本語版「松崎賢人」（版ID 109726621）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=109726621"
+  },
+  "prof_8604": {
+   "title": "眞庭城聖 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8604"
+  },
+  "wiki_8604": {
+   "title": "Wikipedia日本語版「眞庭城聖」（版ID 102457090）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=102457090"
+  },
+  "prof_8671": {
+   "title": "鈴木大 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8671"
+  },
+  "wiki_8671": {
+   "title": "Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=109359873"
+  },
+  "prof_8681": {
+   "title": "綿貫瞬 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8681"
+  },
+  "wiki_8681": {
+   "title": "Wikipedia日本語版「綿貫瞬」（版ID 104276198）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=104276198"
+  },
+  "prof_8688": {
+   "title": "根來新之助 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8688"
+  },
+  "wiki_8688": {
+   "title": "Wikipedia日本語版「根來新之助」（版ID 110112896）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=110112896"
+  },
+  "prof_9030": {
+   "title": "二ノ宮康平 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=9030"
+  },
+  "wiki_9030": {
+   "title": "Wikipedia日本語版「二ノ宮康平」（版ID 111561424）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111561424"
+  },
+  "prof_9352": {
+   "title": "福田真生 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=9352"
+  },
+  "wiki_9352": {
+   "title": "Wikipedia日本語版「福田真生」（版ID 111540608）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111540608"
+  },
+  "prof_10881": {
+   "title": "仁平拓海 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=10881"
+  },
+  "wiki_10881": {
+   "title": "Wikipedia日本語版「仁平拓海」（版ID 111514020）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111514020"
+  },
+  "prof_8526": {
+   "title": "武藤修平 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8526"
+  },
+  "wiki_8526": {
+   "title": "Wikipedia日本語版「武藤修平」（版ID 111562008）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111562008"
+  },
+  "prof_8537": {
+   "title": "坂井レオ 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8537"
+  },
+  "wiki_8537": {
+   "title": "Wikipedia日本語版「坂井レオ」（版ID 111273176）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111273176"
+  },
+  "prof_8547": {
+   "title": "西山達哉 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8547"
+  },
+  "wiki_8547": {
+   "title": "Wikipedia日本語版「西山達哉」（版ID 106495051）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=106495051"
+  },
+  "prof_8557": {
+   "title": "村越圭佑 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8557"
+  },
+  "wiki_8557": {
+   "title": "Wikipedia日本語版「村越圭佑」（版ID 109788989）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=109788989"
+  },
+  "prof_20025": {
+   "title": "ナナーダニエル弾 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=20025"
+  },
+  "wiki_20025": {
+   "title": "Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）",
+   "publisher": "Wikipedia",
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=111297746"
+  }
+ },
+ "new_persons": [
+  {
+   "person_id": "P000593",
+   "name": "生原 秀将",
+   "source": "prof_10822",
+   "locator": "基本情報 > 選手名：生原秀将",
+   "birth_date": "1994-05-24",
+   "birth_source": "wiki_10822",
+   "birth_locator": "基礎情報 > 生年月日：1994年5月24日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「生原秀将」（版ID 111561787）"
+  },
+  {
+   "person_id": "P000594",
+   "name": "大塚 勇人",
+   "source": "prof_8518",
+   "locator": "基本情報 > 選手名：大塚勇人",
+   "birth_date": "1990-04-03",
+   "birth_source": "wiki_8518",
+   "birth_locator": "基礎情報 > 生年月日：1990年4月3日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「大塚勇人」（版ID 110519564）"
+  },
+  {
+   "person_id": "P000595",
+   "name": "谷 直樹",
+   "source": "prof_8536",
+   "locator": "基本情報 > 選手名：谷直樹",
+   "birth_date": "1988-07-03",
+   "birth_source": "wiki_8536",
+   "birth_locator": "基礎情報 > 生年月日：1988年7月3日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「谷直樹」（版ID 110951937）"
+  },
+  {
+   "person_id": "P000596",
+   "name": "西村 文男",
+   "source": "prof_8580",
+   "locator": "基本情報 > 選手名：西村文男",
+   "birth_date": "1986-09-24",
+   "birth_source": "wiki_8580",
+   "birth_locator": "基礎情報 > 生年月日：1986年9月24日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）"
+  },
+  {
+   "person_id": "P000597",
+   "name": "菅野 翔太",
+   "source": "prof_8677",
+   "locator": "基本情報 > 選手名：菅野翔太",
+   "birth_date": "1992-01-12",
+   "birth_source": "wiki_8677",
+   "birth_locator": "基礎情報 > 生年月日：1992年1月12日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「菅野翔太」（版ID 109499859）"
+  },
+  {
+   "person_id": "P000598",
+   "name": "橋本 尚明",
+   "source": "prof_8684",
+   "locator": "基本情報 > 選手名：橋本尚明",
+   "birth_date": "1992-09-21",
+   "birth_source": "wiki_8684",
+   "birth_locator": "基礎情報 > 生年月日：1992年9月21日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「橋本尚明」（版ID 111667536）"
+  },
+  {
+   "person_id": "P000599",
+   "name": "菊地 祥平",
+   "source": "prof_9032",
+   "locator": "基本情報 > 選手名：菊地祥平",
+   "birth_date": "1984-08-27",
+   "birth_source": "wiki_9032",
+   "birth_locator": "基礎情報 > 生年月日：1984年8月27日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「菊地祥平」（版ID 111513584）"
+  },
+  {
+   "person_id": "P000600",
+   "name": "石井 峻平",
+   "source": "prof_15757",
+   "locator": "基本情報 > 選手名：石井峻平",
+   "birth_date": "1995-07-13",
+   "birth_source": "wiki_15757",
+   "birth_locator": "基礎情報 > 生年月日：1995年7月13日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「石井峻平」（版ID 109772600）"
+  },
+  {
+   "person_id": "P000601",
+   "name": "大塚 裕土",
+   "source": "prof_8449",
+   "locator": "基本情報 > 選手名：大塚裕土",
+   "birth_date": "1987-08-23",
+   "birth_source": "wiki_8449",
+   "birth_locator": "基礎情報 > 生年月日：1987年8月23日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「大塚裕土」（版ID 111432120）"
+  },
+  {
+   "person_id": "P000602",
+   "name": "狩俣 昌也",
+   "source": "prof_8590",
+   "locator": "基本情報 > 選手名：狩俣昌也",
+   "birth_date": "1988-04-28",
+   "birth_source": "wiki_8590",
+   "birth_locator": "基礎情報 > 生年月日：1988年4月28日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「狩俣昌也」（版ID 111511500）"
+  },
+  {
+   "person_id": "P000603",
+   "name": "山下 泰弘",
+   "source": "prof_9310",
+   "locator": "基本情報 > 選手名：山下泰弘",
+   "birth_date": "1986-05-19",
+   "birth_source": "wiki_9310",
+   "birth_locator": "基礎情報 > 生年月日：1986年5月19日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「山下泰弘」（版ID 111565264）"
+  },
+  {
+   "person_id": "P000604",
+   "name": "菊池 真人",
+   "source": "prof_8479",
+   "locator": "基本情報 > 選手名：菊池真人",
+   "birth_date": "1989-06-18",
+   "birth_source": "wiki_8479",
+   "birth_locator": "基礎情報 > 生年月日：1989年6月18日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「菊池真人」（版ID 106272402）"
+  },
+  {
+   "person_id": "P000605",
+   "name": "太田 敦也",
+   "source": "prof_8565",
+   "locator": "基本情報 > 選手名：太田敦也",
+   "birth_date": "1984-06-04",
+   "birth_source": "wiki_8565",
+   "birth_locator": "基礎情報 > 生年月日：1984年6月4日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「太田敦也」（版ID 111513834）"
+  },
+  {
+   "person_id": "P000606",
+   "name": "柏木 真介",
+   "source": "prof_8588",
+   "locator": "基本情報 > 選手名：柏木真介",
+   "birth_date": "1981-12-22",
+   "birth_source": "wiki_8588",
+   "birth_locator": "基礎情報 > 生年月日：1981年12月22日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「柏木真介」（版ID 111572518）"
+  },
+  {
+   "person_id": "P000607",
+   "name": "山本 柊輔",
+   "source": "prof_8614",
+   "locator": "基本情報 > 選手名：山本柊輔",
+   "birth_date": "1993-11-04",
+   "birth_source": "wiki_8614",
+   "birth_locator": "基礎情報 > 生年月日：1993年11月4日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「山本柊輔」（版ID 105262011）"
+  },
+  {
+   "person_id": "P000608",
+   "name": "満原 優樹",
+   "source": "prof_8662",
+   "locator": "基本情報 > 選手名：満原優樹",
+   "birth_date": "1989-12-27",
+   "birth_source": "wiki_8662",
+   "birth_locator": "基礎情報 > 生年月日：1989年12月27日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「満原優樹」（版ID 108407700）"
+  },
+  {
+   "person_id": "P000609",
+   "name": "中務 敏宏",
+   "source": "prof_8739",
+   "locator": "基本情報 > 選手名：中務敏宏",
+   "birth_date": "1986-04-18",
+   "birth_source": "wiki_8739",
+   "birth_locator": "基礎情報 > 生年月日：1986年4月18日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「中務敏宏」（版ID 111561724）"
+  },
+  {
+   "person_id": "P000610",
+   "name": "中西 良太",
+   "source": "prof_9347",
+   "locator": "基本情報 > 選手名：中西良太",
+   "birth_date": "1988-12-24",
+   "birth_source": "wiki_9347",
+   "birth_locator": "基礎情報 > 生年月日：1988年12月24日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）"
+  },
+  {
+   "person_id": "P000611",
+   "name": "アイラ・ブラウン",
+   "source": "prof_8452",
+   "locator": "基本情報 > 選手名：アイラ・ブラウン",
+   "birth_date": "1982-08-03",
+   "birth_source": "wiki_8452",
+   "birth_locator": "基礎情報 > 生年月日：1982年8月3日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）"
+  },
+  {
+   "person_id": "P000612",
+   "name": "下山 大地",
+   "source": "prof_8542",
+   "locator": "基本情報 > 選手名：下山大地",
+   "birth_date": "1989-08-08",
+   "birth_source": "wiki_8542",
+   "birth_locator": "基礎情報 > 生年月日：1989年8月8日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「下山大地」（版ID 107470331）"
+  },
+  {
+   "person_id": "P000613",
+   "name": "伊藤 駿",
+   "source": "prof_8446",
+   "locator": "基本情報 > 選手名：伊藤駿",
+   "birth_date": "1990-02-14",
+   "birth_source": "wiki_8446",
+   "birth_locator": "基礎情報 > 生年月日：1990年2月14日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「伊藤駿」（版ID 111540592）"
+  },
+  {
+   "person_id": "P000614",
+   "name": "藤高 宗一郎",
+   "source": "prof_8451",
+   "locator": "基本情報 > 選手名：藤髙宗一郎",
+   "birth_date": "1991-10-11",
+   "birth_source": "wiki_8451",
+   "birth_locator": "基礎情報 > 生年月日：1991年10月11日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）"
+  },
+  {
+   "person_id": "P000615",
+   "name": "池田 雄一",
+   "source": "prof_8476",
+   "locator": "基本情報 > 選手名：池田雄一",
+   "birth_date": "1983-07-13",
+   "birth_source": "wiki_8476",
+   "birth_locator": "基礎情報 > 生年月日：1983年7月13日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）"
+  },
+  {
+   "person_id": "P000616",
+   "name": "柳川 龍之介",
+   "source": "prof_8478",
+   "locator": "基本情報 > 選手名：柳川龍之介",
+   "birth_date": "1991-06-11",
+   "birth_source": "wiki_8478",
+   "birth_locator": "基礎情報 > 生年月日：1991年6月11日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「柳川龍之介」（版ID 111541647）"
+  },
+  {
+   "person_id": "P000617",
+   "name": "桜井 良太",
+   "source": "prof_8509",
+   "locator": "基本情報 > 選手名：桜井良太",
+   "birth_date": "1983-03-13",
+   "birth_source": "wiki_8509",
+   "birth_locator": "基礎情報 > 生年月日：1983年3月13日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「桜井良太」（版ID 111796334）"
+  },
+  {
+   "person_id": "P000618",
+   "name": "田中 成也",
+   "source": "prof_8528",
+   "locator": "基本情報 > 選手名：田中成也",
+   "birth_date": "1991-08-24",
+   "birth_source": "wiki_8528",
+   "birth_locator": "基礎情報 > 生年月日：1991年8月24日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「田中成也」（版ID 111565345）"
+  },
+  {
+   "person_id": "P000619",
+   "name": "坂田 央",
+   "source": "prof_8531",
+   "locator": "基本情報 > 選手名：坂田央",
+   "birth_date": "1991-09-18",
+   "birth_source": "wiki_8531",
+   "birth_locator": "基礎情報 > 生年月日：1991年9月18日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「坂田央」（版ID 111513896）"
+  },
+  {
+   "person_id": "P000620",
+   "name": "松崎 賢人",
+   "source": "prof_8535",
+   "locator": "基本情報 > 選手名：松崎賢人",
+   "birth_date": "1988-05-17",
+   "birth_source": "wiki_8535",
+   "birth_locator": "基礎情報 > 生年月日：1988年5月17日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「松崎賢人」（版ID 109726621）"
+  },
+  {
+   "person_id": "P000621",
+   "name": "眞庭 城聖",
+   "source": "prof_8604",
+   "locator": "基本情報 > 選手名：眞庭城聖",
+   "birth_date": "1986-05-27",
+   "birth_source": "wiki_8604",
+   "birth_locator": "基礎情報 > 生年月日：1986年5月27日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「眞庭城聖」（版ID 102457090）"
+  },
+  {
+   "person_id": "P000622",
+   "name": "鈴木 大",
+   "source": "prof_8671",
+   "locator": "基本情報 > 選手名：鈴木大",
+   "birth_date": "1990-09-12",
+   "birth_source": "wiki_8671",
+   "birth_locator": "基礎情報 > 生年月日：1990年9月12日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）"
+  },
+  {
+   "person_id": "P000623",
+   "name": "綿貫 瞬",
+   "source": "prof_8681",
+   "locator": "基本情報 > 選手名：綿貫瞬",
+   "birth_date": "1987-11-02",
+   "birth_source": "wiki_8681",
+   "birth_locator": "基礎情報 > 生年月日：1987年11月2日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「綿貫瞬」（版ID 104276198）"
+  },
+  {
+   "person_id": "P000624",
+   "name": "根来 新之助",
+   "source": "prof_8688",
+   "locator": "基本情報 > 選手名：根來新之助",
+   "birth_date": "1987-08-19",
+   "birth_source": "wiki_8688",
+   "birth_locator": "基礎情報 > 生年月日：1987年8月19日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「根來新之助」（版ID 110112896）"
+  },
+  {
+   "person_id": "P000625",
+   "name": "二ノ宮 康平",
+   "source": "prof_9030",
+   "locator": "基本情報 > 選手名：二ノ宮康平",
+   "birth_date": "1988-08-01",
+   "birth_source": "wiki_9030",
+   "birth_locator": "基礎情報 > 生年月日：1988年8月1日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「二ノ宮康平」（版ID 111561424）"
+  },
+  {
+   "person_id": "P000626",
+   "name": "福田 真生",
+   "source": "prof_9352",
+   "locator": "基本情報 > 選手名：福田真生",
+   "birth_date": "1989-07-26",
+   "birth_source": "wiki_9352",
+   "birth_locator": "基礎情報 > 生年月日：1989年7月26日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「福田真生」（版ID 111540608）"
+  },
+  {
+   "person_id": "P000627",
+   "name": "仁平 拓海",
+   "source": "prof_10881",
+   "locator": "基本情報 > 選手名：仁平拓海",
+   "birth_date": "1994-06-20",
+   "birth_source": "wiki_10881",
+   "birth_locator": "基礎情報 > 生年月日：1994年6月20日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「仁平拓海」（版ID 111514020）"
+  },
+  {
+   "person_id": "P000628",
+   "name": "武藤 修平",
+   "source": "prof_8526",
+   "locator": "基本情報 > 選手名：武藤修平",
+   "birth_date": "1991-12-27",
+   "birth_source": "wiki_8526",
+   "birth_locator": "基礎情報 > 生年月日：1991年12月27日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「武藤修平」（版ID 111562008）"
+  },
+  {
+   "person_id": "P000629",
+   "name": "坂井 レオ",
+   "source": "prof_8537",
+   "locator": "基本情報 > 選手名：坂井レオ",
+   "birth_date": "1993-08-29",
+   "birth_source": "wiki_8537",
+   "birth_locator": "基礎情報 > 生年月日：1993年8月29日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「坂井レオ」（版ID 111273176）"
+  },
+  {
+   "person_id": "P000630",
+   "name": "西山 達哉",
+   "source": "prof_8547",
+   "locator": "基本情報 > 選手名：西山達哉",
+   "birth_date": "1988-07-20",
+   "birth_source": "wiki_8547",
+   "birth_locator": "基礎情報 > 生年月日：1988年7月20日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「西山達哉」（版ID 106495051）"
+  },
+  {
+   "person_id": "P000631",
+   "name": "村越 圭佑",
+   "source": "prof_8557",
+   "locator": "基本情報 > 選手名：村越圭佑",
+   "birth_date": "1994-03-16",
+   "birth_source": "wiki_8557",
+   "birth_locator": "基礎情報 > 生年月日：1994年3月16日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「村越圭佑」（版ID 109788989）"
+  },
+  {
+   "person_id": "P000632",
+   "name": "ナナー ダニエル弾",
+   "source": "prof_20025",
+   "locator": "基本情報 > 選手名：ナナーダニエル弾",
+   "birth_date": "1997-06-02",
+   "birth_source": "wiki_20025",
+   "birth_locator": "基礎情報 > 生年月日：1997年6月2日",
+   "birth_summary": "Wikipedia日本語版の基礎情報で生年月日を確認（B.LEAGUE公式プロフィールは空欄）",
+   "birth_note": "公式未確認：Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）"
+  }
+ ],
+ "new_orgs": [
+  {
+   "organization_id": "ORG000743",
+   "name": "徳島市立高等学校"
+  },
+  {
+   "organization_id": "ORG000744",
+   "name": "兵庫県立川西緑台高等学校"
+  },
+  {
+   "organization_id": "ORG000745",
+   "name": "甲南大学"
+  },
+  {
+   "organization_id": "ORG000746",
+   "name": "福島工業高校"
+  },
+  {
+   "organization_id": "ORG000747",
+   "name": "東北学院大学"
+  },
+  {
+   "organization_id": "ORG000748",
+   "name": "新潟県立長岡大手高等学校"
+  },
+  {
+   "organization_id": "ORG000749",
+   "name": "日本大学東北高等学校"
+  },
+  {
+   "organization_id": "ORG000750",
+   "name": "静岡県立清水東高等学校"
+  },
+  {
+   "organization_id": "ORG000751",
+   "name": "大阪府立八尾高等学校"
+  },
+  {
+   "organization_id": "ORG000752",
+   "name": "ウィリス高等学校"
+  },
+  {
+   "organization_id": "ORG000753",
+   "name": "フェニックス・カレッジ"
+  },
+  {
+   "organization_id": "ORG000754",
+   "name": "青森県立弘前高等学校"
+  },
+  {
+   "organization_id": "ORG000755",
+   "name": "岩手大学"
+  },
+  {
+   "organization_id": "ORG000756",
+   "name": "新潟市立高志高等学校"
+  },
+  {
+   "organization_id": "ORG000757",
+   "name": "福岡市立福翔高等学校"
+  },
+  {
+   "organization_id": "ORG000758",
+   "name": "神奈川県立霧が丘高等学校"
+  },
+  {
+   "organization_id": "ORG000759",
+   "name": "大阪府立岸和田高等学校"
+  },
+  {
+   "organization_id": "ORG000760",
+   "name": "北海道大麻高等学校"
+  },
+  {
+   "organization_id": "ORG000761",
+   "name": "大阪府立豊島高等学校"
+  },
+  {
+   "organization_id": "ORG000762",
+   "name": "横須賀学院高等学校"
+  }
+ ],
+ "careers": [
+  {
+   "career_id": "C003198",
+   "person_id": "P000593",
+   "organization_id": "ORG000047",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_10822",
+   "locator": "クラブ所属履歴 > 「2016-17 栃木」〜「2017-18 栃木」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 703に対応）"
+  },
+  {
+   "career_id": "C003199",
+   "person_id": "P000593",
+   "organization_id": "ORG000130",
+   "start": "2018",
+   "end": "2019",
+   "source": "prof_10822",
+   "locator": "クラブ所属履歴 > 「2018-19 三河」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）"
+  },
+  {
+   "career_id": "C003200",
+   "person_id": "P000593",
+   "organization_id": "ORG000055",
+   "start": "2019",
+   "end": "2022",
+   "source": "prof_10822",
+   "locator": "クラブ所属履歴 > 「2019-20 横浜」〜「2021-22 横浜BC」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）"
+  },
+  {
+   "career_id": "C003201",
+   "person_id": "P000593",
+   "organization_id": "ORG000150",
+   "start": "2022",
+   "end": "2026",
+   "source": "prof_10822",
+   "locator": "クラブ所属履歴 > 「2022-23 信州」〜「2025-26 信州」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）"
+  },
+  {
+   "career_id": "C003202",
+   "person_id": "P000593",
+   "organization_id": "ORG000743",
+   "start": "",
+   "end": "",
+   "source": "wiki_10822",
+   "locator": "基礎情報 > 高校：徳島市立高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「生原秀将」（版ID 111561787）"
+  },
+  {
+   "career_id": "C003203",
+   "person_id": "P000593",
+   "organization_id": "ORG000166",
+   "start": "",
+   "end": "",
+   "source": "wiki_10822",
+   "locator": "基礎情報 > 大学：筑波大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「生原秀将」（版ID 111561787）"
+  },
+  {
+   "career_id": "C003204",
+   "person_id": "P000594",
+   "organization_id": "ORG000180",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8518",
+   "locator": "クラブ所属履歴 > 「2016-17 FE名古屋」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）"
+  },
+  {
+   "career_id": "C003205",
+   "person_id": "P000594",
+   "organization_id": "ORG000137",
+   "start": "2017",
+   "end": "2018",
+   "source": "prof_8518",
+   "locator": "クラブ所属履歴 > 「2017-18 秋田」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）"
+  },
+  {
+   "career_id": "C003206",
+   "person_id": "P000594",
+   "organization_id": "ORG000043",
+   "start": "2017",
+   "end": "2019",
+   "source": "prof_8518",
+   "locator": "クラブ所属履歴 > 「2017-18 西宮」〜「2018-19 西宮」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）"
+  },
+  {
+   "career_id": "C003207",
+   "person_id": "P000594",
+   "organization_id": "ORG000182",
+   "start": "2019",
+   "end": "2020",
+   "source": "prof_8518",
+   "locator": "クラブ所属履歴 > 「2019-20 青森」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）"
+  },
+  {
+   "career_id": "C003208",
+   "person_id": "P000594",
+   "organization_id": "ORG000171",
+   "start": "2020",
+   "end": "2021",
+   "source": "prof_8518",
+   "locator": "クラブ所属履歴 > 「2020-21 奈良」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）"
+  },
+  {
+   "career_id": "C003209",
+   "person_id": "P000594",
+   "organization_id": "ORG000040",
+   "start": "2021",
+   "end": "2023",
+   "source": "prof_8518",
+   "locator": "クラブ所属履歴 > 「2021-22 福岡」〜「2022-23 福岡」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）"
+  },
+  {
+   "career_id": "C003210",
+   "person_id": "P000594",
+   "organization_id": "ORG000227",
+   "start": "2023",
+   "end": "2024",
+   "source": "prof_8518",
+   "locator": "クラブ所属履歴 > 「2023-24 静岡」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）"
+  },
+  {
+   "career_id": "C003211",
+   "person_id": "P000594",
+   "organization_id": "ORG000171",
+   "start": "2024",
+   "end": "2026",
+   "source": "prof_8518",
+   "locator": "クラブ所属履歴 > 「2024-25 奈良」〜「2025-26 奈良」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）"
+  },
+  {
+   "career_id": "C003212",
+   "person_id": "P000594",
+   "organization_id": "ORG000127",
+   "start": "",
+   "end": "",
+   "source": "wiki_8518",
+   "locator": "基礎情報 > 高校：福岡大学附属大濠高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「大塚勇人」（版ID 110519564）"
+  },
+  {
+   "career_id": "C003213",
+   "person_id": "P000594",
+   "organization_id": "ORG000136",
+   "start": "",
+   "end": "",
+   "source": "wiki_8518",
+   "locator": "基礎情報 > 大学：早稲田大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「大塚勇人」（版ID 110519564）"
+  },
+  {
+   "career_id": "C003214",
+   "person_id": "P000595",
+   "organization_id": "ORG000043",
+   "start": "2016",
+   "end": "2026",
+   "source": "prof_8536",
+   "locator": "クラブ所属履歴 > 「2016-17 西宮」〜「2025-26 神戸」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）"
+  },
+  {
+   "career_id": "C003215",
+   "person_id": "P000595",
+   "organization_id": "ORG000744",
+   "start": "",
+   "end": "",
+   "source": "wiki_8536",
+   "locator": "基礎情報 > 高校：兵庫県立川西緑台高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「谷直樹」（版ID 110951937）"
+  },
+  {
+   "career_id": "C003216",
+   "person_id": "P000595",
+   "organization_id": "ORG000745",
+   "start": "",
+   "end": "",
+   "source": "wiki_8536",
+   "locator": "基礎情報 > 大学：甲南大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「谷直樹」（版ID 110951937）"
+  },
+  {
+   "career_id": "C003217",
+   "person_id": "P000596",
+   "organization_id": "ORG000118",
+   "start": "2016",
+   "end": "2026",
+   "source": "prof_8580",
+   "locator": "クラブ所属履歴 > 「2016-17 千葉」〜「2025-26 千葉J」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 704に対応）"
+  },
+  {
+   "career_id": "C003218",
+   "person_id": "P000596",
+   "organization_id": "ORG000120",
+   "start": "",
+   "end": "",
+   "source": "wiki_8580",
+   "locator": "基礎情報 > 高校：北陸高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）"
+  },
+  {
+   "career_id": "C003219",
+   "person_id": "P000596",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "wiki_8580",
+   "locator": "基礎情報 > 大学：東海大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「西村文男 (バスケットボール)」（版ID 110527099）"
+  },
+  {
+   "career_id": "C003220",
+   "person_id": "P000597",
+   "organization_id": "ORG000202",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_8677",
+   "locator": "クラブ所属履歴 > 「2016-17 福島」〜「2017-18 福島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）"
+  },
+  {
+   "career_id": "C003221",
+   "person_id": "P000597",
+   "organization_id": "ORG000097",
+   "start": "2018",
+   "end": "2020",
+   "source": "prof_8677",
+   "locator": "クラブ所属履歴 > 「2018-19 三遠」〜「2019-20 三遠」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）"
+  },
+  {
+   "career_id": "C003222",
+   "person_id": "P000597",
+   "organization_id": "ORG000202",
+   "start": "2020",
+   "end": "2025",
+   "source": "prof_8677",
+   "locator": "クラブ所属履歴 > 「2020-21 福島」〜「2024-25 福島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）"
+  },
+  {
+   "career_id": "C003223",
+   "person_id": "P000597",
+   "organization_id": "ORG000135",
+   "start": "2025",
+   "end": "2026",
+   "source": "prof_8677",
+   "locator": "クラブ所属履歴 > 「2025-26 長崎」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2488に対応）"
+  },
+  {
+   "career_id": "C003224",
+   "person_id": "P000597",
+   "organization_id": "ORG000746",
+   "start": "",
+   "end": "",
+   "source": "wiki_8677",
+   "locator": "基礎情報 > 高校：福島工業高校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「菅野翔太」（版ID 109499859）"
+  },
+  {
+   "career_id": "C003225",
+   "person_id": "P000597",
+   "organization_id": "ORG000747",
+   "start": "",
+   "end": "",
+   "source": "wiki_8677",
+   "locator": "基礎情報 > 大学：東北学院大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「菅野翔太」（版ID 109499859）"
+  },
+  {
+   "career_id": "C003226",
+   "person_id": "P000598",
+   "organization_id": "ORG000142",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8684",
+   "locator": "クラブ所属履歴 > 「2016-17 大阪」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）"
+  },
+  {
+   "career_id": "C003227",
+   "person_id": "P000598",
+   "organization_id": "ORG000149",
+   "start": "2017",
+   "end": "2018",
+   "source": "prof_8684",
+   "locator": "クラブ所属履歴 > 「2017-18 富山」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）"
+  },
+  {
+   "career_id": "C003228",
+   "person_id": "P000598",
+   "organization_id": "ORG000055",
+   "start": "2018",
+   "end": "2020",
+   "source": "prof_8684",
+   "locator": "クラブ所属履歴 > 「2018-19 横浜」〜「2019-20 横浜」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）"
+  },
+  {
+   "career_id": "C003229",
+   "person_id": "P000598",
+   "organization_id": "ORG000155",
+   "start": "2020",
+   "end": "2021",
+   "source": "prof_8684",
+   "locator": "クラブ所属履歴 > 「2020-21 島根」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）"
+  },
+  {
+   "career_id": "C003230",
+   "person_id": "P000598",
+   "organization_id": "ORG000202",
+   "start": "2021",
+   "end": "2023",
+   "source": "prof_8684",
+   "locator": "クラブ所属履歴 > 「2021-22 福島」〜「2022-23 福島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）"
+  },
+  {
+   "career_id": "C003231",
+   "person_id": "P000598",
+   "organization_id": "ORG000227",
+   "start": "2023",
+   "end": "2026",
+   "source": "prof_8684",
+   "locator": "クラブ所属履歴 > 「2023-24 静岡」〜「2025-26 静岡」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）"
+  },
+  {
+   "career_id": "C003232",
+   "person_id": "P000598",
+   "organization_id": "ORG000156",
+   "start": "",
+   "end": "",
+   "source": "wiki_8684",
+   "locator": "本文 > 経歴：2008年4月、尽誠学園高校に進学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「橋本尚明」（版ID 111667536）"
+  },
+  {
+   "career_id": "C003233",
+   "person_id": "P000599",
+   "organization_id": "ORG000109",
+   "start": "2016",
+   "end": "2022",
+   "source": "prof_9032",
+   "locator": "クラブ所属履歴 > 「2016-17 A東京」〜「2021-22 A東京」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）"
+  },
+  {
+   "career_id": "C003234",
+   "person_id": "P000599",
+   "organization_id": "ORG000190",
+   "start": "2022",
+   "end": "2024",
+   "source": "prof_9032",
+   "locator": "クラブ所属履歴 > 「2022-23 越谷」〜「2023-24 越谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 745に対応）"
+  },
+  {
+   "career_id": "C003235",
+   "person_id": "P000599",
+   "organization_id": "ORG000109",
+   "start": "2024",
+   "end": "2026",
+   "source": "prof_9032",
+   "locator": "クラブ所属履歴 > 「2024-25 A東京」〜「2025-26 A東京」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）"
+  },
+  {
+   "career_id": "C003236",
+   "person_id": "P000599",
+   "organization_id": "ORG000471",
+   "start": "",
+   "end": "",
+   "source": "wiki_9032",
+   "locator": "基礎情報 > 高校：日本大学山形高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「菊地祥平」（版ID 111513584）"
+  },
+  {
+   "career_id": "C003237",
+   "person_id": "P000599",
+   "organization_id": "ORG000121",
+   "start": "",
+   "end": "",
+   "source": "wiki_9032",
+   "locator": "基礎情報 > 大学：日本大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「菊地祥平」（版ID 111513584）"
+  },
+  {
+   "career_id": "C003238",
+   "person_id": "P000600",
+   "organization_id": "ORG000046",
+   "start": "2017",
+   "end": "2018",
+   "source": "prof_15757",
+   "locator": "クラブ所属履歴 > 「2017-18 東京Z」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）"
+  },
+  {
+   "career_id": "C003239",
+   "person_id": "P000600",
+   "organization_id": "ORG000052",
+   "start": "2018",
+   "end": "2021",
+   "source": "prof_15757",
+   "locator": "クラブ所属履歴 > 「2018-19 新潟」〜「2020-21 新潟」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）"
+  },
+  {
+   "career_id": "C003240",
+   "person_id": "P000600",
+   "organization_id": "ORG000091",
+   "start": "2021",
+   "end": "2023",
+   "source": "prof_15757",
+   "locator": "クラブ所属履歴 > 「2021-22 愛媛」〜「2022-23 愛媛」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）"
+  },
+  {
+   "career_id": "C003241",
+   "person_id": "P000600",
+   "organization_id": "ORG000171",
+   "start": "2023",
+   "end": "2026",
+   "source": "prof_15757",
+   "locator": "クラブ所属履歴 > 「2023-24 奈良」〜「2025-26 奈良」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）"
+  },
+  {
+   "career_id": "C003242",
+   "person_id": "P000600",
+   "organization_id": "ORG000748",
+   "start": "",
+   "end": "",
+   "source": "wiki_15757",
+   "locator": "基礎情報 > 高校：新潟県立長岡大手高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「石井峻平」（版ID 109772600）"
+  },
+  {
+   "career_id": "C003243",
+   "person_id": "P000600",
+   "organization_id": "ORG000212",
+   "start": "",
+   "end": "",
+   "source": "wiki_15757",
+   "locator": "基礎情報 > 大学：駒澤大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「石井峻平」（版ID 109772600）"
+  },
+  {
+   "career_id": "C003244",
+   "person_id": "P000601",
+   "organization_id": "ORG000114",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8449",
+   "locator": "クラブ所属履歴 > 「2016-17 SR渋谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）"
+  },
+  {
+   "career_id": "C003245",
+   "person_id": "P000601",
+   "organization_id": "ORG000149",
+   "start": "2017",
+   "end": "2019",
+   "source": "prof_8449",
+   "locator": "クラブ所属履歴 > 「2017-18 富山」〜「2018-19 富山」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）"
+  },
+  {
+   "career_id": "C003246",
+   "person_id": "P000601",
+   "organization_id": "ORG000122",
+   "start": "2019",
+   "end": "2021",
+   "source": "prof_8449",
+   "locator": "クラブ所属履歴 > 「2019-20 川崎」〜「2020-21 川崎」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 727に対応）"
+  },
+  {
+   "career_id": "C003247",
+   "person_id": "P000601",
+   "organization_id": "ORG000144",
+   "start": "2021",
+   "end": "2026",
+   "source": "prof_8449",
+   "locator": "クラブ所属履歴 > 「2021-22 A千葉」〜「2025-26 A千葉」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2486に対応）"
+  },
+  {
+   "career_id": "C003248",
+   "person_id": "P000601",
+   "organization_id": "ORG000243",
+   "start": "",
+   "end": "",
+   "source": "wiki_8449",
+   "locator": "基礎情報 > 高校（東海大学付属第四高等学校）：東海大学付属札幌高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「大塚裕土」（版ID 111432120）"
+  },
+  {
+   "career_id": "C003249",
+   "person_id": "P000601",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "wiki_8449",
+   "locator": "基礎情報 > 大学：東海大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「大塚裕土」（版ID 111432120）"
+  },
+  {
+   "career_id": "C003250",
+   "person_id": "P000602",
+   "organization_id": "ORG000130",
+   "start": "2016",
+   "end": "2019",
+   "source": "prof_8590",
+   "locator": "クラブ所属履歴 > 「2016-17 三河」〜「2018-19 三河」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）"
+  },
+  {
+   "career_id": "C003251",
+   "person_id": "P000602",
+   "organization_id": "ORG000153",
+   "start": "2019",
+   "end": "2021",
+   "source": "prof_8590",
+   "locator": "クラブ所属履歴 > 「2019-20 滋賀」〜「2020-21 滋賀」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）"
+  },
+  {
+   "career_id": "C003252",
+   "person_id": "P000602",
+   "organization_id": "ORG000135",
+   "start": "2021",
+   "end": "2026",
+   "source": "prof_8590",
+   "locator": "クラブ所属履歴 > 「2021-22 長崎」〜「2025-26 長崎」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2488に対応）"
+  },
+  {
+   "career_id": "C003253",
+   "person_id": "P000602",
+   "organization_id": "ORG000272",
+   "start": "",
+   "end": "",
+   "source": "wiki_8590",
+   "locator": "基礎情報 > 高校（興南高校）：興南高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「狩俣昌也」（版ID 111511500）"
+  },
+  {
+   "career_id": "C003254",
+   "person_id": "P000602",
+   "organization_id": "ORG000404",
+   "start": "",
+   "end": "",
+   "source": "wiki_8590",
+   "locator": "基礎情報 > 大学：国際武道大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「狩俣昌也」（版ID 111511500）"
+  },
+  {
+   "career_id": "C003255",
+   "person_id": "P000603",
+   "organization_id": "ORG000040",
+   "start": "2016",
+   "end": "2019",
+   "source": "prof_9310",
+   "locator": "クラブ所属履歴 > 「2016-17 福岡」〜「2018-19 福岡」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）"
+  },
+  {
+   "career_id": "C003256",
+   "person_id": "P000603",
+   "organization_id": "ORG000155",
+   "start": "2019",
+   "end": "2022",
+   "source": "prof_9310",
+   "locator": "クラブ所属履歴 > 「2019-20 島根」〜「2021-22 島根」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）"
+  },
+  {
+   "career_id": "C003257",
+   "person_id": "P000603",
+   "organization_id": "ORG000048",
+   "start": "2022",
+   "end": "2026",
+   "source": "prof_9310",
+   "locator": "クラブ所属履歴 > 「2022-23 佐賀」〜「2025-26 佐賀」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）"
+  },
+  {
+   "career_id": "C003258",
+   "person_id": "P000603",
+   "organization_id": "ORG000127",
+   "start": "",
+   "end": "",
+   "source": "wiki_9310",
+   "locator": "基礎情報 > 高校：福岡大学附属大濠高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「山下泰弘」（版ID 111565264）"
+  },
+  {
+   "career_id": "C003259",
+   "person_id": "P000603",
+   "organization_id": "ORG000124",
+   "start": "",
+   "end": "",
+   "source": "wiki_9310",
+   "locator": "基礎情報 > 大学：明治大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「山下泰弘」（版ID 111565264）"
+  },
+  {
+   "career_id": "C003260",
+   "person_id": "P000604",
+   "organization_id": "ORG000132",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8479",
+   "locator": "クラブ所属履歴 > 「2016-17 仙台」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）"
+  },
+  {
+   "career_id": "C003261",
+   "person_id": "P000604",
+   "organization_id": "ORG000114",
+   "start": "2017",
+   "end": "2018",
+   "source": "prof_8479",
+   "locator": "クラブ所属履歴 > 「2017-18 SR渋谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）"
+  },
+  {
+   "career_id": "C003262",
+   "person_id": "P000604",
+   "organization_id": "ORG000054",
+   "start": "2018",
+   "end": "2025",
+   "source": "prof_8479",
+   "locator": "クラブ所属履歴 > 「2018-19 名古屋D」〜「2024-25 名古屋D」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）"
+  },
+  {
+   "career_id": "C003263",
+   "person_id": "P000604",
+   "organization_id": "ORG000749",
+   "start": "",
+   "end": "",
+   "source": "wiki_8479",
+   "locator": "基礎情報 > 高校：日本大学東北高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「菊池真人」（版ID 106272402）"
+  },
+  {
+   "career_id": "C003264",
+   "person_id": "P000605",
+   "organization_id": "ORG000097",
+   "start": "2016",
+   "end": "2025",
+   "source": "prof_8565",
+   "locator": "クラブ所属履歴 > 「2016-17 三遠」〜「2024-25 三遠」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）"
+  },
+  {
+   "career_id": "C003265",
+   "person_id": "P000605",
+   "organization_id": "ORG000275",
+   "start": "",
+   "end": "",
+   "source": "wiki_8565",
+   "locator": "本文 > 経歴：2000年4月、千葉県の柏市立柏高等学校に進学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「太田敦也」（版ID 111513834）"
+  },
+  {
+   "career_id": "C003266",
+   "person_id": "P000605",
+   "organization_id": "ORG000121",
+   "start": "",
+   "end": "",
+   "source": "wiki_8565",
+   "locator": "基礎情報 > 出身：日本大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「太田敦也」（版ID 111513834）"
+  },
+  {
+   "career_id": "C003267",
+   "person_id": "P000606",
+   "organization_id": "ORG000130",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8588",
+   "locator": "クラブ所属履歴 > 「2016-17 三河」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）"
+  },
+  {
+   "career_id": "C003268",
+   "person_id": "P000606",
+   "organization_id": "ORG000054",
+   "start": "2017",
+   "end": "2018",
+   "source": "prof_8588",
+   "locator": "クラブ所属履歴 > 「2017-18 名古屋D」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）"
+  },
+  {
+   "career_id": "C003269",
+   "person_id": "P000606",
+   "organization_id": "ORG000052",
+   "start": "2018",
+   "end": "2020",
+   "source": "prof_8588",
+   "locator": "クラブ所属履歴 > 「2018-19 新潟」〜「2019-20 新潟」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）"
+  },
+  {
+   "career_id": "C003270",
+   "person_id": "P000606",
+   "organization_id": "ORG000130",
+   "start": "2020",
+   "end": "2024",
+   "source": "prof_8588",
+   "locator": "クラブ所属履歴 > 「2020-21 三河」〜「2023-24 三河」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）"
+  },
+  {
+   "career_id": "C003271",
+   "person_id": "P000606",
+   "organization_id": "ORG000097",
+   "start": "2024",
+   "end": "2025",
+   "source": "prof_8588",
+   "locator": "クラブ所属履歴 > 「2024-25 三遠」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）"
+  },
+  {
+   "career_id": "C003272",
+   "person_id": "P000607",
+   "organization_id": "ORG000181",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_8614",
+   "locator": "クラブ所属履歴 > 「2016-17 山形」〜「2017-18 山形」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）"
+  },
+  {
+   "career_id": "C003273",
+   "person_id": "P000607",
+   "organization_id": "ORG000092",
+   "start": "2018",
+   "end": "2019",
+   "source": "prof_8614",
+   "locator": "クラブ所属履歴 > 「2018-19 北海道」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）"
+  },
+  {
+   "career_id": "C003274",
+   "person_id": "P000607",
+   "organization_id": "ORG000109",
+   "start": "2019",
+   "end": "2020",
+   "source": "prof_8614",
+   "locator": "クラブ所属履歴 > 「2019-20 A東京」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）"
+  },
+  {
+   "career_id": "C003275",
+   "person_id": "P000607",
+   "organization_id": "ORG000097",
+   "start": "2020",
+   "end": "2021",
+   "source": "prof_8614",
+   "locator": "クラブ所属履歴 > 「2020-21 三遠」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）"
+  },
+  {
+   "career_id": "C003276",
+   "person_id": "P000607",
+   "organization_id": "ORG000091",
+   "start": "2021",
+   "end": "2022",
+   "source": "prof_8614",
+   "locator": "クラブ所属履歴 > 「2021-22 愛媛」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）"
+  },
+  {
+   "career_id": "C003277",
+   "person_id": "P000607",
+   "organization_id": "ORG000067",
+   "start": "2022",
+   "end": "2025",
+   "source": "prof_8614",
+   "locator": "クラブ所属履歴 > 「2022-23 熊本」〜「2024-25 熊本」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）"
+  },
+  {
+   "career_id": "C003278",
+   "person_id": "P000607",
+   "organization_id": "ORG000750",
+   "start": "",
+   "end": "",
+   "source": "wiki_8614",
+   "locator": "基礎情報 > 高校：静岡県立清水東高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「山本柊輔」（版ID 105262011）"
+  },
+  {
+   "career_id": "C003279",
+   "person_id": "P000607",
+   "organization_id": "ORG000166",
+   "start": "",
+   "end": "",
+   "source": "wiki_8614",
+   "locator": "基礎情報 > 大学：筑波大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「山本柊輔」（版ID 105262011）"
+  },
+  {
+   "career_id": "C003280",
+   "person_id": "P000608",
+   "organization_id": "ORG000114",
+   "start": "2016",
+   "end": "2019",
+   "source": "prof_8662",
+   "locator": "クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）"
+  },
+  {
+   "career_id": "C003281",
+   "person_id": "P000608",
+   "organization_id": "ORG000106",
+   "start": "2019",
+   "end": "2022",
+   "source": "prof_8662",
+   "locator": "クラブ所属履歴 > 「2019-20 琉球」〜「2021-22 琉球」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）"
+  },
+  {
+   "career_id": "C003282",
+   "person_id": "P000608",
+   "organization_id": "ORG000048",
+   "start": "2022",
+   "end": "2025",
+   "source": "prof_8662",
+   "locator": "クラブ所属履歴 > 「2022-23 佐賀」〜「2024-25 佐賀」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）"
+  },
+  {
+   "career_id": "C003283",
+   "person_id": "P000608",
+   "organization_id": "ORG000159",
+   "start": "",
+   "end": "",
+   "source": "wiki_8662",
+   "locator": "基礎情報 > 高校：秋田県立能代工業高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「満原優樹」（版ID 108407700）"
+  },
+  {
+   "career_id": "C003284",
+   "person_id": "P000608",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "wiki_8662",
+   "locator": "基礎情報 > 大学：東海大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「満原優樹」（版ID 108407700）"
+  },
+  {
+   "career_id": "C003285",
+   "person_id": "P000609",
+   "organization_id": "ORG000054",
+   "start": "2016",
+   "end": "2025",
+   "source": "prof_8739",
+   "locator": "クラブ所属履歴 > 「2016-17 名古屋D」〜「2024-25 名古屋D」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 729に対応）"
+  },
+  {
+   "career_id": "C003286",
+   "person_id": "P000609",
+   "organization_id": "ORG000116",
+   "start": "2025",
+   "end": "2026",
+   "source": "prof_8739",
+   "locator": "クラブ所属履歴 > 「2025-26 徳島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2890に対応）"
+  },
+  {
+   "career_id": "C003287",
+   "person_id": "P000609",
+   "organization_id": "ORG000751",
+   "start": "",
+   "end": "",
+   "source": "wiki_8739",
+   "locator": "基礎情報 > 高校：大阪府立八尾高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「中務敏宏」（版ID 111561724）"
+  },
+  {
+   "career_id": "C003288",
+   "person_id": "P000609",
+   "organization_id": "ORG000166",
+   "start": "",
+   "end": "",
+   "source": "wiki_8739",
+   "locator": "基礎情報 > 大学：筑波大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「中務敏宏」（版ID 111561724）"
+  },
+  {
+   "career_id": "C003289",
+   "person_id": "P000610",
+   "organization_id": "ORG000067",
+   "start": "2016",
+   "end": "2020",
+   "source": "prof_9347",
+   "locator": "クラブ所属履歴 > 「2016-17 熊本」〜「2019-20 熊本」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）"
+  },
+  {
+   "career_id": "C003290",
+   "person_id": "P000610",
+   "organization_id": "ORG000048",
+   "start": "2020",
+   "end": "2021",
+   "source": "prof_9347",
+   "locator": "クラブ所属履歴 > 「2020-21 佐賀」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1638に対応）"
+  },
+  {
+   "career_id": "C003291",
+   "person_id": "P000610",
+   "organization_id": "ORG000043",
+   "start": "2021",
+   "end": "2025",
+   "source": "prof_9347",
+   "locator": "クラブ所属履歴 > 「2021-22 西宮」〜「2024-25 神戸」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）"
+  },
+  {
+   "career_id": "C003292",
+   "person_id": "P000610",
+   "organization_id": "ORG000475",
+   "start": "",
+   "end": "",
+   "source": "wiki_9347",
+   "locator": "基礎情報 > 高校：高知中央高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）"
+  },
+  {
+   "career_id": "C003293",
+   "person_id": "P000610",
+   "organization_id": "ORG000020",
+   "start": "",
+   "end": "",
+   "source": "wiki_9347",
+   "locator": "基礎情報 > 大学：日本体育大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「中西良太 (バスケットボール)」（版ID 111509619）"
+  },
+  {
+   "career_id": "C003294",
+   "person_id": "P000611",
+   "organization_id": "ORG000114",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2016-17 SR渋谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）"
+  },
+  {
+   "career_id": "C003295",
+   "person_id": "P000611",
+   "organization_id": "ORG000106",
+   "start": "2017",
+   "end": "2019",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2017-18 琉球」〜「2018-19 琉球」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）"
+  },
+  {
+   "career_id": "C003296",
+   "person_id": "P000611",
+   "organization_id": "ORG000142",
+   "start": "2019",
+   "end": "2023",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2019-20 大阪」〜「2022-23 大阪」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）"
+  },
+  {
+   "career_id": "C003297",
+   "person_id": "P000611",
+   "organization_id": "ORG000118",
+   "start": "2023",
+   "end": "2024",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2023-24 千葉J」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 704に対応）"
+  },
+  {
+   "career_id": "C003298",
+   "person_id": "P000611",
+   "organization_id": "ORG000040",
+   "start": "2024",
+   "end": "2025",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2024-25 福岡」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 753に対応）"
+  },
+  {
+   "career_id": "C003299",
+   "person_id": "P000611",
+   "organization_id": "ORG000110",
+   "start": "2024",
+   "end": "2025",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2024-25 広島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）"
+  },
+  {
+   "career_id": "C003300",
+   "person_id": "P000611",
+   "organization_id": "ORG000042",
+   "start": "2025",
+   "end": "2026",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2025-26 京都」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）"
+  },
+  {
+   "career_id": "C003301",
+   "person_id": "P000611",
+   "organization_id": "ORG000109",
+   "start": "2025",
+   "end": "2026",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2025-26 A東京」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）"
+  },
+  {
+   "career_id": "C003302",
+   "person_id": "P000611",
+   "organization_id": "ORG000202",
+   "start": "2026",
+   "end": "",
+   "source": "prof_8452",
+   "locator": "クラブ所属履歴 > 「2026-27 福島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）。2026-27在籍中"
+  },
+  {
+   "career_id": "C003303",
+   "person_id": "P000611",
+   "organization_id": "ORG000752",
+   "start": "",
+   "end": "",
+   "source": "wiki_8452",
+   "locator": "基礎情報 > 高校：ウィリス高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）"
+  },
+  {
+   "career_id": "C003304",
+   "person_id": "P000611",
+   "organization_id": "ORG000753",
+   "start": "",
+   "end": "",
+   "source": "wiki_8452",
+   "locator": "基礎情報 > 大学：フェニックス・カレッジ",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）"
+  },
+  {
+   "career_id": "C003305",
+   "person_id": "P000611",
+   "organization_id": "ORG000158",
+   "start": "",
+   "end": "",
+   "source": "wiki_8452",
+   "locator": "基礎情報 > 大学：ゴンザガ大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「アイラ・ブラウン」（版ID 111810701）"
+  },
+  {
+   "career_id": "C003306",
+   "person_id": "P000612",
+   "organization_id": "ORG000182",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_8542",
+   "locator": "クラブ所属履歴 > 「2016-17 青森」〜「2017-18 青森」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）"
+  },
+  {
+   "career_id": "C003307",
+   "person_id": "P000612",
+   "organization_id": "ORG000137",
+   "start": "2018",
+   "end": "2019",
+   "source": "prof_8542",
+   "locator": "クラブ所属履歴 > 「2018-19 秋田」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）"
+  },
+  {
+   "career_id": "C003308",
+   "person_id": "P000612",
+   "organization_id": "ORG000182",
+   "start": "2019",
+   "end": "2023",
+   "source": "prof_8542",
+   "locator": "クラブ所属履歴 > 「2019-20 青森」〜「2022-23 青森」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）"
+  },
+  {
+   "career_id": "C003309",
+   "person_id": "P000612",
+   "organization_id": "ORG000100",
+   "start": "2023",
+   "end": "2024",
+   "source": "prof_8542",
+   "locator": "クラブ所属履歴 > 「2023-24 山口」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2487に対応）"
+  },
+  {
+   "career_id": "C003310",
+   "person_id": "P000612",
+   "organization_id": "ORG000046",
+   "start": "2024",
+   "end": "2025",
+   "source": "prof_8542",
+   "locator": "クラブ所属履歴 > 「2024-25 東京Z」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）"
+  },
+  {
+   "career_id": "C003311",
+   "person_id": "P000612",
+   "organization_id": "ORG000182",
+   "start": "2024",
+   "end": "2025",
+   "source": "prof_8542",
+   "locator": "クラブ所属履歴 > 「2024-25 青森」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）"
+  },
+  {
+   "career_id": "C003312",
+   "person_id": "P000612",
+   "organization_id": "ORG000754",
+   "start": "",
+   "end": "",
+   "source": "wiki_8542",
+   "locator": "基礎情報 > 高校：青森県立弘前高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「下山大地」（版ID 107470331）"
+  },
+  {
+   "career_id": "C003313",
+   "person_id": "P000612",
+   "organization_id": "ORG000755",
+   "start": "",
+   "end": "",
+   "source": "wiki_8542",
+   "locator": "基礎情報 > 大学：岩手大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「下山大地」（版ID 107470331）"
+  },
+  {
+   "career_id": "C003314",
+   "person_id": "P000613",
+   "organization_id": "ORG000114",
+   "start": "2016",
+   "end": "2019",
+   "source": "prof_8446",
+   "locator": "クラブ所属履歴 > 「2016-17 SR渋谷」〜「2018-19 SR渋谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）"
+  },
+  {
+   "career_id": "C003315",
+   "person_id": "P000613",
+   "organization_id": "ORG000137",
+   "start": "2019",
+   "end": "2023",
+   "source": "prof_8446",
+   "locator": "クラブ所属履歴 > 「2019-20 秋田」〜「2022-23 秋田」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 693に対応）"
+  },
+  {
+   "career_id": "C003316",
+   "person_id": "P000613",
+   "organization_id": "ORG000149",
+   "start": "2023",
+   "end": "2024",
+   "source": "prof_8446",
+   "locator": "クラブ所属履歴 > 「2023-24 富山」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 696に対応）"
+  },
+  {
+   "career_id": "C003317",
+   "person_id": "P000613",
+   "organization_id": "ORG000147",
+   "start": "",
+   "end": "",
+   "source": "wiki_8446",
+   "locator": "本文：明成高、青山学院大学でいずれも主将を務める",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「伊藤駿」（版ID 111540592）"
+  },
+  {
+   "career_id": "C003318",
+   "person_id": "P000613",
+   "organization_id": "ORG000030",
+   "start": "",
+   "end": "",
+   "source": "wiki_8446",
+   "locator": "本文：明成高、青山学院大学でいずれも主将を務める",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「伊藤駿」（版ID 111540592）"
+  },
+  {
+   "career_id": "C003319",
+   "person_id": "P000614",
+   "organization_id": "ORG000114",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8451",
+   "locator": "クラブ所属履歴 > 「2016-17 SR渋谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）"
+  },
+  {
+   "career_id": "C003320",
+   "person_id": "P000614",
+   "organization_id": "ORG000142",
+   "start": "2017",
+   "end": "2020",
+   "source": "prof_8451",
+   "locator": "クラブ所属履歴 > 「2017-18 大阪」〜「2019-20 大阪」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）"
+  },
+  {
+   "career_id": "C003321",
+   "person_id": "P000614",
+   "organization_id": "ORG000171",
+   "start": "2020",
+   "end": "2024",
+   "source": "prof_8451",
+   "locator": "クラブ所属履歴 > 「2020-21 奈良」〜「2023-24 奈良」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）"
+  },
+  {
+   "career_id": "C003322",
+   "person_id": "P000614",
+   "organization_id": "ORG000439",
+   "start": "",
+   "end": "",
+   "source": "wiki_8451",
+   "locator": "基礎情報 > 高校：大阪商業大学高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）"
+  },
+  {
+   "career_id": "C003323",
+   "person_id": "P000614",
+   "organization_id": "ORG000301",
+   "start": "",
+   "end": "",
+   "source": "wiki_8451",
+   "locator": "基礎情報 > 大学：関西大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「藤髙宗一郎」（版ID 109482739）"
+  },
+  {
+   "career_id": "C003324",
+   "person_id": "P000615",
+   "organization_id": "ORG000052",
+   "start": "2016",
+   "end": "2025",
+   "source": "prof_8476",
+   "locator": "クラブ所属履歴 > 「2016-17 新潟」〜「2024-25 新潟」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）"
+  },
+  {
+   "career_id": "C003325",
+   "person_id": "P000615",
+   "organization_id": "ORG000348",
+   "start": "",
+   "end": "",
+   "source": "wiki_8476",
+   "locator": "基礎情報 > 高校：新潟県立新潟商業高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）"
+  },
+  {
+   "career_id": "C003326",
+   "person_id": "P000615",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "wiki_8476",
+   "locator": "基礎情報 > 大学：東海大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「池田雄一 (バスケットボール)」（版ID 109646944）"
+  },
+  {
+   "career_id": "C003327",
+   "person_id": "P000616",
+   "organization_id": "ORG000132",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_8478",
+   "locator": "クラブ所属履歴 > 「2016-17 仙台」〜「2017-18 仙台」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）"
+  },
+  {
+   "career_id": "C003328",
+   "person_id": "P000616",
+   "organization_id": "ORG000205",
+   "start": "2018",
+   "end": "2019",
+   "source": "prof_8478",
+   "locator": "クラブ所属履歴 > 「2018-19 金沢」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 750に対応）"
+  },
+  {
+   "career_id": "C003329",
+   "person_id": "P000616",
+   "organization_id": "ORG000097",
+   "start": "2019",
+   "end": "2020",
+   "source": "prof_8478",
+   "locator": "クラブ所属履歴 > 「2019-20 三遠」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）"
+  },
+  {
+   "career_id": "C003330",
+   "person_id": "P000616",
+   "organization_id": "ORG000181",
+   "start": "2020",
+   "end": "2024",
+   "source": "prof_8478",
+   "locator": "クラブ所属履歴 > 「2020-21 山形」〜「2023-24 山形」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）"
+  },
+  {
+   "career_id": "C003331",
+   "person_id": "P000616",
+   "organization_id": "ORG000133",
+   "start": "",
+   "end": "",
+   "source": "wiki_8478",
+   "locator": "基礎情報 > 高校：仙台市立仙台高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「柳川龍之介」（版ID 111541647）"
+  },
+  {
+   "career_id": "C003332",
+   "person_id": "P000616",
+   "organization_id": "ORG000093",
+   "start": "",
+   "end": "",
+   "source": "wiki_8478",
+   "locator": "基礎情報 > 大学：白鷗大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「柳川龍之介」（版ID 111541647）"
+  },
+  {
+   "career_id": "C003333",
+   "person_id": "P000617",
+   "organization_id": "ORG000092",
+   "start": "2016",
+   "end": "2024",
+   "source": "prof_8509",
+   "locator": "クラブ所属履歴 > 「2016-17 北海道」〜「2023-24 北海道」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）"
+  },
+  {
+   "career_id": "C003334",
+   "person_id": "P000617",
+   "organization_id": "ORG000131",
+   "start": "",
+   "end": "",
+   "source": "wiki_8509",
+   "locator": "基礎情報 > 高校：三重県立四日市工業高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「桜井良太」（版ID 111796334）"
+  },
+  {
+   "career_id": "C003335",
+   "person_id": "P000617",
+   "organization_id": "ORG000354",
+   "start": "",
+   "end": "",
+   "source": "wiki_8509",
+   "locator": "基礎情報 > 大学：愛知学泉大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「桜井良太」（版ID 111796334）"
+  },
+  {
+   "career_id": "C003336",
+   "person_id": "P000618",
+   "organization_id": "ORG000110",
+   "start": "2016",
+   "end": "2021",
+   "source": "prof_8528",
+   "locator": "クラブ所属履歴 > 「2016-17 広島」〜「2020-21 広島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）"
+  },
+  {
+   "career_id": "C003337",
+   "person_id": "P000618",
+   "organization_id": "ORG000132",
+   "start": "2021",
+   "end": "2023",
+   "source": "prof_8528",
+   "locator": "クラブ所属履歴 > 「2021-22 仙台」〜「2022-23 仙台」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 692に対応）"
+  },
+  {
+   "career_id": "C003338",
+   "person_id": "P000618",
+   "organization_id": "ORG000052",
+   "start": "2023",
+   "end": "2025",
+   "source": "prof_8528",
+   "locator": "クラブ所属履歴 > 「2023-24 新潟」〜「2024-25 新潟」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）"
+  },
+  {
+   "career_id": "C003339",
+   "person_id": "P000618",
+   "organization_id": "ORG000756",
+   "start": "",
+   "end": "",
+   "source": "wiki_8528",
+   "locator": "基礎情報 > 高校：新潟市立高志高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「田中成也」（版ID 111565345）"
+  },
+  {
+   "career_id": "C003340",
+   "person_id": "P000618",
+   "organization_id": "ORG000124",
+   "start": "",
+   "end": "",
+   "source": "wiki_8528",
+   "locator": "基礎情報 > 大学：明治大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「田中成也」（版ID 111565345）"
+  },
+  {
+   "career_id": "C003341",
+   "person_id": "P000619",
+   "organization_id": "ORG000110",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_8531",
+   "locator": "クラブ所属履歴 > 「2016-17 広島」〜「2017-18 広島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）"
+  },
+  {
+   "career_id": "C003342",
+   "person_id": "P000619",
+   "organization_id": "ORG000155",
+   "start": "2018",
+   "end": "2020",
+   "source": "prof_8531",
+   "locator": "クラブ所属履歴 > 「2018-19 島根」〜「2019-20 島根」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 720に対応）"
+  },
+  {
+   "career_id": "C003343",
+   "person_id": "P000619",
+   "organization_id": "ORG000091",
+   "start": "2020",
+   "end": "2024",
+   "source": "prof_8531",
+   "locator": "クラブ所属履歴 > 「2020-21 愛媛」〜「2023-24 愛媛」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 723に対応）"
+  },
+  {
+   "career_id": "C003344",
+   "person_id": "P000619",
+   "organization_id": "ORG000232",
+   "start": "",
+   "end": "",
+   "source": "wiki_8531",
+   "locator": "基礎情報 > 高校：日本大学豊山高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「坂田央」（版ID 111513896）"
+  },
+  {
+   "career_id": "C003345",
+   "person_id": "P000619",
+   "organization_id": "ORG000121",
+   "start": "",
+   "end": "",
+   "source": "wiki_8531",
+   "locator": "基礎情報 > 大学：日本大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「坂田央」（版ID 111513896）"
+  },
+  {
+   "career_id": "C003346",
+   "person_id": "P000620",
+   "organization_id": "ORG000043",
+   "start": "2016",
+   "end": "2024",
+   "source": "prof_8535",
+   "locator": "クラブ所属履歴 > 「2016-17 西宮」〜「2023-24 神戸」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）"
+  },
+  {
+   "career_id": "C003347",
+   "person_id": "P000620",
+   "organization_id": "ORG000477",
+   "start": "",
+   "end": "",
+   "source": "wiki_8535",
+   "locator": "基礎情報 > 高校：育英高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「松崎賢人」（版ID 109726621）"
+  },
+  {
+   "career_id": "C003348",
+   "person_id": "P000620",
+   "organization_id": "ORG000031",
+   "start": "",
+   "end": "",
+   "source": "wiki_8535",
+   "locator": "基礎情報 > 大学：拓殖大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「松崎賢人」（版ID 109726621）"
+  },
+  {
+   "career_id": "C003349",
+   "person_id": "P000621",
+   "organization_id": "ORG000103",
+   "start": "2016",
+   "end": "2021",
+   "source": "prof_8604",
+   "locator": "クラブ所属履歴 > 「2016-17 茨城」〜「2020-21 茨城」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）"
+  },
+  {
+   "career_id": "C003350",
+   "person_id": "P000621",
+   "organization_id": "ORG000181",
+   "start": "2021",
+   "end": "2023",
+   "source": "prof_8604",
+   "locator": "クラブ所属履歴 > 「2021-22 山形」〜「2022-23 山形」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）"
+  },
+  {
+   "career_id": "C003351",
+   "person_id": "P000621",
+   "organization_id": "ORG000153",
+   "start": "2023",
+   "end": "2024",
+   "source": "prof_8604",
+   "locator": "クラブ所属履歴 > 「2023-24 滋賀」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）"
+  },
+  {
+   "career_id": "C003352",
+   "person_id": "P000621",
+   "organization_id": "ORG000757",
+   "start": "",
+   "end": "",
+   "source": "wiki_8604",
+   "locator": "基礎情報 > 高校：福岡市立福翔高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「眞庭城聖」（版ID 102457090）"
+  },
+  {
+   "career_id": "C003353",
+   "person_id": "P000621",
+   "organization_id": "ORG000020",
+   "start": "",
+   "end": "",
+   "source": "wiki_8604",
+   "locator": "基礎情報 > 大学：日本体育大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「眞庭城聖」（版ID 102457090）"
+  },
+  {
+   "career_id": "C003354",
+   "person_id": "P000622",
+   "organization_id": "ORG000150",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_8671",
+   "locator": "クラブ所属履歴 > 「2016-17 信州」〜「2017-18 信州」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）"
+  },
+  {
+   "career_id": "C003355",
+   "person_id": "P000622",
+   "organization_id": "ORG000202",
+   "start": "2018",
+   "end": "2021",
+   "source": "prof_8671",
+   "locator": "クラブ所属履歴 > 「2018-19 福島」〜「2020-21 福島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）"
+  },
+  {
+   "career_id": "C003356",
+   "person_id": "P000622",
+   "organization_id": "ORG000171",
+   "start": "2021",
+   "end": "2022",
+   "source": "prof_8671",
+   "locator": "クラブ所属履歴 > 「2021-22 奈良」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）"
+  },
+  {
+   "career_id": "C003357",
+   "person_id": "P000622",
+   "organization_id": "ORG000181",
+   "start": "2022",
+   "end": "2024",
+   "source": "prof_8671",
+   "locator": "クラブ所属履歴 > 「2022-23 山形」〜「2023-24 山形」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）"
+  },
+  {
+   "career_id": "C003358",
+   "person_id": "P000622",
+   "organization_id": "ORG000471",
+   "start": "",
+   "end": "",
+   "source": "wiki_8671",
+   "locator": "基礎情報 > 高校：日本大学山形高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）"
+  },
+  {
+   "career_id": "C003359",
+   "person_id": "P000622",
+   "organization_id": "ORG000105",
+   "start": "",
+   "end": "",
+   "source": "wiki_8671",
+   "locator": "基礎情報 > 大学：新潟経営大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「鈴木大 (バスケットボール)」（版ID 109359873）"
+  },
+  {
+   "career_id": "C003360",
+   "person_id": "P000623",
+   "organization_id": "ORG000142",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8681",
+   "locator": "クラブ所属履歴 > 「2016-17 大阪」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）"
+  },
+  {
+   "career_id": "C003361",
+   "person_id": "P000623",
+   "organization_id": "ORG000042",
+   "start": "2017",
+   "end": "2020",
+   "source": "prof_8681",
+   "locator": "クラブ所属履歴 > 「2017-18 京都」〜「2019-20 京都」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）"
+  },
+  {
+   "career_id": "C003362",
+   "person_id": "P000623",
+   "organization_id": "ORG000046",
+   "start": "2020",
+   "end": "2021",
+   "source": "prof_8681",
+   "locator": "クラブ所属履歴 > 「2020-21 東京Z」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）"
+  },
+  {
+   "career_id": "C003363",
+   "person_id": "P000623",
+   "organization_id": "ORG000052",
+   "start": "2021",
+   "end": "2023",
+   "source": "prof_8681",
+   "locator": "クラブ所属履歴 > 「2021-22 新潟」〜「2022-23 新潟」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 695に対応）"
+  },
+  {
+   "career_id": "C003364",
+   "person_id": "P000623",
+   "organization_id": "ORG000092",
+   "start": "2023",
+   "end": "2024",
+   "source": "prof_8681",
+   "locator": "クラブ所属履歴 > 「2023-24 北海道」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）"
+  },
+  {
+   "career_id": "C003365",
+   "person_id": "P000623",
+   "organization_id": "ORG000758",
+   "start": "",
+   "end": "",
+   "source": "wiki_8681",
+   "locator": "基礎情報 > 高校：神奈川県立霧が丘高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「綿貫瞬」（版ID 104276198）"
+  },
+  {
+   "career_id": "C003366",
+   "person_id": "P000623",
+   "organization_id": "ORG000210",
+   "start": "",
+   "end": "",
+   "source": "wiki_8681",
+   "locator": "基礎情報 > 大学：神奈川大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「綿貫瞬」（版ID 104276198）"
+  },
+  {
+   "career_id": "C003367",
+   "person_id": "P000624",
+   "organization_id": "ORG000142",
+   "start": "2016",
+   "end": "2019",
+   "source": "prof_8688",
+   "locator": "クラブ所属履歴 > 「2016-17 大阪」〜「2018-19 大阪」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）"
+  },
+  {
+   "career_id": "C003368",
+   "person_id": "P000624",
+   "organization_id": "ORG000130",
+   "start": "2019",
+   "end": "2022",
+   "source": "prof_8688",
+   "locator": "クラブ所属履歴 > 「2019-20 三河」〜「2021-22 三河」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）"
+  },
+  {
+   "career_id": "C003369",
+   "person_id": "P000624",
+   "organization_id": "ORG000097",
+   "start": "2022",
+   "end": "2023",
+   "source": "prof_8688",
+   "locator": "クラブ所属履歴 > 「2022-23 三遠」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 697に対応）"
+  },
+  {
+   "career_id": "C003370",
+   "person_id": "P000624",
+   "organization_id": "ORG000180",
+   "start": "2023",
+   "end": "2024",
+   "source": "prof_8688",
+   "locator": "クラブ所属履歴 > 「2023-24 FE名古屋」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）"
+  },
+  {
+   "career_id": "C003371",
+   "person_id": "P000624",
+   "organization_id": "ORG000224",
+   "start": "2024",
+   "end": "2026",
+   "source": "prof_8688",
+   "locator": "クラブ所属履歴 > 「2024-25 香川」〜「2025-26 香川」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 722に対応）"
+  },
+  {
+   "career_id": "C003372",
+   "person_id": "P000624",
+   "organization_id": "ORG000759",
+   "start": "",
+   "end": "",
+   "source": "wiki_8688",
+   "locator": "基礎情報 > 高校：大阪府立岸和田高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「根來新之助」（版ID 110112896）"
+  },
+  {
+   "career_id": "C003373",
+   "person_id": "P000624",
+   "organization_id": "ORG000168",
+   "start": "",
+   "end": "",
+   "source": "wiki_8688",
+   "locator": "基礎情報 > 大学：天理大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「根來新之助」（版ID 110112896）"
+  },
+  {
+   "career_id": "C003374",
+   "person_id": "P000625",
+   "organization_id": "ORG000109",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_9030",
+   "locator": "クラブ所属履歴 > 「2016-17 A東京」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 706に対応）"
+  },
+  {
+   "career_id": "C003375",
+   "person_id": "P000625",
+   "organization_id": "ORG000106",
+   "start": "2017",
+   "end": "2018",
+   "source": "prof_9030",
+   "locator": "クラブ所属履歴 > 「2017-18 琉球」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）"
+  },
+  {
+   "career_id": "C003376",
+   "person_id": "P000625",
+   "organization_id": "ORG000153",
+   "start": "2018",
+   "end": "2019",
+   "source": "prof_9030",
+   "locator": "クラブ所属履歴 > 「2018-19 滋賀」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）"
+  },
+  {
+   "career_id": "C003377",
+   "person_id": "P000625",
+   "organization_id": "ORG000103",
+   "start": "2019",
+   "end": "2020",
+   "source": "prof_9030",
+   "locator": "クラブ所属履歴 > 「2019-20 茨城」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）"
+  },
+  {
+   "career_id": "C003378",
+   "person_id": "P000625",
+   "organization_id": "ORG000190",
+   "start": "2020",
+   "end": "2024",
+   "source": "prof_9030",
+   "locator": "クラブ所属履歴 > 「2020-21 越谷」〜「2023-24 越谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 745に対応）"
+  },
+  {
+   "career_id": "C003379",
+   "person_id": "P000625",
+   "organization_id": "ORG000293",
+   "start": "",
+   "end": "",
+   "source": "wiki_9030",
+   "locator": "基礎情報 > 高校：京北高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「二ノ宮康平」（版ID 111561424）"
+  },
+  {
+   "career_id": "C003380",
+   "person_id": "P000625",
+   "organization_id": "ORG000185",
+   "start": "",
+   "end": "",
+   "source": "wiki_9030",
+   "locator": "基礎情報 > 大学：慶應義塾大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「二ノ宮康平」（版ID 111561424）"
+  },
+  {
+   "career_id": "C003381",
+   "person_id": "P000626",
+   "organization_id": "ORG000067",
+   "start": "2016",
+   "end": "2019",
+   "source": "prof_9352",
+   "locator": "クラブ所属履歴 > 「2016-17 熊本」〜「2018-19 熊本」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）"
+  },
+  {
+   "career_id": "C003382",
+   "person_id": "P000626",
+   "organization_id": "ORG000106",
+   "start": "2019",
+   "end": "2020",
+   "source": "prof_9352",
+   "locator": "クラブ所属履歴 > 「2019-20 琉球」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）"
+  },
+  {
+   "career_id": "C003383",
+   "person_id": "P000626",
+   "organization_id": "ORG000043",
+   "start": "2020",
+   "end": "2022",
+   "source": "prof_9352",
+   "locator": "クラブ所属履歴 > 「2020-21 西宮」〜「2021-22 西宮」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）"
+  },
+  {
+   "career_id": "C003384",
+   "person_id": "P000626",
+   "organization_id": "ORG000182",
+   "start": "2022",
+   "end": "2024",
+   "source": "prof_9352",
+   "locator": "クラブ所属履歴 > 「2022-23 青森」〜「2023-24 青森」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 708に対応）"
+  },
+  {
+   "career_id": "C003385",
+   "person_id": "P000626",
+   "organization_id": "ORG000760",
+   "start": "",
+   "end": "",
+   "source": "wiki_9352",
+   "locator": "本文：北海道大麻高等学校、青山学院大学を経て",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「福田真生」（版ID 111540608）"
+  },
+  {
+   "career_id": "C003386",
+   "person_id": "P000626",
+   "organization_id": "ORG000030",
+   "start": "",
+   "end": "",
+   "source": "wiki_9352",
+   "locator": "本文：北海道大麻高等学校、青山学院大学を経て",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「福田真生」（版ID 111540608）"
+  },
+  {
+   "career_id": "C003387",
+   "person_id": "P000627",
+   "organization_id": "ORG000143",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_10881",
+   "locator": "クラブ所属履歴 > 「2016-17 群馬」〜「2017-18 群馬」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 713に対応）"
+  },
+  {
+   "career_id": "C003388",
+   "person_id": "P000627",
+   "organization_id": "ORG000171",
+   "start": "2018",
+   "end": "2019",
+   "source": "prof_10881",
+   "locator": "クラブ所属履歴 > 「2018-19 奈良」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）"
+  },
+  {
+   "career_id": "C003389",
+   "person_id": "P000627",
+   "organization_id": "ORG000046",
+   "start": "2019",
+   "end": "2020",
+   "source": "prof_10881",
+   "locator": "クラブ所属履歴 > 「2019-20 東京Z」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）"
+  },
+  {
+   "career_id": "C003390",
+   "person_id": "P000627",
+   "organization_id": "ORG000173",
+   "start": "2020",
+   "end": "2026",
+   "source": "prof_10881",
+   "locator": "クラブ所属履歴 > 「2020-21 岩手」〜「2025-26 岩手」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 709に対応）"
+  },
+  {
+   "career_id": "C003391",
+   "person_id": "P000627",
+   "organization_id": "ORG000119",
+   "start": "",
+   "end": "",
+   "source": "wiki_10881",
+   "locator": "基礎情報 > 高校：洛南高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「仁平拓海」（版ID 111514020）"
+  },
+  {
+   "career_id": "C003392",
+   "person_id": "P000627",
+   "organization_id": "ORG000121",
+   "start": "",
+   "end": "",
+   "source": "wiki_10881",
+   "locator": "基礎情報 > 大学：日本大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「仁平拓海」（版ID 111514020）"
+  },
+  {
+   "career_id": "C003393",
+   "person_id": "P000628",
+   "organization_id": "ORG000180",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8526",
+   "locator": "クラブ所属履歴 > 「2016-17 FE名古屋」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）"
+  },
+  {
+   "career_id": "C003394",
+   "person_id": "P000628",
+   "organization_id": "ORG000202",
+   "start": "2017",
+   "end": "2021",
+   "source": "prof_8526",
+   "locator": "クラブ所属履歴 > 「2017-18 福島」〜「2020-21 福島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）"
+  },
+  {
+   "career_id": "C003395",
+   "person_id": "P000628",
+   "organization_id": "ORG000101",
+   "start": "2021",
+   "end": "2026",
+   "source": "prof_8526",
+   "locator": "クラブ所属履歴 > 「2021-22 鹿児島」〜「2025-26 鹿児島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 725に対応）"
+  },
+  {
+   "career_id": "C003396",
+   "person_id": "P000628",
+   "organization_id": "ORG000159",
+   "start": "",
+   "end": "",
+   "source": "wiki_8526",
+   "locator": "基礎情報 > 高校：秋田県立能代工業高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「武藤修平」（版ID 111562008）"
+  },
+  {
+   "career_id": "C003397",
+   "person_id": "P000628",
+   "organization_id": "ORG000166",
+   "start": "",
+   "end": "",
+   "source": "wiki_8526",
+   "locator": "基礎情報 > 大学：筑波大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「武藤修平」（版ID 111562008）"
+  },
+  {
+   "career_id": "C003398",
+   "person_id": "P000629",
+   "organization_id": "ORG000043",
+   "start": "2016",
+   "end": "2018",
+   "source": "prof_8537",
+   "locator": "クラブ所属履歴 > 「2016-17 西宮」〜「2017-18 西宮」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 718に対応）"
+  },
+  {
+   "career_id": "C003399",
+   "person_id": "P000629",
+   "organization_id": "ORG000110",
+   "start": "2018",
+   "end": "2020",
+   "source": "prof_8537",
+   "locator": "クラブ所属履歴 > 「2018-19 広島」〜「2019-20 広島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 721に対応）"
+  },
+  {
+   "career_id": "C003400",
+   "person_id": "P000629",
+   "organization_id": "ORG000046",
+   "start": "2020",
+   "end": "2022",
+   "source": "prof_8537",
+   "locator": "クラブ所属履歴 > 「2020-21 東京Z」〜「2021-22 東京Z」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）"
+  },
+  {
+   "career_id": "C003401",
+   "person_id": "P000629",
+   "organization_id": "ORG000115",
+   "start": "2022",
+   "end": "2023",
+   "source": "prof_8537",
+   "locator": "クラブ所属履歴 > 「2022-23 立川」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2727に対応）"
+  },
+  {
+   "career_id": "C003402",
+   "person_id": "P000629",
+   "organization_id": "ORG000163",
+   "start": "2023",
+   "end": "2024",
+   "source": "prof_8537",
+   "locator": "クラブ所属履歴 > 「2023-24 湘南」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2728に対応）"
+  },
+  {
+   "career_id": "C003403",
+   "person_id": "P000629",
+   "organization_id": "ORG000153",
+   "start": "2025",
+   "end": "2026",
+   "source": "prof_8537",
+   "locator": "クラブ所属履歴 > 「2025-26 滋賀」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 698に対応）"
+  },
+  {
+   "career_id": "C003404",
+   "person_id": "P000629",
+   "organization_id": "ORG000761",
+   "start": "",
+   "end": "",
+   "source": "wiki_8537",
+   "locator": "基礎情報 > 高校：大阪府立豊島高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「坂井レオ」（版ID 111273176）"
+  },
+  {
+   "career_id": "C003405",
+   "person_id": "P000629",
+   "organization_id": "ORG000188",
+   "start": "",
+   "end": "",
+   "source": "wiki_8537",
+   "locator": "基礎情報 > 大学：京都産業大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「坂井レオ」（版ID 111273176）"
+  },
+  {
+   "career_id": "C003406",
+   "person_id": "P000630",
+   "organization_id": "ORG000090",
+   "start": "2016",
+   "end": "2017",
+   "source": "prof_8547",
+   "locator": "クラブ所属履歴 > 「2016-17 東京EX」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）"
+  },
+  {
+   "career_id": "C003407",
+   "person_id": "P000630",
+   "organization_id": "ORG000046",
+   "start": "2017",
+   "end": "2019",
+   "source": "prof_8547",
+   "locator": "クラブ所属履歴 > 「2017-18 東京Z」〜「2018-19 東京Z」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）"
+  },
+  {
+   "career_id": "C003408",
+   "person_id": "P000630",
+   "organization_id": "ORG000150",
+   "start": "2019",
+   "end": "2022",
+   "source": "prof_8547",
+   "locator": "クラブ所属履歴 > 「2019-20 信州」〜「2021-22 信州」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 716に対応）"
+  },
+  {
+   "career_id": "C003409",
+   "person_id": "P000630",
+   "organization_id": "ORG000090",
+   "start": "2022",
+   "end": "2026",
+   "source": "prof_8547",
+   "locator": "クラブ所属履歴 > 「2022-23 横浜EX」〜「2025-26 横浜EX」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）"
+  },
+  {
+   "career_id": "C003410",
+   "person_id": "P000630",
+   "organization_id": "ORG000159",
+   "start": "",
+   "end": "",
+   "source": "wiki_8547",
+   "locator": "基礎情報 > 高校：秋田県立能代工業高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「西山達哉」（版ID 106495051）"
+  },
+  {
+   "career_id": "C003411",
+   "person_id": "P000630",
+   "organization_id": "ORG000212",
+   "start": "",
+   "end": "",
+   "source": "wiki_8547",
+   "locator": "基礎情報 > 大学：駒澤大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「西山達哉」（版ID 106495051）"
+  },
+  {
+   "career_id": "C003412",
+   "person_id": "P000631",
+   "organization_id": "ORG000046",
+   "start": "2016",
+   "end": "2020",
+   "source": "prof_8557",
+   "locator": "クラブ所属履歴 > 「2016-17 東京Z」〜「2019-20 東京Z」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 715に対応）"
+  },
+  {
+   "career_id": "C003413",
+   "person_id": "P000631",
+   "organization_id": "ORG000227",
+   "start": "2020",
+   "end": "2023",
+   "source": "prof_8557",
+   "locator": "クラブ所属履歴 > 「2020-21 静岡」〜「2022-23 静岡」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）"
+  },
+  {
+   "career_id": "C003414",
+   "person_id": "P000631",
+   "organization_id": "ORG000114",
+   "start": "2023",
+   "end": "2025",
+   "source": "prof_8557",
+   "locator": "クラブ所属履歴 > 「2023-24 SR渋谷」〜「2024-25 SR渋谷」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 726に対応）"
+  },
+  {
+   "career_id": "C003415",
+   "person_id": "P000631",
+   "organization_id": "ORG000103",
+   "start": "2025",
+   "end": "2026",
+   "source": "prof_8557",
+   "locator": "クラブ所属履歴 > 「2025-26 茨城」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 712に対応）"
+  },
+  {
+   "career_id": "C003416",
+   "person_id": "P000631",
+   "organization_id": "ORG000127",
+   "start": "",
+   "end": "",
+   "source": "wiki_8557",
+   "locator": "基礎情報 > 高校：福岡大学附属大濠高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「村越圭佑」（版ID 109788989）"
+  },
+  {
+   "career_id": "C003417",
+   "person_id": "P000631",
+   "organization_id": "ORG000166",
+   "start": "",
+   "end": "",
+   "source": "wiki_8557",
+   "locator": "基礎情報 > 大学：筑波大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「村越圭佑」（版ID 109788989）"
+  },
+  {
+   "career_id": "C003418",
+   "person_id": "P000632",
+   "organization_id": "ORG000106",
+   "start": "2018",
+   "end": "2021",
+   "source": "prof_20025",
+   "locator": "クラブ所属履歴 > 「2018-19 琉球」〜「2020-21 琉球」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 701に対応）"
+  },
+  {
+   "career_id": "C003419",
+   "person_id": "P000632",
+   "organization_id": "ORG000181",
+   "start": "2020",
+   "end": "2021",
+   "source": "prof_20025",
+   "locator": "クラブ所属履歴 > 「2020-21 山形」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 710に対応）"
+  },
+  {
+   "career_id": "C003420",
+   "person_id": "P000632",
+   "organization_id": "ORG000092",
+   "start": "2021",
+   "end": "2024",
+   "source": "prof_20025",
+   "locator": "クラブ所属履歴 > 「2021-22 北海道」〜「2023-24 北海道」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 702に対応）"
+  },
+  {
+   "career_id": "C003421",
+   "person_id": "P000632",
+   "organization_id": "ORG000055",
+   "start": "2024",
+   "end": "2025",
+   "source": "prof_20025",
+   "locator": "クラブ所属履歴 > 「2024-25 横浜BC」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 694に対応）"
+  },
+  {
+   "career_id": "C003422",
+   "person_id": "P000632",
+   "organization_id": "ORG000762",
+   "start": "",
+   "end": "",
+   "source": "wiki_20025",
+   "locator": "基礎情報 > 高校：横須賀学院高等学校",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）"
+  },
+  {
+   "career_id": "C003423",
+   "person_id": "P000632",
+   "organization_id": "ORG000030",
+   "start": "",
+   "end": "",
+   "source": "wiki_20025",
+   "locator": "基礎情報 > 大学：青山学院大学",
+   "summary": "Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）",
+   "note": "公式未確認：Wikipedia日本語版「ナナーダニエル弾」（版ID 111297746）"
+  }
+ ],
+ "holds": [
+  {
+   "name": "橋本 尚明",
+   "description": "近畿大学の在籍：Wikipediaでは{{要出典範囲}}の中にだけ記載がある",
+   "next_check": "近畿大学・関西学生連盟の資料、クラブの加入発表で確認"
+  },
+  {
+   "name": "菊池 真人",
+   "description": "大学：Wikipediaに「高校卒業後はクラブチームでプレー」とあり、大学の記載なし（登録しない）",
+   "next_check": ""
+  },
+  {
+   "name": "柏木 真介",
+   "description": "東海大学付属第四高等学校・中央大学の在籍：Wikipediaでは基礎情報と{{要出典範囲}}の中にだけ記載があり、出典の脚注がない",
+   "next_check": "クラブの加入発表・大会記録で確認"
+  }
+ ]
+}

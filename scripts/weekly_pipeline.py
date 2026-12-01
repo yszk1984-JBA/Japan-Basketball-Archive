@@ -17,7 +17,7 @@ quotes Yuichi's own words with the version, the scope and the Tier. The AI never
 infers that approval.
 
 Spec keys: batch, sprint, date, prefix, title, tier, sources{key:{title,publisher,url}},
-new_persons[{person_id,name,birth_date?,source,locator}], new_orgs[{organization_id,name}],
+new_persons[{person_id,name,birth_date?,source,locator,birth_source?,birth_locator?,birth_summary?,birth_note?}], new_orgs[{organization_id,name}],
 careers[{career_id,person_id,organization_id,start,end,source,locator,summary,note?}]
 (note → Evidence issue_note; 「公式未確認」で始まるとサイトに（公式未確認）と表示),
 corrections[{career_id,new_start,new_end,source,locator,reason,note?}],
@@ -106,7 +106,11 @@ def candidate(spec: Spec) -> None:
             errors.append(f"{n['person_id']} は使用済み")
         ev("Person", n["person_id"], "name", n["name"], n["source"], n["locator"], "公式プロフィールで氏名を確認")
         if n.get("birth_date"):
-            ev("Person", n["person_id"], "birth_date", n["birth_date"], n["source"], n["locator"], "公式プロフィールで生年月日を確認")
+            # birth_source / birth_locator / birth_summary / birth_note: the birth date may come from a
+            # different (e.g. non-official) source than the name; the note marks 「公式未確認」.
+            ev("Person", n["person_id"], "birth_date", n["birth_date"], n.get("birth_source", n["source"]),
+               n.get("birth_locator", n["locator"]), n.get("birth_summary", "公式プロフィールで生年月日を確認"),
+               n.get("birth_note", ""))
     for o in d.get("new_orgs", []):
         if o["organization_id"] in orgs:
             errors.append(f"{o['organization_id']} は使用済み")
