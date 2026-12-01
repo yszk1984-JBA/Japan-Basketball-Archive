@@ -55,7 +55,7 @@ from jba_lib.csv_io import write_csv  # noqa: E402
 
 CURRENT_SEASON = 2026
 WAVE_SIZE = 40
-# One entry per roster-based batch. Run: build_batch_032_roster.py [32|33].
+# One entry per roster-based batch. Run: build_batch_032_roster.py [32|33|48].
 # Earlier batches must keep producing byte-identical output (their
 # CANDIDATE snapshot is fixed by VERIFIED), so a new league level is a new
 # entry, never an edit of an existing one.
@@ -75,6 +75,14 @@ CONFIGS = {
         "profiles": "bleague_profiles_roster_bone_2026-09-30.txt",
         "recheck_out": None,
         "roster_label": "tab=2&",
+    },
+    48: {  # B.NEXT 2026-27 (Yuichi, 2026-12-01: B.NEXTの選手からページを増やす)
+        "checked_at": "2026-12-01", "check_date": date(2026, 12, 1),
+        "first_person": 571, "first_career": 3110, "first_org": 727,
+        "roster": "bleague_roster_bnext_2026-12-01.tsv",
+        "profiles": "bleague_profiles_roster_bnext_2026-12-01.txt",
+        "recheck_out": None,
+        "roster_label": "tab=3&",
     },
 }
 BATCH = 32
@@ -126,6 +134,11 @@ SPELLING_ALIASES = {
     "静岡県沼津私立飛龍高等学校": "飛龍高等学校",
     "宮崎県私立延岡学園高等学校": "延岡学園高等学校",
     "愛知県中部大学第一高等学校": "中部大学第一高等学校",
+    # batch_048 (B.NEXT): suffix / prefix differences only
+    "関西大学北陽高校": "関西大学北陽高等学校",
+    "私立安城学園高等学校": "安城学園高等学校",
+    "祐誠高校": "祐誠高等学校",
+    "私立育英高等学校": "育英高等学校",
 }
 SCHOOL_ALIASES = {**RENAMED_SCHOOLS, **SPELLING_ALIASES}
 # Two Organizations already registered for the same university under

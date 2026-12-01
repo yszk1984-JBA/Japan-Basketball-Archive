@@ -1,0 +1,3 @@
+bleague_player_id,name,club_abbr,reason
+51000724,佐藤 凰臥,三重,プロフィールに生年月日・出身校などの値がない（ページはあるが空欄）
+51000154,井手 優希,山口,同名の人物がMasterに登録済み（P000075、MasterのSourceにこのPlayerIDがないため機械照合で拾えなかった。同一人物かは要確認）

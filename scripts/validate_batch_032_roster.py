@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate a roster-based batch: 032 (+ batch_007/wave_11 re-check) or 033.
 
-Run: validate_batch_032_roster.py [32|33]
+Run: validate_batch_032_roster.py [32|33|48]
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ from jba_lib.csv_io import read_csv  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 B7 = ROOT / "data" / "candidate" / "batch_007"
-CHECK_DATE = date(2026, 9, 30)
+CHECK_DATE = date(2026, 12, 1) if (int(sys.argv[1]) if len(sys.argv) > 1 else 32) == 48 else date(2026, 9, 30)
 BATCH = int(sys.argv[1]) if len(sys.argv) > 1 else 32
 BASE = ROOT / "data" / "candidate" / f"batch_{BATCH:03d}"
 RECHECK = B7 / "wave_11" if BATCH == 32 else None
@@ -163,7 +163,7 @@ def main() -> int:
 
     report = [
         ("# Batch 032（ロスター起点の横展開）・batch_007 wave_11（再確認）検証レポート" if RECHECK else
-         f"# Batch {BATCH:03d}（ロスター起点の横展開）検証レポート"), "", "作成日：2026-09-30", "",
+         f"# Batch {BATCH:03d}（ロスター起点の横展開）検証レポート"), "", f"作成日：{CHECK_DATE.isoformat()}", "",
         f"- 検証：{'PASS' if not errors else 'FAIL'}", f"- エラー：{len(errors)}件",
         f"- Person：{totals['persons']}件（新規）", f"- Career：{totals['careers']}件", f"- Evidence：{totals['evidence']}件",
         f"- Source：{totals['sources']}件", f"- Issue：{totals['issues']}件",
