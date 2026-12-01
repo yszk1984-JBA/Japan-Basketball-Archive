@@ -4,7 +4,7 @@
 
 ## 結果
 
-- CANDIDATEスナップショット：commit `1d895aa`から変更なし
+- CANDIDATEスナップショット：commit `44a1043`から変更なし
 - READY Decision：110件
 - HOLD Decision：0件
 - Person：22件
@@ -13,7 +13,7 @@
 - Source：44件
 - 採用Evidence：273件
 - HOLD記録：63件
-- HOLD Issue：50件
+- HOLD Issue：51件
 - HUMAN APPROVAL・Master：未実施
 - 公開サイト：未変更
 

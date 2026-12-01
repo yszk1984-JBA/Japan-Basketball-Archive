@@ -34,18 +34,19 @@ B48W1I0032,P000585,C003164,ORG_NAME_HISTORY,HOLD,C003164の在籍期間中の公
 B48W1I0033,P000586,C003168,HIGH_SCHOOL_PERIOD,HOLD,宮﨑恭行の名古屋大谷高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
 B48W1I0034,P000586,C003169,ORG_NAME_HISTORY,HOLD,C003169の在籍期間中の公式順位表上のクラブ名は「Fイーグルス名古屋」「ファイティングイーグルス名古屋」で、登録Organization名「ファイティングイーグルス名古屋」と異なる。B.LEAGUE公式のTeamID（717）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
 B48W1I0035,P000587,C003171,HIGH_SCHOOL_PERIOD,HOLD,板橋真平のつくば秀英高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0036,P000587,C003172,UNIVERSITY_PERIOD,HOLD,板橋真平の白鴎大学在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0037,P000588,C003176,HIGH_SCHOOL_PERIOD,HOLD,ケレンベアガーマシュウ翔のKantonsschule Stadelhofen在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0038,P000588,C003177,UNIVERSITY_PERIOD,HOLD,ケレンベアガーマシュウ翔のLouisiana State University Eunice在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0039,P000589,C003180,HIGH_SCHOOL_PERIOD,HOLD,下田平翔の育英高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0040,P000589,C003181,UNIVERSITY_PERIOD,HOLD,下田平翔の大阪体育大学在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0041,P000590,C003184,HIGH_SCHOOL_PERIOD,HOLD,田中翔大の大商学園高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0042,P000590,C003185,UNIVERSITY_PERIOD,HOLD,田中翔大の大阪商業大学在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0043,P000590,C003186,ORG_NAME_HISTORY,HOLD,C003186の在籍期間中の公式順位表上のクラブ名は「金沢武士団」で、登録Organization名「金沢サムライズ」と異なる。B.LEAGUE公式のTeamID（750）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0044,P000591,C003188,HIGH_SCHOOL_PERIOD,HOLD,田中勇樹の浜松開誠館高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0045,P000591,C003189,UNIVERSITY_PERIOD,HOLD,田中勇樹の近畿大学在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0046,P000592,C003192,HIGH_SCHOOL_PERIOD,HOLD,山口力也の沼津中央高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0047,P000592,P000592,PRE_BLEAGUE_HISTORY,HOLD,山口力也の公式所属履歴はB.LEAGUE開幕の2016-17シーズンから始まる。開幕前（NBL・bjリーグ等）の在籍は公式所属履歴の対象外のため未確認で、記録していない。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0048,P000592,C003194,ORG_NAME_HISTORY,HOLD,C003194の在籍期間中の公式順位表上のクラブ名は「東京八王子トレインズ」で、登録Organization名「東京八王子ビートレインズ」と異なる。B.LEAGUE公式のTeamID（749）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0049,P000592,C003195,ORG_NAME_HISTORY,HOLD,C003195の在籍期間中の公式順位表上のクラブ名は「埼玉ブロンコス」で、登録Organization名「さいたまブロンコス」と異なる。B.LEAGUE公式のTeamID（744）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
-B48W1I0050,P000592,C003197,ORG_NAME_HISTORY,HOLD,C003197の在籍期間中の公式順位表上のクラブ名は「山口パッツファイブ」「山口ペイトリオッツ」で、登録Organization名「山口パッツファイブ」と異なる。B.LEAGUE公式のTeamID（2487）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0036,P000587,C003172,UNIVERSITY_PERIOD,HOLD,板橋真平の白鷗大学在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0037,P000587,C003172,ORG_NAME_HISTORY,HOLD,板橋真平のプロフィールの出身校（大）は「白鴎大学」。登録Organizationは「白鷗大学」。改称前後の名称を1つのOrganizationとして扱った。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0038,P000588,C003176,HIGH_SCHOOL_PERIOD,HOLD,ケレンベアガーマシュウ翔のKantonsschule Stadelhofen在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0039,P000588,C003177,UNIVERSITY_PERIOD,HOLD,ケレンベアガーマシュウ翔のLouisiana State University Eunice在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0040,P000589,C003180,HIGH_SCHOOL_PERIOD,HOLD,下田平翔の育英高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0041,P000589,C003181,UNIVERSITY_PERIOD,HOLD,下田平翔の大阪体育大学在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0042,P000590,C003184,HIGH_SCHOOL_PERIOD,HOLD,田中翔大の大商学園高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0043,P000590,C003185,UNIVERSITY_PERIOD,HOLD,田中翔大の大阪商業大学在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0044,P000590,C003186,ORG_NAME_HISTORY,HOLD,C003186の在籍期間中の公式順位表上のクラブ名は「金沢武士団」で、登録Organization名「金沢サムライズ」と異なる。B.LEAGUE公式のTeamID（750）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0045,P000591,C003188,HIGH_SCHOOL_PERIOD,HOLD,田中勇樹の浜松開誠館高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0046,P000591,C003189,UNIVERSITY_PERIOD,HOLD,田中勇樹の近畿大学在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0047,P000592,C003192,HIGH_SCHOOL_PERIOD,HOLD,山口力也の沼津中央高等学校在籍はB.LEAGUE公式プロフィールで確認できたが、入学・卒業年は資料に記載がなく未確認。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0048,P000592,P000592,PRE_BLEAGUE_HISTORY,HOLD,山口力也の公式所属履歴はB.LEAGUE開幕の2016-17シーズンから始まる。開幕前（NBL・bjリーグ等）の在籍は公式所属履歴の対象外のため未確認で、記録していない。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0049,P000592,C003194,ORG_NAME_HISTORY,HOLD,C003194の在籍期間中の公式順位表上のクラブ名は「東京八王子トレインズ」で、登録Organization名「東京八王子ビートレインズ」と異なる。B.LEAGUE公式のTeamID（749）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0050,P000592,C003195,ORG_NAME_HISTORY,HOLD,C003195の在籍期間中の公式順位表上のクラブ名は「埼玉ブロンコス」で、登録Organization名「さいたまブロンコス」と異なる。B.LEAGUE公式のTeamID（744）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留
+B48W1I0051,P000592,C003197,ORG_NAME_HISTORY,HOLD,C003197の在籍期間中の公式順位表上のクラブ名は「山口パッツファイブ」「山口ペイトリオッツ」で、登録Organization名「山口パッツファイブ」と異なる。B.LEAGUE公式のTeamID（2487）が同一のため、Yuichiの判断（2026-09-29、栃木→宇都宮ブレックスと同じ扱い）により同一Organizationとして登録した。,VERIFIEDへ含めず、追加の公式資料が得られるまで保留

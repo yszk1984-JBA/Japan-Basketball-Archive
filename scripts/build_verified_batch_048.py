@@ -16,7 +16,7 @@ from jba_lib.verify import build_verified, validate_verified  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CREATED_AT = "2026-12-01"
-SOURCE_COMMIT = "1d895aa"
+SOURCE_COMMIT = "44a1043"
 WAVES = ["wave_01"]
 
 

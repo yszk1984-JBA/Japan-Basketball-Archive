@@ -12,7 +12,7 @@
 - Source：44件
 - Evidence：273件
 - HOLD記録：63件
-- HOLD Issue：50件
+- HOLD Issue：51件
 - HUMAN APPROVAL・Master：未実施
 
 ## エラー
