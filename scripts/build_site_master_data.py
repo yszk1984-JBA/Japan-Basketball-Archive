@@ -33,6 +33,7 @@ APPROVAL_PACKETS = {
     "APP-AS018-20261008-01": ROOT / "data" / "verified" / "approval_sprint_018" / "person_review_new_only.csv",
     "APP-AS019-20261023-01": ROOT / "data" / "verified" / "approval_sprint_019" / "person_review_new_only.csv",
     "APP-AS022-20261030-01": ROOT / "data" / "verified" / "approval_sprint_022" / "person_review_new_only.csv",
+    "APP-AS033-20261201-01": ROOT / "data" / "verified" / "approval_sprint_033" / "person_review.csv",
 }
 # Approvals that only ADDED careers to persons already introduced by one of
 # the packets above (no new persons). They are listed in masterApprovals and
