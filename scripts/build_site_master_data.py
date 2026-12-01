@@ -229,9 +229,12 @@ def main() -> None:
             if not rows:
                 continue
             values = unique([display_value(field_name, row["candidate_value"]) for row in rows])
+            # Facts recorded only from non-official sources (Sprint 034〜: birth dates from Wikipedia
+            # for players whose official profile is blank) are marked like careers.
+            unofficial_fact = all(row["issue_note"].startswith("公式未確認") for row in rows)
             facts.append({
                 "label": label,
-                "value": " / ".join(values),
+                "value": " / ".join(values) + ("（公式未確認）" if unofficial_fact else ""),
                 "context": rows[0]["evidence_summary"],
                 "sourceIds": unique([row["source_id"] for row in rows]),
             })
