@@ -188,7 +188,7 @@ B48W1E0186,Career,C003170,organization_id,ORG000191,B48W1S0003,選手一覧 > 27
 B48W1E0187,Person,P000587,name,板橋 真平,B48W1S0034,基本情報 > 選手名,B.LEAGUE公式プロフィールで氏名を確認,SUPPORTED,2026-12-01,
 B48W1E0188,Person,P000587,birth_date,1998-12-28,B48W1S0034,基本情報 > 生年月日：1998年12月28日,B.LEAGUE公式プロフィールで生年月日を確認,SUPPORTED,2026-12-01,
 B48W1E0189,Career,C003171,organization_id,ORG000251,B48W1S0034,基本情報 > 出身校（高）：つくば秀英高等学校,B.LEAGUE公式プロフィールで出身校（高）を確認,SUPPORTED,2026-12-01,
-B48W1E0190,Career,C003172,organization_id,ORG000208,B48W1S0034,基本情報 > 出身校（大）：白鴎大学,B.LEAGUE公式プロフィールで出身校（大）を確認,SUPPORTED,2026-12-01,
+B48W1E0190,Career,C003172,organization_id,ORG000093,B48W1S0034,基本情報 > 出身校（大）：白鴎大学,B.LEAGUE公式プロフィールで出身校（大）を確認,SUPPORTED,2026-12-01,
 B48W1E0191,Career,C003173,organization_id,ORG000171,B48W1S0034,クラブ所属履歴 > 「2020-21 奈良」〜「2022-23 奈良」,B.LEAGUE公式の所属履歴で在籍を確認（略称表記）,SUPPORTED,2026-12-01,
 B48W1E0192,Career,C003173,organization_id,ORG000171,B48W1S0013,順位表 > クラブ「バンビシャス奈良」（略称「奈良」、club_detail TeamID=719）,公式順位表で略称とクラブ名・TeamIDの対応を確認,SUPPORTED,2026-12-01,
 B48W1E0193,Career,C003173,start,2020,B48W1S0034,クラブ所属履歴 > 「2020-21 奈良」,所属履歴の最初のシーズン2020-21の開始年,SUPPORTED,2026-12-01,

@@ -8,12 +8,12 @@
 - Career：88件
 - Evidence：273件
 - Source：44件
-- Issue：50件
+- Issue：51件
 - VERIFIED・Master・公開サイト：未変更
 
 | Wave | Person | Career | Evidence | Source | Issue |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| batch_048/wave_01 | 22 | 88 | 273 | 44 | 50 |
+| batch_048/wave_01 | 22 | 88 | 273 | 44 | 51 |
 
 ## エラー
 

@@ -102,6 +102,11 @@ def configure(batch: int) -> None:
     OUT = ROOT / "data" / "candidate" / f"batch_{batch:03d}"
     RECHECK_OUT = c["recheck_out"]
     ROSTER_QUERY = c["roster_label"]
+    if batch >= 48:
+        # 2026-10-01 Yuichi: 白鴎大学 ORG000208 was merged into 白鷗大学 ORG000093
+        # (data/master/corrections). Batches after the merge map the 鴎 spelling
+        # onto ORG000093. Earlier batches keep their fixed output.
+        SCHOOL_ALIASES["白鴎大学"] = "白鷗大学"
 
 # TeamIDs that are not yet an Organization -> (org_id, name). Filled from the
 # unresolved list the first run prints; names are the latest spelling on the
