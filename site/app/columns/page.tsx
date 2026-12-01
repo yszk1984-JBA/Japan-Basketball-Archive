@@ -2,7 +2,7 @@
 import type { Metadata } from 'next';
 import { baseOpenGraph, breadcrumbJsonLd, JsonLd, SiteBreadcrumb, SiteFooter, SiteHeader } from '../seo';
 import { formatJaDate } from './ColumnLayout';
-import { columnPath, COLUMNS } from './columns-data';
+import { columnPath, getVisibleColumns } from './columns-data';
 
 const title = 'コラム';
 const description =
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 export default function ColumnsPage() {
-  const columns = [...COLUMNS].sort((left, right) => right.publishedAt.localeCompare(left.publishedAt));
+  const columns = [...getVisibleColumns()].sort((left, right) => right.publishedAt.localeCompare(left.publishedAt));
   return (
     <main className="jbaListB-page">
       <JsonLd

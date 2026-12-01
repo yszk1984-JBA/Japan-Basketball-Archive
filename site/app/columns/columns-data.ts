@@ -1,4 +1,5 @@
 // コラム（解説記事）の一覧。1本追加するたびに、ここに1件足して app/columns/<slug>/page.tsx を作る。
+// 公開日（publishedAt）を未来にすれば予約公開になる。
 // 記事中の数字は、dataAsOf 時点の確認済み（Master）データから集計した値で固定している（記事は公開時点の記録）。
 export type Column = {
   readonly slug: string;
@@ -7,9 +8,20 @@ export type Column = {
   readonly publishedAt: string;
   readonly updatedAt?: string;
   readonly dataAsOf: string;
+  // true にすると一覧・サイトマップから外し、記事ページも404にする（ファイルは残すので、false に戻せば再公開できる）
+  // publishedAt を未来の日付にすると、その日（日本時間）まで同じく出さない（予約公開）
+  readonly hidden?: boolean;
 };
 
 export const COLUMNS: readonly Column[] = [
+  {
+    slug: 'university-trends',
+    title: 'B.LEAGUE選手の出身大学：東海大学54人はなぜ突出しているのか',
+    description:
+      'B.PREMIER・B.ONEでプレーする選手の出身大学を集計すると、1位の東海大学は54人で、2位の筑波大学（26人）の2倍以上。出身者の7割以上は関東の大学です。付属高校からの流れ、幅広い世代、リーグ別の違いから、東海大学が突出する背景を確認済みデータで探ります。',
+    publishedAt: '2026-12-01',
+    dataAsOf: '2026-11-28',
+  },
   {
     slug: 'draft-first-year',
     title: 'B.LEAGUEドラフト元年：選べない入口と、新しい保護',
@@ -28,6 +40,7 @@ export const COLUMNS: readonly Column[] = [
   },
   {
     slug: 'how-to-research-careers',
+    hidden: true, // 2026-11-28 一旦非表示（Yuichi判断）
     title: 'B.LEAGUE選手の経歴の調べ方：情報源の使い分けと、つまずきやすいポイント',
     description:
       '500人以上の選手の経歴を出典つきで記録してきた経験から、B.LEAGUE公式サイト、クラブ公式サイト、JBA・大会の記録の使い分けと、学校やクラブの改称、表記ゆれなど、調べるときにつまずきやすいポイントをまとめました。',
@@ -68,6 +81,21 @@ export const COLUMNS: readonly Column[] = [
     dataAsOf: '2026-12-07',
   },
 ];
+
+// 日本時間の今日（YYYY-MM-DD）。publishedAt が未来の記事は、その日の0時（日本時間）まで出さない（予約公開）。
+function todayInJapan(now: Date = new Date()): string {
+  return new Date(now.getTime() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
+// 公開中か：非表示でなく、公開日（日本時間）を迎えている。
+export function isColumnPublished(column: Column, now: Date = new Date()): boolean {
+  return !column.hidden && column.publishedAt <= todayInJapan(now);
+}
+
+// 公開中のコラムだけ。一覧ページ・サイトマップはこちらを使う（リクエストのたびに判定する）。
+export function getVisibleColumns(now: Date = new Date()): readonly Column[] {
+  return COLUMNS.filter((column) => isColumnPublished(column, now));
+}
 
 export function getColumn(slug: string): Column {
   const column = COLUMNS.find((item) => item.slug === slug);

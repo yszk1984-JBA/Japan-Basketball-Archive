@@ -1,14 +1,16 @@
 /* oxlint-disable next/no-html-link-for-pages -- Hosted Vinext navigation requires full-page links for reliable route changes. */
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
 import { baseOpenGraph, breadcrumbJsonLd, JsonLd, SiteBreadcrumb, SiteFooter, SiteHeader, siteUrl } from '../seo';
 import { AffiliateNotice, AffiliateSlot } from '../affiliate/AffiliateSlot';
 import { ShareButtons } from '../ShareButtons';
-import { columnPath, getColumn } from './columns-data';
+import { columnPath, getColumn, isColumnPublished } from './columns-data';
 
 export function columnMetadata(slug: string): Metadata {
   const column = getColumn(slug);
   const path = columnPath(slug);
+  if (!isColumnPublished(column)) return { robots: { index: false, follow: false } };
   return {
     title: column.title,
     description: column.description,
@@ -32,6 +34,7 @@ export function ColumnLayout({
   related: readonly { label: string; href: string }[];
 }) {
   const column = getColumn(slug);
+  if (!isColumnPublished(column)) notFound();
   const path = columnPath(slug);
   return (
     <main className="jbaListB-page">
