@@ -15,6 +15,14 @@ export type Column = {
 
 export const COLUMNS: readonly Column[] = [
   {
+    slug: 'overseas-routes',
+    title: '日本の高校から海外へ：B.LEAGUE選手がたどった3つのルート',
+    description:
+      '日本の高校を経て、海外の学校やクラブに所属した経歴を持つ登録選手は24人。米国の大学に進む、米国のプレップスクールで1年を過ごす、プロになってから海外のクラブに挑む——3つのルートと、その後どこでプレーしているかを確認済みデータから整理します。',
+    publishedAt: '2026-12-02',
+    dataAsOf: '2026-11-28',
+  },
+  {
     slug: 'university-trends',
     title: 'B.LEAGUE選手の出身大学：東海大学54人はなぜ突出しているのか',
     description:
