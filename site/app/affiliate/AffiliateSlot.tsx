@@ -74,9 +74,6 @@ export function AffiliateSlot({ slot, pageType, pageKey, data = affiliateData, t
           {text}
         </p>
       ))}
-      <p className="jbaAff-note">
-        リンク先のショップで購入・予約されると、運営者に報酬が支払われることがあります。商品の仕様・価格・在庫はリンク先でご確認ください。広告主は本サイトの記事・データの内容に関与していません。
-      </p>
     </AffiliateSlotClient>
   );
 }
