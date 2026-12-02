@@ -588,7 +588,7 @@ function starPlayersSchools(): ExtraRanking {
     ].filter(Boolean),
     notes: [
       COMMON_NOTE,
-      `${NATIONAL_TEAM_2026.label}は${NATIONAL_TEAM_2026.sourceLabel}の報道（${NATIONAL_TEAM_2026.period}）、${ALL_STAR_2026.label}は${ALL_STAR_2026.sourceLabel}の出場選手一覧によります。いずれも本サイトに未掲載の選手・外国籍選手は対象から除いています。`,
+      `${NATIONAL_TEAM_2026.label}は${NATIONAL_TEAM_2026.sourceLabel}の発表（${NATIONAL_TEAM_2026.period}）、${ALL_STAR_2026.label}は${ALL_STAR_2026.sourceLabel}の出場選手一覧によります。いずれも本サイトに未掲載の選手・外国籍選手は対象から除いています。`,
       '日本代表・オールスターへの選出は、このランキングを作るための表示専用のキュレーションで、選手個々の経歴データ（Career）には反映していません。',
     ],
     rows,

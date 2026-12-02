@@ -3,6 +3,8 @@ import type { Metadata } from 'next';
 import { getPrimaryCareer, latestApprovedAt, players } from '../public-data';
 import { baseOpenGraph, breadcrumbJsonLd, JsonLd, SiteBreadcrumb, SiteFooter, SiteHeader, siteUrl } from '../seo';
 import { organizationCategory, ORGANIZATION_CATEGORY_ORDER } from '../organization-category';
+import { ALL_STAR_2026 } from '../all-star';
+import { isNationalTeamPlayer, NATIONAL_TEAM_2026 } from '../national-team';
 import { PlayersListView, type PlayerRow } from './PlayersListView';
 
 // 「YYYY年M月D日」形式の生年月日を、文字列比較でそのまま年齢順に並べられる
@@ -32,6 +34,8 @@ export const metadata: Metadata = {
 // categoriesは経歴に登場した組織すべてから推定する（現在の所属だけでなく、
 // 高校→大学→クラブのような経歴全体を対象にする）。これにより「高校」で
 // 絞り込んだときに、現在はプロ所属の選手も含めた出身校ベースの一覧になる。
+const allStarIds = new Set(ALL_STAR_2026.entries.map((entry) => entry.playerId));
+
 function toRow(player: (typeof players)[number]): PlayerRow {
   const primary = getPrimaryCareer(player);
   const categories = [
@@ -56,6 +60,8 @@ function toRow(player: (typeof players)[number]): PlayerRow {
     approvedAt: latestApprovedAt(player),
     careerCount: player.careers.length,
     organizations: [...new Set(player.careers.map((career) => career.organization).filter((name): name is string => Boolean(name)))],
+    nationalTeam: isNationalTeamPlayer(player.id),
+    allStar: allStarIds.has(player.id),
   };
 }
 
@@ -92,7 +98,14 @@ export default function PlayersIndexPage() {
           <h1 className="jbaListB-h1">選手一覧</h1>
         </div>
 
-        <PlayersListView rows={rows} totalCount={players.length} />
+        <PlayersListView
+          rows={rows}
+          totalCount={players.length}
+          teamNotes={{
+            national: `${NATIONAL_TEAM_2026.period}の直前合宿招集メンバー（出典：${NATIONAL_TEAM_2026.sourceLabel}）のうち、本サイトに掲載している選手です。`,
+            allStar: `${ALL_STAR_2026.label}の出場選手（出典：${ALL_STAR_2026.sourceLabel}）のうち、本サイトに掲載している選手です。`,
+          }}
+        />
 
         <p className="jbaListB-note">
           ※ このページはCANDIDATE段階を含むデータを掲載しています。Yuichiによる正式承認（Governance

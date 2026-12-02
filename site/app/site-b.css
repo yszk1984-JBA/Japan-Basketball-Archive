@@ -498,6 +498,31 @@
   border-radius: 999px;
 }
 
+.jbaListB-nameCell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 0;
+  min-width: 0;
+}
+
+.jbaListB-nationalBadge {
+  background: #E8EEFB;
+  color: #1B3F8F;
+  border: 1px solid #C7D4F2;
+  margin-left: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.jbaListB-allStarBadge {
+  background: #FFF4E0;
+  color: #9A5B00;
+  border: 1px solid #F3D9A8;
+  margin-left: 4px;
+  white-space: nowrap;
+}
+
 .jbaListB-statusMaster {
   background: #E6F6EC;
   color: #12805C;

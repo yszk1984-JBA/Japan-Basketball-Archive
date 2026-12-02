@@ -27,10 +27,15 @@ export type PlayerRow = {
   readonly careerCount: number;
   /** 経歴に登場した組織名（学校・クラブ）。名前検索で、学校名・クラブ名からも絞り込めるようにする。 */
   readonly organizations: readonly string[];
+  /** 直近の男子日本代表の招集メンバーか（national-team.ts）。 */
+  readonly nationalTeam: boolean;
+  /** オールスター2026の出場選手か（all-star.ts）。 */
+  readonly allStar: boolean;
 };
 
 type StatusFilter = 'all' | 'master' | 'candidate';
 type CategoryFilter = 'all' | OrganizationCategory;
+type TeamFilter = 'all' | 'national' | 'allstar';
 type SortKey = 'default' | 'name' | 'sources' | 'birthdate' | 'approvedAt' | 'careerCount';
 
 const STATUS_OPTIONS: { key: StatusFilter; label: string }[] = [
@@ -42,6 +47,12 @@ const STATUS_OPTIONS: { key: StatusFilter; label: string }[] = [
 const CATEGORY_OPTIONS: { key: CategoryFilter; label: string }[] = [
   { key: 'all', label: 'すべて' },
   ...ORGANIZATION_CATEGORY_ORDER.map((key) => ({ key, label: ORGANIZATION_CATEGORY_META[key].label })),
+];
+
+const TEAM_OPTIONS: { key: TeamFilter; label: string }[] = [
+  { key: 'all', label: 'すべて' },
+  { key: 'national', label: '日本代表（直近の招集）' },
+  { key: 'allstar', label: 'オールスター2026' },
 ];
 
 const SORT_OPTIONS: { key: SortKey; label: string }[] = [
@@ -63,10 +74,19 @@ function compareNullableDesc(left: string | null, right: string | null): number 
 
 const MAX_COMPARE = 4;
 
-export function PlayersListView({ rows, totalCount }: { rows: readonly PlayerRow[]; totalCount: number }) {
+export function PlayersListView({
+  rows,
+  totalCount,
+  teamNotes,
+}: {
+  rows: readonly PlayerRow[];
+  totalCount: number;
+  teamNotes: { national: string; allStar: string };
+}) {
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
   const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>('all');
+  const [teamFilter, setTeamFilter] = useState<TeamFilter>('all');
   const [sortKey, setSortKey] = useState<SortKey>('default');
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set());
 
@@ -74,8 +94,12 @@ export function PlayersListView({ rows, totalCount }: { rows: readonly PlayerRow
   // （サーバー描画との食い違いを避けるため、描画後にURLの値を読み込む）
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      const initial = new URLSearchParams(window.location.search).get('q');
+      const params = new URLSearchParams(window.location.search);
+      const initial = params.get('q');
       if (initial) setSearchQuery(initial);
+      // /players?team=national（日本代表）・?team=allstar（オールスター）で、絞り込んだ状態で開く。
+      const team = params.get('team');
+      if (team === 'national' || team === 'allstar') setTeamFilter(team);
     }, 0);
     return () => window.clearTimeout(timer);
   }, []);
@@ -98,6 +122,7 @@ export function PlayersListView({ rows, totalCount }: { rows: readonly PlayerRow
       (row) =>
         (statusFilter === 'all' || row.status === statusFilter) &&
         (categoryFilter === 'all' || row.categories.includes(categoryFilter)) &&
+        (teamFilter === 'all' || (teamFilter === 'national' ? row.nationalTeam : row.allStar)) &&
         (query === '' ||
           normalizeSearchText(row.name).includes(query) ||
           row.organizations.some((organization) => normalizeSearchText(organization).includes(query))),
@@ -108,12 +133,12 @@ export function PlayersListView({ rows, totalCount }: { rows: readonly PlayerRow
     if (sortKey === 'approvedAt') return [...next].sort((left, right) => compareNullableDesc(left.approvedAt, right.approvedAt));
     if (sortKey === 'careerCount') return [...next].sort((left, right) => right.careerCount - left.careerCount);
     return next;
-  }, [rows, statusFilter, categoryFilter, searchQuery, sortKey]);
+  }, [rows, statusFilter, categoryFilter, teamFilter, searchQuery, sortKey]);
 
   return (
     <>
       <p className="jbaListB-lede">
-        {filtered.length} / {totalCount}人を表示中。名前（選手・学校・クラブ）検索・データステータス・所属カテゴリーで絞り込み、並び替えができます。
+        {filtered.length} / {totalCount}人を表示中。名前（選手・学校・クラブ）検索・日本代表／オールスター・データステータス・所属カテゴリーで絞り込み、並び替えができます。
       </p>
 
       <div className="jbaListB-filterCard">
@@ -142,6 +167,24 @@ export function PlayersListView({ rows, totalCount }: { rows: readonly PlayerRow
               onChange={(event) => setSearchQuery(event.target.value)}
             />
           </div>
+        </div>
+        <div className="jbaListB-filterGroup">
+          <div className="jbaListB-filterLabel">日本代表・オールスター</div>
+          <div className="jbaListB-chipRow">
+            {TEAM_OPTIONS.map((option) => (
+              <button
+                key={option.key}
+                type="button"
+                className={`jbaListB-chip${teamFilter === option.key ? ' jbaListB-chipActive' : ''}`}
+                onClick={() => setTeamFilter(option.key)}
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
+          <p className="jbaListB-hint">
+            ※ 日本代表：{teamNotes.national} オールスター：{teamNotes.allStar}
+          </p>
         </div>
         <div className="jbaListB-filterGroup">
           <div className="jbaListB-filterLabel">データステータス</div>
@@ -244,7 +287,15 @@ export function PlayersListView({ rows, totalCount }: { rows: readonly PlayerRow
                       aria-label={`${row.name}を比較に追加`}
                     />
                   </span>
-                  <a href={`/players/${row.slug}`} className="jbaListB-rowName">{row.name}</a>
+                  <span className="jbaListB-nameCell">
+                    <a href={`/players/${row.slug}`} className="jbaListB-rowName">{row.name}</a>
+                    {row.nationalTeam ? <span className="jbaListB-pill jbaListB-nationalBadge">日本代表</span> : null}
+                    {row.allStar ? (
+                      <span className="jbaListB-pill jbaListB-allStarBadge" title="オールスター2026 出場">
+                        ASG
+                      </span>
+                    ) : null}
+                  </span>
                 </div>
                 <a href={`/players/${row.slug}`} style={{ display: 'contents' }}>
                   <div className="jbaListB-rowMuted">

@@ -14,6 +14,7 @@ import {
   getCurrentCareer,
 } from '../../public-data';
 import { schoolmatesOf, schoolsOf, teammatesOf } from '../../organization-relations';
+import { isNationalTeamPlayer, NATIONAL_TEAM_2026 } from '../../national-team';
 import { CareerGantt } from './CareerGantt';
 import { playerSummary } from './summary';
 import { baseOpenGraph, JsonLd, playerJsonLd, playerPageMeta, SiteBreadcrumb, SiteFooter, SiteHeader, isPlayerIndexable } from '../../seo';
@@ -109,6 +110,16 @@ export default async function PlayerPage({ params }: { params: Promise<{ slug: s
             </p>
           ) : null}
           <div className="jbaListB-statusRow">
+            {isNationalTeamPlayer(player.id) ? (
+              <a
+                href="/players?team=national"
+                className="jbaListB-pill jbaListB-nationalBadge"
+                style={{ marginLeft: 0, marginRight: 6 }}
+                title={`${NATIONAL_TEAM_2026.period}の招集メンバー（出典：${NATIONAL_TEAM_2026.sourceLabel}）`}
+              >
+                日本代表（{NATIONAL_TEAM_2026.calledAt}招集）
+              </a>
+            ) : null}
             <span className={`jbaListB-pill ${player.dataStatus === 'master' ? 'jbaListB-statusMaster' : 'jbaListB-statusCandidate'}`}>
               {player.dataStatus === 'master' ? `Master・承認済み・${player.approvalId}` : '候補データ・出典あり・正式承認前'}
             </span>
