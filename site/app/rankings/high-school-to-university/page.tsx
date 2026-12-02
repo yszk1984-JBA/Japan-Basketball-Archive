@@ -1,5 +1,7 @@
 /* oxlint-disable next/no-html-link-for-pages -- Hosted Vinext navigation requires full-page links for reliable route changes. */
 import type { Metadata } from 'next';
+import { AffiliateNotice } from '../../affiliate/AffiliateSlot';
+import { TableWithAffiliate } from '../../affiliate/TableWithAffiliate';
 import { baseOpenGraph, breadcrumbJsonLd, JsonLd, SiteBreadcrumb, SiteFooter, SiteHeader, siteUrl } from '../../seo';
 import { ShareButtons } from '../../ShareButtons';
 import { rankingAsOf } from '../ranking-data';
@@ -100,6 +102,8 @@ export default function RouteRankingPage() {
           </p>
         </div>
 
+        <AffiliateNotice pageType="ranking" pageKey={'high-school-to-university'} />
+
         {highSchoolSpread || universitySpread ? (
           <div className="jbaListB-routePoints">
             <p>注目ポイント</p>
@@ -120,14 +124,19 @@ export default function RouteRankingPage() {
           </div>
         ) : null}
 
-        <div className="jbaListB-table">
+        <TableWithAffiliate
+          slot="ranking-inline"
+          pageType="ranking"
+          pageKey={'high-school-to-university'}
+          header={
           <div className="jbaListB-tableHead jbaListB-routeGrid">
             <div>順位</div>
             <div>高校 → 大学</div>
             <div className="jbaListB-rankNum">人数</div>
             <div>選手</div>
           </div>
-          {rows.map((row) => (
+          }
+          rows={rows.map((row) => (
             <div key={`${row.highSchool.id}>${row.university.id}`} className="jbaListB-row jbaListB-routeGrid">
               <div className="jbaListB-rankPos">{row.rank}</div>
               <div className="jbaListB-routeName">
@@ -148,7 +157,7 @@ export default function RouteRankingPage() {
               </div>
             </div>
           ))}
-        </div>
+        />
 
         <div className="jbaListB-rankNotes">
           <p>集計の前提（{formatDate(rankingAsOf())}時点の登録データ）</p>

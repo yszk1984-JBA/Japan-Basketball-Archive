@@ -1,7 +1,8 @@
 /* oxlint-disable next/no-html-link-for-pages -- Hosted Vinext navigation requires full-page links for reliable route changes. */
 import type { Metadata } from 'next';
 import { baseOpenGraph, breadcrumbJsonLd, JsonLd, SiteBreadcrumb, SiteFooter, SiteHeader, siteUrl } from '../seo';
-import { AffiliateNotice, AffiliateSlot } from '../affiliate/AffiliateSlot';
+import { AffiliateNotice } from '../affiliate/AffiliateSlot';
+import { TableWithAffiliate } from '../affiliate/TableWithAffiliate';
 import { ShareButtons } from '../ShareButtons';
 import {
   activeTopLeaguePlayerCount,
@@ -115,14 +116,19 @@ export function RankingPage({ kind }: { kind: RankingKind }) {
 
         <AffiliateNotice pageType="ranking" pageKey={kind} />
 
-        <div className="jbaListB-table">
+        <TableWithAffiliate
+          slot="ranking-inline"
+          pageType="ranking"
+          pageKey={kind}
+          header={
           <div className="jbaListB-tableHead jbaListB-rankGrid">
             <div>順位</div>
             <div>{label}</div>
             <div className="jbaListB-rankNum">現役選手</div>
             <div className="jbaListB-rankNum">登録出身者</div>
           </div>
-          {rows.map((row) => {
+          }
+          rows={rows.map((row) => {
             const cells = (
               <>
                 <div className="jbaListB-rankPos">{row.rank}</div>
@@ -151,7 +157,7 @@ export function RankingPage({ kind }: { kind: RankingKind }) {
               </div>
             );
           })}
-        </div>
+        />
 
         <div className="jbaListB-rankNotes">
           <p>集計の前提（{formatDate(rankingAsOf())}時点の登録データ）</p>
@@ -162,8 +168,6 @@ export function RankingPage({ kind }: { kind: RankingKind }) {
             <li>改称や統合をした{label}は、資料に書かれた当時の名称で掲載し、現在の名称を書き添えています。</li>
           </ul>
         </div>
-
-        <AffiliateSlot slot="ranking-end" pageType="ranking" pageKey={kind} />
       </div>
 
       <SiteFooter />
