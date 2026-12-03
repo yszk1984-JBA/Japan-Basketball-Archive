@@ -36,9 +36,12 @@ export default function Home() {
   const premierClubs = clubs
     .filter((club) => club.league === 'PREMIER')
     .sort((left, right) => standingsRank(left.organizationId) - standingsRank(right.organizationId));
-  const bOneClubs = clubs
+  const bOneClubsAll = clubs
     .filter((club) => club.league === 'B.ONE')
     .sort((left, right) => standingsRank(left.organizationId) - standingsRank(right.organizationId));
+  // トップページでは見やすさのため上位8クラブ（公式順位順）のみ表示する。全25クラブは
+  // 「組織一覧を見る」から確認できる（2026-12-02、Yuichiと相談の上）。
+  const bOneClubs = bOneClubsAll.slice(0, 8);
 
   // トップページ用のランキング・ティーザー（出身高校・出身大学・高校→大学ルート、各上位3件）。
   // 集計ロジック本体は/rankingsと同じbuildRanking/buildRouteRankingを再利用している。
@@ -177,7 +180,7 @@ export default function Home() {
             </div>
           </div>
           <div className="jbaListB-clubGroup">
-            <p className="jbaListB-clubGroupLabel">B.ONE（{bOneClubs.length}クラブ）</p>
+            <p className="jbaListB-clubGroupLabel">B.ONE（上位{bOneClubs.length}クラブ）</p>
             <div className="jbaListB-clubGrid">
               {bOneClubs.map((club) => (
                 <a href={`/organizations/${club.slug}`} className="jbaListB-clubCard" key={club.organizationId}>
