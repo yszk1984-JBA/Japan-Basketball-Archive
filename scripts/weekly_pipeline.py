@@ -16,7 +16,7 @@ that were confirmed in official sources. The pipeline keeps Governance v1.0:
 quotes Yuichi's own words with the version, the scope and the Tier. The AI never writes or
 infers that approval.
 
-Spec keys: batch, sprint, date, prefix, title, tier, sources{key:{title,publisher,url}},
+Spec keys: batch, sprint, date, prefix, title, tier, tier_by_person?{person_id:tier}, sources{key:{title,publisher,url}},
 new_persons[{person_id,name,birth_date?,source,locator,birth_source?,birth_locator?,birth_summary?,birth_note?}], new_orgs[{organization_id,name}],
 careers[{career_id,person_id,organization_id,start,end,source,locator,summary,note?}]
 (note → Evidence issue_note; 「公式未確認」で始まるとサイトに（公式未確認）と表示),
@@ -235,7 +235,7 @@ def packet(spec: Spec, commit: str) -> None:
     holds = read(spec.ver / "issues.csv")
     pk = spec.packet
     write(pk / "person_review.csv", ["person_id", "name", "status", "tier_proposal", "added_careers", "corrections", "verified_commit"],
-          [{"person_id": pid, "name": names[pid], "status": "新規Person" if pid in new_p else "Master既存", "tier_proposal": tier,
+          [{"person_id": pid, "name": names[pid], "status": "新規Person" if pid in new_p else "Master既存", "tier_proposal": d.get("tier_by_person", {}).get(pid, tier),
             "added_careers": sum(c["person_id"] == pid for c in careers), "corrections": sum(c["person_id"] == pid for c in corr),
             "verified_commit": commit}
            for pid in sorted({c["person_id"] for c in careers} | {c["person_id"] for c in corr} | set(new_p)
@@ -282,8 +282,16 @@ def packet(spec: Spec, commit: str) -> None:
     if new_o:
         lines += ["### 新しく登録する組織", ""] + [f"- {k} {v}" for k, v in new_o.items()] + [""]
     lines += ["## 対象外（HOLD）", ""] + ([f"- {h['description']}" for h in holds] or ["- なし"]) + [""]
-    lines += ["## Tier判定案", "", f"全員{tier}（{d.get('tier_reason', '')}）。", "",
-              "## 承認対象Evidence", "", f"`evidence_review.csv`の全{len(ev)}件。", "",
+    tbp = d.get("tier_by_person", {})
+    if tbp:
+        lines += ["## Tier判定案", "", f"{d.get('tier_reason', '')}。", ""]
+        for t in sorted(set(tbp.values())):
+            ps = [p for p, v in tbp.items() if v == t]
+            lines += [f"- {t}（{len(ps)}名）：" + "、".join(names[p] for p in ps)]
+        lines += [""]
+    else:
+        lines += ["## Tier判定案", "", f"全員{tier}（{d.get('tier_reason', '')}）。", ""]
+    lines += ["## 承認対象Evidence", "", f"`evidence_review.csv`の全{len(ev)}件。", "",
               "この資料の作成はHuman Approvalではない。Yuichiが対象版・範囲・Tierを明示して承認した後に限り、Masterへ反映できる。", ""]
     (pk / "README.md").write_text("\n".join(lines), encoding="utf-8")
     (pk / "validation_report.md").write_text((spec.ver / "validation_report.md").read_text(encoding="utf-8"), encoding="utf-8")

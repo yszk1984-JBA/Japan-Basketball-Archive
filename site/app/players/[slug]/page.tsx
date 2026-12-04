@@ -16,6 +16,7 @@ import {
 import { schoolmatesOf, schoolsOf, teammatesOf } from '../../organization-relations';
 import { CareerGantt } from './CareerGantt';
 import { baseOpenGraph, JsonLd, playerJsonLd, playerPageMeta, SiteBreadcrumb, SiteFooter, SiteHeader, isPlayerIndexable } from '../../seo';
+import { relatedRankingsForPlayer } from '../../related-rankings';
 import { ShareButtons } from '../../ShareButtons';
 import { siteUrl } from '../../site-url';
 
@@ -82,6 +83,7 @@ export default async function PlayerPage({ params }: { params: Promise<{ slug: s
     .map((school) => ({ school, schoolmates: schoolmatesOf(player, school) }))
     .filter(({ schoolmates }) => schoolmates.length > 0);
   const { club: currentClub, teammates } = teammatesOf(player);
+  const relatedRankings = relatedRankingsForPlayer(player.slug);
 
   return (
     <main className="jbaListB-page">
@@ -254,6 +256,25 @@ export default async function PlayerPage({ params }: { params: Promise<{ slug: s
             <p className="jbaListB-reviewNote">
               本サイトに登録済みの選手のうち、同じ学校に在籍記録のある選手です。在籍時期や生年の近い選手から順に表示しています。
             </p>
+          </section>
+        ) : null}
+
+        {relatedRankings.length > 0 ? (
+          <section className="jbaListB-section">
+            <div className="jbaListB-sectionHead">
+              <p className="jbaListB-eyebrow">Rankings</p>
+              <h2>関連ランキング</h2>
+            </div>
+            <ul className="jbaListB-breakdownList">
+              {relatedRankings.map((ranking, index) => (
+                <li key={`${ranking.href}-${index}`}>
+                  <a href={ranking.href} className="jbaListB-breakdownItem">
+                    <span>{ranking.label}</span>
+                    {ranking.note ? <span className="jbaListB-breakdownCount">{ranking.note}</span> : null}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </section>
         ) : null}
 

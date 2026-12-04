@@ -25,6 +25,7 @@ import {
   type OrganizationCount,
 } from '../../organization-relations';
 import { baseOpenGraph, isOrganizationIndexable, JsonLd, organizationJsonLd, organizationKind, organizationPageMeta, SiteBreadcrumb, SiteFooter, SiteHeader } from '../../seo';
+import { relatedRankingsForOrganization } from '../../related-rankings';
 import { ShareButtons } from '../../ShareButtons';
 import { siteUrl } from '../../site-url';
 
@@ -146,6 +147,7 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
   const isClub = organizationKind(organization) === 'club';
   const schools = isClub ? schoolBreakdown(relatedPlayers, organization.id) : null;
   const clubs = isSchool ? clubBreakdown(relatedPlayers) : null;
+  const relatedRankings = relatedRankingsForOrganization(organization.slug);
 
   return (
     <main className="jbaListB-page">
@@ -281,6 +283,25 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
             ))}
           </div>
         </section>
+
+        {relatedRankings.length > 0 ? (
+          <section className="jbaListB-section">
+            <div className="jbaListB-sectionHead">
+              <p className="jbaListB-eyebrow">Rankings</p>
+              <h2>関連ランキング</h2>
+            </div>
+            <ul className="jbaListB-breakdownList">
+              {relatedRankings.map((ranking, index) => (
+                <li key={`${ranking.href}-${index}`}>
+                  <a href={ranking.href} className="jbaListB-breakdownItem">
+                    <span>{ranking.label}</span>
+                    {ranking.note ? <span className="jbaListB-breakdownCount">{ranking.note}</span> : null}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
 
         <section className="jbaListB-section">
           <div className="jbaListB-sectionHead">

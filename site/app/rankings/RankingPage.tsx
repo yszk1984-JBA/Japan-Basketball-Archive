@@ -31,6 +31,11 @@ function texts(kind: RankingKind) {
   return { title, description };
 }
 
+// 組織ページ・選手ページから関連ランキングへリンクする際に使うタイトル（related-rankings.ts）。
+export function rankingTitle(kind: RankingKind): string {
+  return texts(kind).title;
+}
+
 export function rankingMetadata(kind: RankingKind): Metadata {
   const { title, description } = texts(kind);
   const { path } = RANKING_META[kind];
