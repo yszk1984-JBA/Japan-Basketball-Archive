@@ -59,6 +59,14 @@ export const COLUMNS: readonly Column[] = [
     updatedAt: '2026-11-28',
     dataAsOf: '2026-11-26',
   },
+  {
+    slug: 'wintercup-2026-alumni',
+    title: 'ウインターカップ2026出場校のOBは今どこに？ B.PREMIER・B.ONEに195人',
+    description:
+      'ウインターカップ2026に出場する男子60校のうち32校に、B.PREMIER・B.ONEのクラブでプレーするOBがいます。合計195人で、トップリーグの登録選手の約3分の1。出場校ごとのOBの人数と、いま所属しているクラブを、確認済みデータからまとめました。',
+    publishedAt: '2026-12-07',
+    dataAsOf: '2026-12-07',
+  },
 ];
 
 export function getColumn(slug: string): Column {
