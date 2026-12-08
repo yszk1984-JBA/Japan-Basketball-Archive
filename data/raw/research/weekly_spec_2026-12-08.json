@@ -1,0 +1,77 @@
+{
+  "batch": "051",
+  "sprint": "036",
+  "date": "2026-12-08",
+  "prefix": "B51W1",
+  "title": "B.PREMIER週次チェック（2026-12-08、12-07実施分）",
+  "tier": "Tier 2",
+  "tier_reason": "既存Masterの期間を変更する訂正を含むため（Sprint 025と同じ扱い）",
+  "sources": {
+    "hisaoka": {
+      "title": "久岡幸太郎 選手プロフィール",
+      "publisher": "B.LEAGUE",
+      "url": "https://www.bleague.jp/roster_detail/?PlayerID=18478"
+    },
+    "igwe": {
+      "title": "伊久江ロイ英輝 選手プロフィール",
+      "publisher": "B.LEAGUE",
+      "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000491"
+    },
+    "chiba_left": {
+      "title": "アルティーリ千葉 2026-27 退団済の選手一覧",
+      "publisher": "B.LEAGUE",
+      "url": "https://www.bleague.jp/roster/?tab=1&year=2026&club=2486&e=%E9%80%80%E5%9B%A3%E6%B8%88&o=sort"
+    }
+  },
+  "new_persons": [],
+  "new_orgs": [],
+  "careers": [
+    {
+      "career_id": "C003615",
+      "person_id": "P000226",
+      "organization_id": "ORG000205",
+      "start": "2026",
+      "end": "",
+      "source": "hisaoka",
+      "locator": "クラブ所属履歴 > 2026-27 金沢（見出し「クラブ 金沢サムライズ」）",
+      "summary": "B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 金沢、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）"
+    },
+    {
+      "career_id": "C003616",
+      "person_id": "P000347",
+      "organization_id": "ORG000091",
+      "start": "2026",
+      "end": "",
+      "source": "igwe",
+      "locator": "クラブ所属履歴 > 2026-27 愛媛（見出し「クラブ 愛媛オレンジバイキングス」）",
+      "summary": "B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 愛媛、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）"
+    }
+  ],
+  "corrections": [
+    {
+      "career_id": "C001661",
+      "new_start": "2025",
+      "new_end": "2027",
+      "source": "chiba_left",
+      "locator": "A千葉 2026-27 退団済 > エヴァンス ルーク（PF #33）",
+      "reason": "B.LEAGUE公式のA千葉2026-27「退団済」一覧に掲載（2026-27シーズン中に退団）"
+    }
+  ],
+  "holds": [
+    {
+      "name": "久岡 幸太郎",
+      "description": "茨城ロボッツ（C000732、2023〜）の終了年。2026-27に金沢へ移ったが、茨城の「退団済」一覧に載っておらず、完全移籍か期限付移籍かが公式で確認できない。記録しない",
+      "next_check": "茨城ロボッツ・金沢サムライズの公式発表で移籍の区分を確認"
+    },
+    {
+      "name": "伊久江 ロイ英輝",
+      "description": "川崎ブレイブサンダース（C001542、2025〜）の終了年。2026-27に愛媛へ移ったが、川崎の「退団済」一覧に載っておらず、完全移籍か期限付移籍かが公式で確認できない。記録しない",
+      "next_check": "川崎ブレイブサンダース・愛媛オレンジバイキングスの公式発表で移籍の区分を確認"
+    },
+    {
+      "name": "エヴァンス ルーク",
+      "description": "A千葉退団後の所属がB.LEAGUE公式プロフィールに記載なし。記録しない",
+      "next_check": "次回以降の週次チェックで一覧・プロフィールを確認"
+    }
+  ]
+}
