@@ -61,8 +61,6 @@ function addPlayerEntriesFromItems(
 
 type Indexes = { readonly organizations: Map<string, RelatedRanking[]>; readonly players: Map<string, RelatedRanking[]> };
 
-let cache: Indexes | undefined;
-
 function buildIndexes(): Indexes {
   const organizations = new Map<string, RelatedRanking[]>();
   const players = new Map<string, RelatedRanking[]>();
@@ -151,16 +149,18 @@ function buildIndexes(): Indexes {
   return { organizations, players };
 }
 
-function indexes(): Indexes {
-  if (!cache) cache = buildIndexes();
-  return cache;
-}
+// buildIndexes()は全13ランキングを集計するため数十ms単位のコストがある。組織・選手ページは
+// サイトで最もアクセスが多いページ種別のため、リクエストのたびに（あるいは初回アクセス時に
+// 遅延評価で）計算すると、Cloudflare WorkersのリクエストごとのCPU時間上限に達する
+//（2026-12、無料枠のCPU時間超過インシデントで発覚）。モジュール読み込み時（Workerの起動時）に
+// 1回だけ計算することで、コストをリクエスト処理ではなくWorker起動側に寄せる。
+const cache: Indexes = buildIndexes();
 
 export function relatedRankingsForOrganization(slug: string | undefined): readonly RelatedRanking[] {
   if (!slug) return [];
-  return indexes().organizations.get(slug) ?? [];
+  return cache.organizations.get(slug) ?? [];
 }
 
 export function relatedRankingsForPlayer(slug: string): readonly RelatedRanking[] {
-  return indexes().players.get(slug) ?? [];
+  return cache.players.get(slug) ?? [];
 }

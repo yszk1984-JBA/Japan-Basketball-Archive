@@ -67,7 +67,19 @@ function currentNameNote(organizationId: string): string | undefined {
   return current ? `${current.label}：${current.currentName}` : undefined;
 }
 
+const rankingCache = new Map<RankingKind, RankingRow[]>();
+
 export function buildRanking(kind: RankingKind): RankingRow[] {
+  const cached = rankingCache.get(kind);
+  if (cached) return cached;
+  const result = computeRanking(kind);
+  rankingCache.set(kind, result);
+  return result;
+}
+
+// 集計の実体（buildRanking経由でのみ呼ぶ。Workerのリクエストごとに再計算しないよう、
+// 呼び出し元のbuildRankingでkindごとにキャッシュする——2026-12のCPU時間超過インシデント対応）。
+function computeRanking(kind: RankingKind): RankingRow[] {
   const { category, league } = RANKING_META[kind];
   const byOrganization = new Map<string, { name: string; total: Set<string>; active: Set<string> }>();
   const playerById = new Map(players.map((player) => [player.id, player]));
