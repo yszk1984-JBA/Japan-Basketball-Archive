@@ -1,0 +1,8 @@
+record_id,entity_type,entity_id,field_name,candidate_value,source_id,source_locator,evidence_summary,assessment,checked_at,issue_note
+B51W1E0001,Career,C003615,organization_id,ORG000205,B51W1S0001,クラブ所属履歴 > 2026-27 金沢（見出し「クラブ 金沢サムライズ」）,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 金沢、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）,SUPPORTED,2026-12-08,
+B51W1E0002,Career,C003615,role,Player,B51W1S0001,クラブ所属履歴 > 2026-27 金沢（見出し「クラブ 金沢サムライズ」）,選手としての所属,SUPPORTED,2026-12-08,
+B51W1E0003,Career,C003615,start,2026,B51W1S0001,クラブ所属履歴 > 2026-27 金沢（見出し「クラブ 金沢サムライズ」）,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 金沢、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）,SUPPORTED,2026-12-08,
+B51W1E0004,Career,C003616,organization_id,ORG000091,B51W1S0002,クラブ所属履歴 > 2026-27 愛媛（見出し「クラブ 愛媛オレンジバイキングス」）,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 愛媛、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）,SUPPORTED,2026-12-08,
+B51W1E0005,Career,C003616,role,Player,B51W1S0002,クラブ所属履歴 > 2026-27 愛媛（見出し「クラブ 愛媛オレンジバイキングス」）,選手としての所属,SUPPORTED,2026-12-08,
+B51W1E0006,Career,C003616,start,2026,B51W1S0002,クラブ所属履歴 > 2026-27 愛媛（見出し「クラブ 愛媛オレンジバイキングス」）,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 愛媛、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）,SUPPORTED,2026-12-08,
+B51W1E0007,Career,C001661,end,2027,B51W1S0003,A千葉 2026-27 退団済 > エヴァンス ルーク（PF #33）,B.LEAGUE公式のA千葉2026-27「退団済」一覧に掲載（2026-27シーズン中に退団）,SUPPORTED,2026-12-08,
