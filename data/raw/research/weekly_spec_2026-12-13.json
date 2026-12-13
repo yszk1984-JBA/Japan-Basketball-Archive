@@ -1,0 +1,25 @@
+{
+ "batch": "052",
+ "sprint": "037",
+ "date": "2026-12-13",
+ "prefix": "B52W1",
+ "title": "B.PREMIER週次チェック（2026-12-13）",
+ "tier": "Tier 2",
+ "tier_reason": "新規Personを含むため（Sprint 019・022・025・026と同じ扱い）",
+ "sources": {
+  "rivers": {"title": "リヴァース怜央 選手プロフィール", "publisher": "B.LEAGUE", "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000731"},
+  "rivers_club": {"title": "リヴァース 怜央選手（特別指定選手）加入のお知らせ（2026-12-10）", "publisher": "三遠ネオフェニックス", "url": "https://www.neophoenix.jp/news/detail/id=25837"}
+ },
+ "new_persons": [
+  {"person_id": "P000673", "name": "リヴァース 怜央", "birth_date": "2004-08-16", "source": "rivers", "locator": "基本情報 > 生年月日2004年8月16日｜22歳"}
+ ],
+ "new_orgs": [],
+ "careers": [
+  {"career_id": "C003617", "person_id": "P000673", "organization_id": "ORG000097", "start": "2026", "end": "", "source": "rivers", "locator": "クラブ所属履歴 > 2026-27 三遠", "summary": "B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 三遠、在籍中）。クラブ公式の発表では2026-27シーズンの特別指定選手として加入（2026-12-10）"},
+  {"career_id": "C003618", "person_id": "P000673", "organization_id": "ORG000340", "start": "", "end": "", "source": "rivers_club", "locator": "本文：リヴァース 怜央選手（大阪体育大学4年生） / プロフィール > 出身校：大阪体育大学（在学中）", "summary": "クラブ公式の加入発表で大学の在籍を確認（ページの生年月日がB.LEAGUE公式プロフィールと一致）。入学年は記録しない"}
+ ],
+ "corrections": [],
+ "holds": [
+  {"name": "リヴァース 怜央", "description": "出身高校：B.LEAGUE公式プロフィール・クラブ公式の発表に記載なし", "next_check": "大阪体育大学・関西学生連盟の資料で確認"}
+ ]
+}
