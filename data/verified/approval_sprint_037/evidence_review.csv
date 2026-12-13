@@ -1,0 +1,8 @@
+record_id,entity_type,entity_id,field_name,candidate_value,source_id,source_locator,evidence_summary,assessment,checked_at,issue_note
+B52W1E0001,Person,P000673,name,リヴァース 怜央,B52W1S0001,基本情報 > 生年月日2004年8月16日｜22歳,公式プロフィールで氏名を確認,SUPPORTED,2026-12-13,
+B52W1E0002,Person,P000673,birth_date,2004-08-16,B52W1S0001,基本情報 > 生年月日2004年8月16日｜22歳,公式プロフィールで生年月日を確認,SUPPORTED,2026-12-13,
+B52W1E0003,Career,C003617,organization_id,ORG000097,B52W1S0001,クラブ所属履歴 > 2026-27 三遠,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 三遠、在籍中）。クラブ公式の発表では2026-27シーズンの特別指定選手として加入（2026-12-10）,SUPPORTED,2026-12-13,
+B52W1E0004,Career,C003617,role,Player,B52W1S0001,クラブ所属履歴 > 2026-27 三遠,選手としての所属,SUPPORTED,2026-12-13,
+B52W1E0005,Career,C003617,start,2026,B52W1S0001,クラブ所属履歴 > 2026-27 三遠,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 三遠、在籍中）。クラブ公式の発表では2026-27シーズンの特別指定選手として加入（2026-12-10）,SUPPORTED,2026-12-13,
+B52W1E0006,Career,C003618,organization_id,ORG000340,B52W1S0002,本文：リヴァース 怜央選手（大阪体育大学4年生） / プロフィール > 出身校：大阪体育大学（在学中）,クラブ公式の加入発表で大学の在籍を確認（ページの生年月日がB.LEAGUE公式プロフィールと一致）。入学年は記録しない,SUPPORTED,2026-12-13,
+B52W1E0007,Career,C003618,role,Player,B52W1S0002,本文：リヴァース 怜央選手（大阪体育大学4年生） / プロフィール > 出身校：大阪体育大学（在学中）,選手としての所属,SUPPORTED,2026-12-13,
