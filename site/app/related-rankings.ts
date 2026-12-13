@@ -146,10 +146,52 @@ function buildIndexes(): Indexes {
     });
   }
 
+  const juniorHigh: ExtraRanking = buildExtraRanking('junior-high');
+  for (const row of juniorHigh.rows) {
+    addOrgEntriesFromLink(
+      organizations,
+      row.name,
+      { label: juniorHigh.title, href: juniorHigh.path, note: `${row.rank}位（${row.count}人）` },
+    );
+    addPlayerEntriesFromItems(players, row.items, () => ({
+      label: juniorHigh.title,
+      href: juniorHigh.path,
+      note: `${row.name.label}・${row.rank}位`,
+    }));
+  }
+
+  const starPlayersSchools: ExtraRanking = buildExtraRanking('star-players-schools');
+  for (const row of starPlayersSchools.rows) {
+    addOrgEntriesFromLink(
+      organizations,
+      row.name,
+      { label: starPlayersSchools.title, href: starPlayersSchools.path, note: `${row.rank}位（${row.count}人）` },
+    );
+    addPlayerEntriesFromItems(players, row.items, () => ({
+      label: starPlayersSchools.title,
+      href: starPlayersSchools.path,
+      note: `${row.name.label}・${row.rank}位`,
+    }));
+  }
+
+  const overseas: ExtraRanking = buildExtraRanking('overseas');
+  for (const row of overseas.rows) {
+    addOrgEntriesFromLink(
+      organizations,
+      row.name,
+      { label: overseas.title, href: overseas.path, note: `${row.rank}位（${row.count}人）` },
+    );
+    addPlayerEntriesFromItems(players, row.items, () => ({
+      label: overseas.title,
+      href: overseas.path,
+      note: `${row.name.label}・${row.rank}位`,
+    }));
+  }
+
   return { organizations, players };
 }
 
-// buildIndexes()は全13ランキングを集計するため数十ms単位のコストがある。組織・選手ページは
+// buildIndexes()は全16ランキングを集計するため数十ms単位のコストがある。組織・選手ページは
 // サイトで最もアクセスが多いページ種別のため、リクエストのたびに（あるいは初回アクセス時に
 // 遅延評価で）計算すると、Cloudflare WorkersのリクエストごとのCPU時間上限に達する
 //（2026-12、無料枠のCPU時間超過インシデントで発覚）。モジュール読み込み時（Workerの起動時）に

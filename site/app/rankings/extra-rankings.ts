@@ -7,6 +7,8 @@ import {
 } from '../public-data';
 import { organizationCategory } from '../organization-category';
 import { rankingAsOf } from './ranking-data';
+import { NATIONAL_TEAM_2026 } from '../national-team';
+import { ALL_STAR_2026 } from '../all-star';
 
 // Master Dataだけから集計する追加ランキング（2026-11）。
 // - 共通の型（ExtraRanking）にそろえ、ページ・一覧・サイトマップは EXTRA_RANKING_IDS を順に回して作る。
@@ -44,6 +46,9 @@ export const EXTRA_RANKING_IDS = [
   'generation',
   'oldest-active',
   'most-clubs',
+  'junior-high',
+  'star-players-schools',
+  'overseas',
 ] as const;
 export type ExtraRankingId = (typeof EXTRA_RANKING_IDS)[number];
 
@@ -53,6 +58,9 @@ export const EXTRA_RANKING_PATHS: Record<ExtraRankingId, string> = {
   generation: '/rankings/generation',
   'oldest-active': '/rankings/oldest-active',
   'most-clubs': '/rankings/most-clubs',
+  'junior-high': '/rankings/junior-high',
+  'star-players-schools': '/rankings/star-players-schools',
+  overseas: '/rankings/overseas',
 };
 
 const BLEAGUE_START_YEAR = 2016;
@@ -454,12 +462,215 @@ function mostClubs(): ExtraRanking {
   };
 }
 
+// 6. 出身中学校
+function juniorHigh(): ExtraRanking {
+  type Group = { organizationId: string; school: string; players: PublicPlayer[] };
+  const groups = new Map<string, Group>();
+  for (const player of masterPlayers()) {
+    const seen = new Set<string>();
+    for (const career of masterCareers(player)) {
+      if (!career.organizationId || !career.organization || categoryOf(career) !== 'jhs') continue;
+      if (seen.has(career.organizationId)) continue;
+      seen.add(career.organizationId);
+      const entry = groups.get(career.organizationId) ?? {
+        organizationId: career.organizationId,
+        school: career.organization,
+        players: [],
+      };
+      entry.players.push(player);
+      groups.set(career.organizationId, entry);
+    }
+  }
+  const rows = withRanks(
+    [...groups.values()]
+      .map((group) => ({
+        key: group.organizationId,
+        name: orgLink(group.organizationId, group.school),
+        count: group.players.length,
+        unit: '人',
+        items: [...group.players].sort(byName).map((player) => playerLink(player)),
+      }))
+      .sort((left, right) => right.count - left.count || left.name.label.localeCompare(right.name.label, 'ja')),
+  );
+  const totalPlayers = rows.reduce((sum, row) => sum + row.count, 0);
+  const multiSchoolCount = rows.filter((row) => row.count >= 2).length;
+  const top = rows.filter((row) => row.rank === 1);
+  const title = 'B.LEAGUE選手の出身中学校ランキング';
+  return {
+    id: 'junior-high',
+    path: EXTRA_RANKING_PATHS['junior-high'],
+    title,
+    crumb: '出身中学校',
+    description:
+      '登録済みの選手のうち、出身中学校が分かっている選手を学校ごとにまとめたランキングです。本サイトに登録済みの選手から集計し、各選手の経歴は出典つきで確認できます。',
+    lede: `出身中学校が登録されている選手は${totalPlayers}人、学校数は${rows.length}校です。同じ中学校の出身者が2人以上いる学校は${multiSchoolCount}校あります。`,
+    share: top.length
+      ? `${title}｜最多は${top.map((row) => row.name.label).join('・')}（${top[0].count}人）`
+      : title,
+    headers: { name: '出身中学校', count: '人数', items: '選手' },
+    points: [
+      top.length ? `最も登録選手が多いのは${top.map((row) => row.name.label).join('・')}で、各${top[0].count}人です。` : '',
+      `同じ中学校の出身者が2人以上いる組み合わせは${multiSchoolCount}校あります。`,
+      '出身中学校が分かっている選手は、登録済み選手のうち出身校が中学校まで確認できた一部に限られます（網羅ではありません）。',
+    ].filter(Boolean),
+    notes: [
+      COMMON_NOTE,
+      '出身中学校は、高校・大学よりも出典が見つかりにくく、登録済みの選手の一部にとどまります。登録されていない＝出身中学校の記録がない、という意味ではありません。',
+      '学校名の表記（市区町村名の有無など）によって、同じ学校が別の組織として登録されている場合があります。',
+    ],
+    rows,
+    indexSummary: rows
+      .slice(0, 3)
+      .map((row) => `${row.rank}位 ${row.name.label}（${row.count}人）`)
+      .join('・'),
+  };
+}
+
+// 7. 日本代表・オールスター選出選手の出身校
+function starPlayersSchools(): ExtraRanking {
+  const starIds = new Set<string>([
+    ...NATIONAL_TEAM_2026.playerIds,
+    ...ALL_STAR_2026.entries.map((entry) => entry.playerId),
+  ]);
+  const starPlayers = masterPlayers().filter((player) => starIds.has(player.id));
+  type Group = { organizationId: string; school: string; players: PublicPlayer[] };
+  const groups = new Map<string, Group>();
+  for (const player of starPlayers) {
+    const seen = new Set<string>();
+    for (const career of masterCareers(player)) {
+      if (!career.organizationId || !career.organization) continue;
+      const category = categoryOf(career);
+      if (category !== 'hs' && category !== 'univ') continue;
+      if (seen.has(career.organizationId)) continue;
+      seen.add(career.organizationId);
+      const entry = groups.get(career.organizationId) ?? {
+        organizationId: career.organizationId,
+        school: career.organization,
+        players: [],
+      };
+      entry.players.push(player);
+      groups.set(career.organizationId, entry);
+    }
+  }
+  const rows = withRanks(
+    [...groups.values()]
+      .map((group) => ({
+        key: group.organizationId,
+        name: orgLink(group.organizationId, group.school),
+        count: group.players.length,
+        unit: '人',
+        items: [...group.players].sort(byName).map((player) => playerLink(player)),
+      }))
+      .sort((left, right) => right.count - left.count || left.name.label.localeCompare(right.name.label, 'ja')),
+  );
+  const top = rows.filter((row) => row.rank === 1);
+  const title = 'バスケ日本代表・オールスター選出選手の出身高校・大学ランキング';
+  return {
+    id: 'star-players-schools',
+    path: EXTRA_RANKING_PATHS['star-players-schools'],
+    title,
+    crumb: '日本代表・オールスター選出選手の出身校',
+    description:
+      `${NATIONAL_TEAM_2026.label}（${NATIONAL_TEAM_2026.period}招集）と${ALL_STAR_2026.label}（${ALL_STAR_2026.period}）の選出選手のうち、本サイトに登録済みの選手の出身高校・大学を学校ごとにまとめたランキングです。`,
+    lede: `対象は${starPlayers.length}人、出身校は${rows.length}校です。最も多いのは${top.map((row) => row.name.label).join('・')}で、${top[0]?.count ?? 0}人です。`,
+    share: top.length
+      ? `${title}｜1位は${top.map((row) => row.name.label).join('・')}（${top[0].count}人）`
+      : title,
+    headers: { name: '出身高校・大学', count: '人数', items: '選手' },
+    points: [
+      top.length ? `${top.map((row) => row.name.label).join('・')}からは${top[0].count}人が選ばれています。` : '',
+      `${NATIONAL_TEAM_2026.label}・${ALL_STAR_2026.label}を合わせて、本サイトに登録済みの選手は${starPlayers.length}人です。`,
+      '1人の選手が高校・大学の両方で数えられている場合があります（例：出身高校と出身大学の両方が登録されている選手）。',
+    ].filter(Boolean),
+    notes: [
+      COMMON_NOTE,
+      `${NATIONAL_TEAM_2026.label}は${NATIONAL_TEAM_2026.sourceLabel}の報道（${NATIONAL_TEAM_2026.period}）、${ALL_STAR_2026.label}は${ALL_STAR_2026.sourceLabel}の出場選手一覧によります。いずれも本サイトに未掲載の選手・外国籍選手は対象から除いています。`,
+      '日本代表・オールスターへの選出は、このランキングを作るための表示専用のキュレーションで、選手個々の経歴データ（Career）には反映していません。',
+    ],
+    rows,
+    indexSummary: rows
+      .slice(0, 3)
+      .map((row) => `${row.rank}位 ${row.name.label}（${row.count}人）`)
+      .join('・'),
+  };
+}
+
+// 8. 海外でプレーした選手の所属先
+function overseas(): ExtraRanking {
+  type Group = { organizationId: string; org: string; players: PublicPlayer[] };
+  const groups = new Map<string, Group>();
+  const playersWithOverseas = new Set<string>();
+  for (const player of masterPlayers()) {
+    const seen = new Set<string>();
+    for (const career of masterCareers(player)) {
+      if (!career.organizationId || !career.organization || categoryOf(career) !== 'overseas') continue;
+      playersWithOverseas.add(player.id);
+      if (seen.has(career.organizationId)) continue;
+      seen.add(career.organizationId);
+      const entry = groups.get(career.organizationId) ?? {
+        organizationId: career.organizationId,
+        org: career.organization,
+        players: [],
+      };
+      entry.players.push(player);
+      groups.set(career.organizationId, entry);
+    }
+  }
+  const rows = withRanks(
+    [...groups.values()]
+      .map((group) => ({
+        key: group.organizationId,
+        name: orgLink(group.organizationId, group.org),
+        count: group.players.length,
+        unit: '人',
+        items: [...group.players].sort(byName).map((player) => playerLink(player)),
+      }))
+      .sort((left, right) => right.count - left.count || left.name.label.localeCompare(right.name.label, 'ja')),
+  );
+  const totalPlayers = playersWithOverseas.size;
+  const multiCount = rows.filter((row) => row.count >= 2).length;
+  const top = rows.filter((row) => row.rank === 1);
+  const title = 'B.LEAGUE選手の海外チーム・スクール別ランキング';
+  return {
+    id: 'overseas',
+    path: EXTRA_RANKING_PATHS.overseas,
+    title,
+    crumb: '海外チーム・スクール',
+    description:
+      '登録済みの選手のうち、海外のチーム・大学・高校などに所属した経歴がある選手を、所属先ごとにまとめたランキングです。NBA・Gリーグ・海外の大学・海外の高校など、分類は所属先の名称から推定しています。',
+    lede: `海外のチーム・学校への所属歴がある選手は${totalPlayers}人、所属先は${rows.length}件です。同じ所属先の選手が2人以上いる組み合わせは${multiCount}件あります。`,
+    share: top.length
+      ? `${title}｜最多は${top.map((row) => row.name.label).join('・')}（${top[0].count}人）`
+      : title,
+    headers: { name: '所属先（海外）', count: '人数', items: '選手' },
+    points: [
+      top.length ? `最も登録選手が多いのは${top.map((row) => row.name.label).join('・')}で、各${top[0].count}人です。` : '',
+      `海外のチーム・学校への所属歴がある登録選手は${totalPlayers}人、所属先は${rows.length}件にのぼります。`,
+      '日本の高校・大学を経ずに海外の高校・大学からキャリアを始めた選手と、日本国内を経て海外のチームに所属した選手の両方を含みます。',
+    ].filter(Boolean),
+    notes: [
+      COMMON_NOTE,
+      '「海外」は、所属先の組織名から表示用に推定した分類です（NBA・Gリーグのクラブ名、海外の大学・高校名など）。大学・プロ・高校／プレップスクールの区分までは行っていません。',
+      '複数の海外チーム・学校に所属した選手は、それぞれの所属先で1人として数えています。',
+      '同一の学校・チームでも表記ゆれにより別の組織として登録されている場合があります。',
+    ],
+    rows,
+    indexSummary: rows
+      .slice(0, 3)
+      .map((row) => `${row.rank}位 ${row.name.label}（${row.count}人）`)
+      .join('・'),
+  };
+}
+
 const builders: Record<ExtraRankingId, () => ExtraRanking> = {
   'club-high-school-alumni': clubHighSchoolAlumni,
   'high-school-to-pro': highSchoolToPro,
   generation,
   'oldest-active': oldestActive,
   'most-clubs': mostClubs,
+  'junior-high': juniorHigh,
+  'star-players-schools': starPlayersSchools,
+  overseas,
 };
 const cache = new Map<ExtraRankingId, ExtraRanking>();
 
