@@ -11811,6 +11811,13 @@ B50W2E0721,Career,C003613,start,2016,B50W2S0068,クラブ所属履歴 > 「2016-
 B50W2E0722,Career,C003613,end,2022,B50W2S0068,クラブ所属履歴 > 「2016-17 京都」〜「2021-22 京都」,B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 699に対応）,SUPPORTED,2026-12-04,
 B50W2E0723,Career,C003614,organization_id,ORG000159,B50W2S0069,本文 > 経歴：2000年4月、秋田県立能代工業高等学校に入学,Wikipedia日本語版で在籍を確認（入学・卒業年は未確認）,SUPPORTED,2026-12-04,公式未確認：Wikipedia日本語版「内海慎吾」（版ID 108407501）
 B50W2E0724,Career,C003614,role,Player,B50W2S0069,本文 > 経歴：2000年4月、秋田県立能代工業高等学校に入学,選手としての所属,SUPPORTED,2026-12-04,公式未確認：Wikipedia日本語版「内海慎吾」（版ID 108407501）
+B51W1E0001,Career,C003615,organization_id,ORG000205,B51W1S0001,クラブ所属履歴 > 2026-27 金沢（見出し「クラブ 金沢サムライズ」）,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 金沢、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）,SUPPORTED,2026-12-08,
+B51W1E0002,Career,C003615,role,Player,B51W1S0001,クラブ所属履歴 > 2026-27 金沢（見出し「クラブ 金沢サムライズ」）,選手としての所属,SUPPORTED,2026-12-08,
+B51W1E0003,Career,C003615,start,2026,B51W1S0001,クラブ所属履歴 > 2026-27 金沢（見出し「クラブ 金沢サムライズ」）,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 金沢、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）,SUPPORTED,2026-12-08,
+B51W1E0004,Career,C003616,organization_id,ORG000091,B51W1S0002,クラブ所属履歴 > 2026-27 愛媛（見出し「クラブ 愛媛オレンジバイキングス」）,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 愛媛、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）,SUPPORTED,2026-12-08,
+B51W1E0005,Career,C003616,role,Player,B51W1S0002,クラブ所属履歴 > 2026-27 愛媛（見出し「クラブ 愛媛オレンジバイキングス」）,選手としての所属,SUPPORTED,2026-12-08,
+B51W1E0006,Career,C003616,start,2026,B51W1S0002,クラブ所属履歴 > 2026-27 愛媛（見出し「クラブ 愛媛オレンジバイキングス」）,B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 愛媛、在籍中）。B.ONE公式の2026-27選手一覧にも掲載（金沢 TeamID 750／愛媛 TeamID 723、weekly_check_2026-12-08_profiles.md）,SUPPORTED,2026-12-08,
+B51W1E0007,Career,C001661,end,2027,B51W1S0003,A千葉 2026-27 退団済 > エヴァンス ルーク（PF #33）,B.LEAGUE公式のA千葉2026-27「退団済」一覧に掲載（2026-27シーズン中に退団）,SUPPORTED,2026-12-08,
 B5W1E0001,Person,P000073,name,崎濱 秀斗,B5W1S0002,基本情報 > 選手名,B.LEAGUE公式の氏名,SUPPORTED,2026-09-21,
 B5W1E0002,Person,P000073,name_en,Shuto Sakihama,B5W1S0002,基本情報 > 英語表記,B.LEAGUE公式の英語表記,SUPPORTED,2026-09-21,
 B5W1E0003,Person,P000073,birth_date,2005-05-08,B5W1S0001,選手プロフィール > 生年月日,クラブ公式プロフィール,SUPPORTED,2026-09-21,
