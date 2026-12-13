@@ -38,5 +38,25 @@
     "maxItems": 2,
     "enabled": true,
     "heading": "バスケ用品・関連本"
+  },
+  {
+    "id": "PLC003",
+    "slot": "organization-end",
+    "pageTypes": [
+      "organization"
+    ],
+    "categories": [
+      "ball",
+      "shoes",
+      "club-gear",
+      "books"
+    ],
+    "programIds": [
+      "AFF000001",
+      "AFF000003"
+    ],
+    "maxItems": 2,
+    "enabled": true,
+    "heading": "バスケ用品・関連本"
   }
 ]

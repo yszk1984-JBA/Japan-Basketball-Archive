@@ -29,7 +29,7 @@ JST = timezone(timedelta(hours=9))
 
 ASP_ALLOWED_HOSTS = {"a8": ["a8.net"], "rakuten": ["rakuten.co.jp", "r10s.jp"]}
 PARTNERSHIP = {"pending", "approved", "rejected", "ended"}
-PAGE_TYPES = {"archive", "ranking", "column", "guide"}
+PAGE_TYPES = {"archive", "organization", "ranking", "column", "guide"}
 ALLOWED_TAGS = {"a", "img", "br", "span", "div", "p", "table", "tbody", "tr", "td", "strong", "b"}
 ALLOWED_ATTRS = {"href", "src", "alt", "title", "width", "height", "border", "style", "target", "rel", "class"}
 FORBIDDEN_STYLE = re.compile(r"url\s*\(|expression|javascript:|@import|behavior|-moz-binding", re.I)
@@ -228,7 +228,7 @@ def main() -> int:
         if not types or any(t not in PAGE_TYPES for t in types):
             errors.append(f"{where}: pageTypes は {sorted(PAGE_TYPES)} から選んでください")
         if "archive" in types:
-            warnings.append(f"{where}: archive（選手・組織ページ）はv0.1では広告を置かない方針です")
+            warnings.append(f"{where}: archive（選手ページ）には広告を置かない方針です")
         for pid in item.get("programIds") or []:
             if pid not in program_by_id:
                 errors.append(f"{where}: programIds の {pid} が programs.json にありません")

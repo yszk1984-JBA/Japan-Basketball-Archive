@@ -5,8 +5,8 @@
 export type AspName = 'a8' | 'rakuten';
 
 // 広告を置くページの種類。GA4で「Archive／Ranking／Column／Guide」別にクリック率を比べるための区分にもなる。
-// v0.1では archive（選手・組織ページ）には広告を置かない。
-export type PageType = 'archive' | 'ranking' | 'column' | 'guide';
+// archive（選手ページ）には広告を置かない。organization（学校・クラブ等の組織ページ）はページ下部の枠のみ（2026-12-13）。
+export type PageType = 'archive' | 'organization' | 'ranking' | 'column' | 'guide';
 
 // 案件（Affiliate Master）。ASPとの提携単位。
 export type AffiliateProgram = {

@@ -26,6 +26,7 @@ import {
 } from '../../organization-relations';
 import { baseOpenGraph, isOrganizationIndexable, JsonLd, organizationJsonLd, organizationKind, organizationPageMeta, SiteBreadcrumb, SiteFooter, SiteHeader } from '../../seo';
 import { relatedRankingsForOrganization } from '../../related-rankings';
+import { AffiliateNotice, AffiliateSlot } from '../../affiliate/AffiliateSlot';
 import { ShareButtons } from '../../ShareButtons';
 import { siteUrl } from '../../site-url';
 
@@ -170,6 +171,7 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
               ）。このページでは、資料に書かれた当時の名称で掲載しています。
             </p>
           ) : null}
+          <AffiliateNotice pageType="organization" pageKey={organization.slug} />
           <ShareButtons
             url={`${siteUrl}/organizations/${organization.slug}`}
             text={organizationPageMeta(organization, relatedPlayers.length).title}
@@ -326,6 +328,8 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
             {isSchool ? '直近の所属クラブは、本サイトに登録済みの経歴のうち最も新しい所属です。現在の所属と異なる場合があります。' : null}
           </p>
         </section>
+
+        <AffiliateSlot slot="organization-end" pageType="organization" pageKey={organization.slug} />
       </div>
 
       <SiteFooter />
