@@ -63,7 +63,7 @@ export default function ContactPage() {
             <a href={`https://x.com/${xHandle}`} target="_blank" rel="noreferrer">
               @{xHandle}
             </a>
-            ）で受け付けています。
+            ）で受け付けています。ランキングや表の引用は、事前のご連絡なしでご自由にどうぞ（<a href="/citation">引用・データ利用について</a>）。
           </p>
         </section>
 

@@ -102,6 +102,7 @@ export function SiteFooter() {
           <a href="/columns">コラム</a>
           <a href="/about">このサイトについて</a>
           <a href="/updates">更新履歴</a>
+          <a href="/citation">引用・データ利用について</a>
           <a href="/contact">お問い合わせ</a>
           <a href="/about#corrections">訂正・削除のご依頼</a>
           <a href="/privacy">プライバシーポリシー</a>

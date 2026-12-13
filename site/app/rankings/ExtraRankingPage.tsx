@@ -136,6 +136,9 @@ export function ExtraRankingPage({ id }: { id: ExtraRankingId }) {
             {ranking.notes.map((note) => (
               <li key={note}>{note}</li>
             ))}
+          <li>
+              ランキング・表は、出典を付ければ自由に引用できます（<a href="/citation">引用・データ利用について</a>）。
+            </li>
           </ul>
         </div>
 

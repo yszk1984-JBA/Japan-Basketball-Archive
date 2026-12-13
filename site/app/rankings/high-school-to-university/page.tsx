@@ -167,6 +167,9 @@ export default function RouteRankingPage() {
             <li>{ROUTE_MIN_PLAYERS}人以上の組み合わせだけを掲載しています。</li>
             <li>高校や大学が複数ある選手（転校など）は、それぞれの組み合わせで数えています。</li>
             <li>改称や統合をした学校は、資料に書かれた当時の名称で掲載しています。</li>
+          <li>
+              ランキング・表は、出典を付ければ自由に引用できます（<a href="/citation">引用・データ利用について</a>）。
+            </li>
           </ul>
         </div>
       </div>
