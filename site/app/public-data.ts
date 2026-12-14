@@ -195,10 +195,31 @@ export function organizationSlugFor(organizationId: string | undefined): string 
   return organizations.find((organization) => organization.id === organizationId)?.slug;
 }
 
-export function getOrganizationPlayers(organizationId: string) {
-  return players.filter((player) =>
-    player.careers.some((career) => career.organizationId === organizationId),
-  );
+// 組織ID→選手一覧の索引。getOrganizationPlayers()は組織ページ・出典IDの算出に加えて
+// サイトマップ生成（/sitemap.xml）でも組織数（688件）だけ繰り返し呼ばれるため、呼び出しの
+// たびにplayers全体をfilter()していると、サイトマップのリクエスト単体で十数ms〜数十msの
+// CPU時間がかかる（2026-12のCloudflare Workers CPU時間超過の再発で判明）。モジュール読み込み時
+// （Workerの起動時）に1回だけ索引を作り、以降はO(1)で引けるようにする。
+const organizationPlayersIndex: ReadonlyMap<string, readonly PublicPlayer[]> = (() => {
+  const index = new Map<string, PublicPlayer[]>();
+  for (const player of players) {
+    const seen = new Set<string>();
+    for (const career of player.careers) {
+      if (!career.organizationId || seen.has(career.organizationId)) continue;
+      seen.add(career.organizationId);
+      const list = index.get(career.organizationId);
+      if (list) {
+        list.push(player);
+      } else {
+        index.set(career.organizationId, [player]);
+      }
+    }
+  }
+  return index;
+})();
+
+export function getOrganizationPlayers(organizationId: string): readonly PublicPlayer[] {
+  return organizationPlayersIndex.get(organizationId) ?? [];
 }
 
 export function getOrganizationSourceIds(organizationId: string): string[] {
