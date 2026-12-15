@@ -347,7 +347,7 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
           ) : null}
           {organization.prefecture ? (
             <p className="jbaListB-currentName">
-              所在地：<strong>{organization.prefecture.name}</strong>（出典：
+              {organizationKind(organization) === 'university' ? '本部の所在地' : '所在地'}：<strong>{organization.prefecture.name}</strong>（出典：
               {(() => {
                 const source = getSources([organization.prefecture.sourceId])[0];
                 return source ? (
@@ -358,7 +358,10 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
                   '文部科学省「学校コード」一覧'
                 );
               })()}
-              ）。<a href="/rankings/prefecture-high-school">都道府県別ランキング</a>
+              ）。
+              <a href={organizationKind(organization) === 'university' ? '/rankings/prefecture-university' : '/rankings/prefecture-high-school'}>
+                都道府県別ランキング
+              </a>
             </p>
           ) : null}
           <AffiliateNotice pageType="organization" pageKey={organization.slug} />

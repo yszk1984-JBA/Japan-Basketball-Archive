@@ -171,6 +171,17 @@ function buildIndexes(): Indexes {
     }
   }
 
+  const prefectureUniversity: ExtraRanking = buildExtraRanking('prefecture-university');
+  for (const row of prefectureUniversity.rows) {
+    for (const item of row.items) {
+      addOrgEntriesFromLink(organizations, item, {
+        label: prefectureUniversity.title,
+        href: prefectureUniversity.path,
+        note: `${row.name.label}・${row.rank}位（${row.count}人）`,
+      });
+    }
+  }
+
   const starPlayersSchools: ExtraRanking = buildExtraRanking('star-players-schools');
   for (const row of starPlayersSchools.rows) {
     addOrgEntriesFromLink(

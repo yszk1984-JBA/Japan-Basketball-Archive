@@ -50,6 +50,7 @@ export const EXTRA_RANKING_IDS = [
   'star-players-schools',
   'overseas',
   'prefecture-high-school',
+  'prefecture-university',
 ] as const;
 export type ExtraRankingId = (typeof EXTRA_RANKING_IDS)[number];
 
@@ -63,6 +64,7 @@ export const EXTRA_RANKING_PATHS: Record<ExtraRankingId, string> = {
   'star-players-schools': '/rankings/star-players-schools',
   overseas: '/rankings/overseas',
   'prefecture-high-school': '/rankings/prefecture-high-school',
+  'prefecture-university': '/rankings/prefecture-university',
 };
 
 const BLEAGUE_START_YEAR = 2016;
@@ -753,6 +755,87 @@ function prefectureHighSchool(): ExtraRanking {
   };
 }
 
+function prefectureUniversity(): ExtraRanking {
+  type Group = { prefecture: string; players: Set<string>; schools: Map<string, Set<string>> };
+  const groups = new Map<string, Group>();
+  let playersWithUniversity = 0;
+  let playersCounted = 0;
+  for (const player of masterPlayers()) {
+    let hasUniversity = false;
+    let counted = false;
+    for (const career of masterCareers(player)) {
+      if (!career.organizationId || categoryOf(career) !== 'univ') continue;
+      hasUniversity = true;
+      const prefecture = getOrganizationById(career.organizationId)?.prefecture?.name;
+      if (!prefecture) continue;
+      counted = true;
+      const group = groups.get(prefecture) ?? { prefecture, players: new Set(), schools: new Map() };
+      group.players.add(player.id);
+      const school = group.schools.get(career.organizationId) ?? new Set<string>();
+      school.add(player.id);
+      group.schools.set(career.organizationId, school);
+      groups.set(prefecture, group);
+    }
+    if (hasUniversity) playersWithUniversity += 1;
+    if (counted) playersCounted += 1;
+  }
+  const rows = withRanks(
+    [...groups.values()]
+      .map((group) => {
+        const schools = [...group.schools.entries()].sort(
+          (left, right) => right[1].size - left[1].size || (getOrganizationById(left[0])?.name ?? '').localeCompare(getOrganizationById(right[0])?.name ?? '', 'ja'),
+        );
+        return {
+          key: group.prefecture,
+          name: { label: group.prefecture },
+          sub: { label: `${schools.length}校` },
+          count: group.players.size,
+          unit: '人',
+          items: schools.map(([organizationId, ids]) => {
+            const link = orgLink(organizationId, organizationId);
+            return { ...link, label: `${link.label}（${ids.size}人）` };
+          }),
+        };
+      })
+      .sort(
+        (left, right) =>
+          right.count - left.count || PREFECTURE_ORDER.indexOf(left.key) - PREFECTURE_ORDER.indexOf(right.key),
+      ),
+  );
+  const top = rows.filter((row) => row.rank === 1);
+  const missing = PREFECTURE_ORDER.filter((prefecture) => !groups.has(prefecture));
+  const title = 'B.LEAGUE選手の出身大学 都道府県別ランキング';
+  return {
+    id: 'prefecture-university',
+    path: EXTRA_RANKING_PATHS['prefecture-university'],
+    title,
+    crumb: '出身大学の都道府県別',
+    description:
+      '登録済みの選手が通った日本の大学を、大学本部の所在都道府県ごとにまとめたランキングです。所在地は文部科学省の学校コード一覧（本部の所在地）で確認しています。',
+    lede: `出身大学の所在地が分かっている選手は${playersCounted}人、都道府県は${rows.length}です。数えているのは大学本部の所在地で、部の活動拠点（キャンパス）や選手の出身地とは異なる場合があります。`,
+    share: top.length ? `${title}｜最多は${top.map((row) => row.key).join('・')}（${top[0].count}人）` : title,
+    headers: { name: '都道府県（大学本部の所在地）', count: '人数', items: '大学（人数）' },
+    points: [
+      top.length ? `最も多いのは${top.map((row) => row.key).join('・')}で、${top[0].count}人です。` : '',
+      rows.length >= 3
+        ? `上位3つ（${rows.slice(0, 3).map((row) => `${row.key}${row.count}人`).join('・')}）で、所在地が分かっている選手の${Math.round((rows.slice(0, 3).reduce((sum, row) => sum + row.count, 0) / Math.max(playersCounted, 1)) * 100)}%を占めます（2つの都道府県の高校に通った選手は両方で数えます）。`
+        : '',
+      missing.length ? `集計に入る大学がまだない都道府県は${missing.length}あります。` : '',
+    ].filter(Boolean),
+    notes: [
+      COMMON_NOTE,
+      '「都道府県」は大学本部の所在地です（文部科学省の学校コード一覧に載る住所）。バスケットボール部が活動するキャンパスが別の都道府県にある大学もあります（例：東海大学は本部が東京都、湘南キャンパスは神奈川県）。選手の出身地とも異なります。',
+      `所在地は、文部科学省「学校コード」一覧（令和8年5月1日時点・暫定版）で確認しました。海外の大学と、キャンパス名で登録している一部の組織（東海大学九州など）は数えていません（出身大学が登録されている${playersWithUniversity}人のうち${playersCounted}人を集計）。`,
+      '2つ以上の大学に在籍した選手は、それぞれの都道府県で1人として数えます。',
+    ],
+    rows,
+    indexSummary: rows
+      .slice(0, 3)
+      .map((row) => `${row.rank}位 ${row.key}（${row.count}人）`)
+      .join('・'),
+  };
+}
+
 const builders: Record<ExtraRankingId, () => ExtraRanking> = {
   'club-high-school-alumni': clubHighSchoolAlumni,
   'high-school-to-pro': highSchoolToPro,
@@ -763,6 +846,7 @@ const builders: Record<ExtraRankingId, () => ExtraRanking> = {
   'star-players-schools': starPlayersSchools,
   overseas,
   'prefecture-high-school': prefectureHighSchool,
+  'prefecture-university': prefectureUniversity,
 };
 const cache = new Map<ExtraRankingId, ExtraRanking>();
 
