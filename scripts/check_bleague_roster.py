@@ -12,6 +12,7 @@ a lead to research (player profile, club news) before it becomes a CANDIDATE.
 
 Usage:
   python3 scripts/check_bleague_roster.py data/raw/research/bleague_roster_premier_2026-11-10.tsv
+  python3 scripts/check_bleague_roster.py --tab 2 data/raw/research/bleague_roster_bone_2026-12-15.tsv   (B.ONE)
   (the previous snapshot is the newest older file of the same kind, or --previous PATH)
 """
 
@@ -49,7 +50,10 @@ def read_roster(path: Path, tab: str = "1") -> dict[str, tuple[str, str]]:
         if not line or line.startswith("#"):
             continue
         cols = line.split("\t")
-        if cols[0] == tab:
+        if not cols[1].isdigit():  # old B.ONE format (2026-09-30): TeamID<TAB>略称<TAB>PlayerID<TAB>氏名
+            if tab == "2" and "bone" in path.name:
+                out[cols[2]] = (cols[0], cols[3])
+        elif cols[0] == tab:
             out[cols[2]] = (cols[1], cols[3])
     return out
 
@@ -71,10 +75,10 @@ def snapshot_date(path: Path) -> str:
     return m.group(1) if m else ""
 
 
-def previous_snapshot(current: Path) -> Path | None:
-    """Newest older roster snapshot that has B.PREMIER (tab=1) rows."""
+def previous_snapshot(current: Path, tab: str = "1") -> Path | None:
+    """Newest older roster snapshot that has rows for the tab (1 = B.PREMIER, 2 = B.ONE)."""
     today = snapshot_date(current)
-    files = [p for p in RAW.glob("bleague_roster_*.tsv") if "" < snapshot_date(p) < today and read_roster(p)]
+    files = [p for p in RAW.glob("bleague_roster_*.tsv") if "" < snapshot_date(p) < today and read_roster(p, tab)]
     return max(files, key=snapshot_date) if files else None
 
 
@@ -82,15 +86,18 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("current", type=Path)
     parser.add_argument("--previous", type=Path)
+    parser.add_argument("--tab", default="1", choices=["1", "2"], help="1 = B.PREMIER (default), 2 = B.ONE")
     args = parser.parse_args()
+    tab = args.tab
+    league = "B.PREMIER" if tab == "1" else "B.ONE"
     current_path = args.current if args.current.is_absolute() else ROOT / args.current
     date = re.search(r"(\d{4}-\d{2}-\d{2})", current_path.name).group(1)
-    prev_path = args.previous or previous_snapshot(current_path)
+    prev_path = args.previous or previous_snapshot(current_path, tab)
     if prev_path and not prev_path.is_absolute():
         prev_path = ROOT / prev_path
 
-    now = read_roster(current_path)
-    before = read_roster(prev_path) if prev_path else {}
+    now = read_roster(current_path, tab)
+    before = read_roster(prev_path, tab) if prev_path else {}
     names, abbr = team_names()
 
     people = read_csv(MASTER / "person.csv")
@@ -152,8 +159,8 @@ def main() -> None:
             findings[kind].append(f"- {name}（PlayerID {pid}、{team(tid)}）：{text}")
     unknown_teams = sorted({tid for tid, _ in now.values() if tid not in names})
 
-    lines = [f"# B.PREMIER 週次チェック（{date}）", "",
-             "取得：Claudeのブラウザ（Yuichiの端末）で B.LEAGUE公式の選手一覧（tab=1、c=日本、e=在籍中）を取得し、"
+    lines = [f"# {league} 週次チェック（{date}）", "",
+             f"取得：Claudeのブラウザ（Yuichiの端末）で B.LEAGUE公式の選手一覧（tab={tab}、c=日本、e=在籍中）を取得し、"
              f"`{current_path.relative_to(ROOT)}` に記録。前回：`{prev_path.relative_to(ROOT) if prev_path else 'なし'}`。",
              "この一覧は調べるきっかけ（RAW）で、Masterは変更していない。各項目は選手プロフィール（/roster_detail/?PlayerID=）・クラブの発表で確かめてからCANDIDATEにする。",
              "", f"- 今回の一覧：{len(now)}名（{len({t for t, _ in now.values()})}クラブ）／前回：{len(before)}名", ""]
@@ -172,7 +179,7 @@ def main() -> None:
         section("クラブ名の対応表にないTeamID（EXTRA_TEAM_NAMESに追記が必要）", [f"- {t}" for t in unknown_teams])
     lines += ["## 注意", "", "- 18歳未満の選手は登録しない（プロフィールの生年月日で確認）。",
               "- 期限付移籍・育成契約は契約区分（contract_type）として扱う。", ""]
-    out = RAW / f"weekly_check_{date}.md"
+    out = RAW / (f"weekly_check_{date}.md" if tab == "1" else f"weekly_check_bone_{date}.md")
     out.write_text("\n".join(lines), encoding="utf-8")
     print(f"wrote {out.relative_to(ROOT)}: now={len(now)} before={len(before)} joined={len(joined)} left={len(left)} moved={len(moved)} "
           f"mismatch={len(findings['mismatch'])} unregistered={len(findings['unregistered'])} review={len(findings['review'])} excluded={len(findings['excluded'])} ambiguous={len(findings['ambiguous'])} unknown_teams={unknown_teams}")
