@@ -737,7 +737,7 @@ function prefectureHighSchool(): ExtraRanking {
       rows.length >= 3
         ? `上位3つ（${rows.slice(0, 3).map((row) => `${row.key}${row.count}人`).join('・')}）で、所在地が分かっている選手の${Math.round((rows.slice(0, 3).reduce((sum, row) => sum + row.count, 0) / Math.max(playersCounted, 1)) * 100)}%を占めます（2つの都道府県の高校に通った選手は両方で数えます）。`
         : '',
-      missing.length ? `登録済みの選手の出身高校がまだない都道府県は${missing.length}あります（${missing.join('・')}）。` : '',
+      missing.length ? `集計に入る高校がまだない都道府県は${missing.length}あります（${missing.join('・')}）。所在地を確認中の高校や、未登録の選手がいる可能性があります。` : '',
     ].filter(Boolean),
     notes: [
       COMMON_NOTE,
