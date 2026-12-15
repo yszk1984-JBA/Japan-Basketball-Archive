@@ -15,6 +15,7 @@ import {
 } from '../../public-data';
 import { schoolmatesOf, schoolsOf, teammatesOf } from '../../organization-relations';
 import { CareerGantt } from './CareerGantt';
+import { playerSummary } from './summary';
 import { baseOpenGraph, JsonLd, playerJsonLd, playerPageMeta, SiteBreadcrumb, SiteFooter, SiteHeader, isPlayerIndexable } from '../../seo';
 import { relatedRankingsForPlayer } from '../../related-rankings';
 import { ShareButtons } from '../../ShareButtons';
@@ -84,6 +85,7 @@ export default async function PlayerPage({ params }: { params: Promise<{ slug: s
     .filter(({ schoolmates }) => schoolmates.length > 0);
   const { club: currentClub, teammates } = teammatesOf(player);
   const relatedRankings = relatedRankingsForPlayer(player.slug);
+  const summary = playerSummary(player);
 
   return (
     <main className="jbaListB-page">
@@ -113,6 +115,16 @@ export default async function PlayerPage({ params }: { params: Promise<{ slug: s
           </div>
           <ShareButtons url={`${siteUrl}/players/${player.slug}`} text={playerPageMeta(player, playerSources.length).title} />
         </header>
+
+        {summary.length > 0 && (
+          <section className="jbaListB-section jbaListB-about">
+            <div className="jbaListB-sectionHead">
+              <p className="jbaListB-eyebrow">Summary</p>
+              <h2>経歴の概要</h2>
+            </div>
+            <p>{summary.join('')}</p>
+          </section>
+        )}
 
         <section className="jbaListB-section">
           <div className="jbaListB-sectionHead">
