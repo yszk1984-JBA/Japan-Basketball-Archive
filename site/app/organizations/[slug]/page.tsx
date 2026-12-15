@@ -316,7 +316,9 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
             .sort((left, right) => left.name.localeCompare(right.name, 'ja')),
         },
       ];
-  const decades = isSchool ? decadeCounts(allMasterPlayers, organization.id) : null;
+  // 在籍の年が分かる選手が半分に満たない学校（大学に多い）では、年代別の人数は出さない。
+  const decadeData = isSchool ? decadeCounts(allMasterPlayers, organization.id) : null;
+  const decades = decadeData && decadeData.unknown * 2 <= allMasterPlayers.length ? decadeData : null;
   const isClub = organizationKind(organization) === 'club';
   const schools = isClub ? schoolBreakdown(relatedPlayers, organization.id) : null;
   const clubs = isSchool ? clubBreakdown(relatedPlayers) : null;
