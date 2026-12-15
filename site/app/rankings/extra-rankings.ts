@@ -818,7 +818,7 @@ function prefectureUniversity(): ExtraRanking {
     points: [
       top.length ? `最も多いのは${top.map((row) => row.key).join('・')}で、${top[0].count}人です。` : '',
       rows.length >= 3
-        ? `上位3つ（${rows.slice(0, 3).map((row) => `${row.key}${row.count}人`).join('・')}）で、所在地が分かっている選手の${Math.round((rows.slice(0, 3).reduce((sum, row) => sum + row.count, 0) / Math.max(playersCounted, 1)) * 100)}%を占めます（2つの都道府県の高校に通った選手は両方で数えます）。`
+        ? `上位3つ（${rows.slice(0, 3).map((row) => `${row.key}${row.count}人`).join('・')}）で、所在地が分かっている選手の${Math.round((rows.slice(0, 3).reduce((sum, row) => sum + row.count, 0) / Math.max(playersCounted, 1)) * 100)}%を占めます（2つの都道府県の大学に在籍した選手は両方で数えます）。`
         : '',
       missing.length ? `集計に入る大学がまだない都道府県は${missing.length}あります。` : '',
     ].filter(Boolean),
