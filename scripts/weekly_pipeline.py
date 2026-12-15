@@ -23,6 +23,8 @@ careers[{career_id,person_id,organization_id,start,end,source,locator,summary,no
 corrections[{career_id,new_start,new_end,source,locator,reason,note?}],
 person_facts[{person_id,field,value,source,locator,summary,note?}] (facts such as birth_date for MASTER persons),
 career_facts[{career_id,field,value,source,locator,summary,note?}] (more evidence for MASTER careers, e.g. an official source),
+org_facts[{organization_id,field,value,source,locator,summary,note?}] (facts such as prefecture for MASTER organizations),
+tier_by_org{organization_id: tier} (optional, when org_facts need different tiers),
 holds[{name,description,next_check}].
 """
 
@@ -137,6 +139,10 @@ def candidate(spec: Spec) -> None:
         elif f["field"] == "organization_id" and master[f["career_id"]]["organization_id"] != f["value"]:
             errors.append(f"{f['career_id']}: 組織がMasterと違う")
         ev("Career", f["career_id"], f["field"], f["value"], f["source"], f["locator"], f["summary"], f.get("note", ""))
+    for f in d.get("org_facts", []):
+        if f["organization_id"] not in orgs:
+            errors.append(f"{f['organization_id']}: MasterにないOrganization")
+        ev("Organization", f["organization_id"], f["field"], f["value"], f["source"], f["locator"], f["summary"], f.get("note", ""))
     for f in d.get("person_facts", []):
         if f["person_id"] not in people:
             errors.append(f"{f['person_id']}: MasterにないPerson")
@@ -205,6 +211,8 @@ def verified(spec: Spec, commit: str) -> None:
             errors.append(f"{e['record_id']}: 不明なPerson")
         if e["entity_type"] == "Career" and e["entity_id"] not in master and e["entity_id"] not in new_c:
             errors.append(f"{e['record_id']}: 不明なCareer")
+        if e["entity_type"] == "Organization" and e["entity_id"] not in orgs | new_o:
+            errors.append(f"{e['record_id']}: 不明なOrganization")
     spec.ver.mkdir(parents=True, exist_ok=True)
     for f in files:
         (spec.ver / f.name).write_bytes(f.read_bytes())
@@ -279,11 +287,25 @@ def packet(spec: Spec, commit: str) -> None:
         lines += ["### Master既存のCareerに追加する根拠", "", "| Career | 選手 | 所属 | 項目 | 出典箇所 |", "| --- | --- | --- | --- | --- |"]
         lines += [f"| {e['entity_id']} | {names[mcareer[e['entity_id']]['person_id']]} | {onames[mcareer[e['entity_id']]['organization_id']]} | {e['field_name']} | {e['source_locator']} |" for e in cfacts]
         lines.append("")
+    ofacts = [e for e in ev if e["entity_type"] == "Organization" and e["entity_id"] not in new_o]
+    tbo = d.get("tier_by_org", {})
+    if ofacts:
+        lines += ["### Master既存の組織に追加する事実", "", "| Organization | 組織 | 項目 | 値 | Tier案 | 出典箇所 | 根拠の要約 |",
+                  "| --- | --- | --- | --- | --- | --- | --- |"]
+        lines += [f"| {e['entity_id']} | {onames[e['entity_id']]} | {e['field_name']} | {e['candidate_value']} | {tbo.get(e['entity_id'], tier)} | "
+                  f"{e['source_locator']} | {e['evidence_summary']} |" for e in ofacts]
+        lines.append("")
     if new_o:
         lines += ["### 新しく登録する組織", ""] + [f"- {k} {v}" for k, v in new_o.items()] + [""]
     lines += ["## 対象外（HOLD）", ""] + ([f"- {h['description']}" for h in holds] or ["- なし"]) + [""]
     tbp = d.get("tier_by_person", {})
-    if tbp:
+    if tbo:
+        lines += ["## Tier判定案", "", f"{d.get('tier_reason', '')}。", ""]
+        for t in sorted(set(tbo.values())):
+            os_ = [o for o, v in tbo.items() if v == t]
+            lines += [f"- {t}（{len(os_)}組織）：" + "、".join(onames[o] for o in os_)]
+        lines += [""]
+    elif tbp:
         lines += ["## Tier判定案", "", f"{d.get('tier_reason', '')}。", ""]
         for t in sorted(set(tbp.values())):
             ps = [p for p, v in tbp.items() if v == t]
