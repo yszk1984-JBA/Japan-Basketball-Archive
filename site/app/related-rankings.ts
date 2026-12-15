@@ -160,6 +160,17 @@ function buildIndexes(): Indexes {
     }));
   }
 
+  const prefectureHighSchool: ExtraRanking = buildExtraRanking('prefecture-high-school');
+  for (const row of prefectureHighSchool.rows) {
+    for (const item of row.items) {
+      addOrgEntriesFromLink(organizations, item, {
+        label: prefectureHighSchool.title,
+        href: prefectureHighSchool.path,
+        note: `${row.name.label}・${row.rank}位（${row.count}人）`,
+      });
+    }
+  }
+
   const starPlayersSchools: ExtraRanking = buildExtraRanking('star-players-schools');
   for (const row of starPlayersSchools.rows) {
     addOrgEntriesFromLink(

@@ -1,4 +1,11 @@
-import { masterApprovals, masterOrganizationCurrentNames, masterPlayers, masterPublication, masterSources } from './master-data';
+import {
+  masterApprovals,
+  masterOrganizationCurrentNames,
+  masterOrganizationPrefectures,
+  masterPlayers,
+  masterPublication,
+  masterSources,
+} from './master-data';
 import { candidatePlayers, candidateSources } from './candidate-data';
 import { isSchoolName } from './organization-category';
 import { ALL_STAR_2026 } from './all-star';
@@ -70,6 +77,8 @@ export type PublicOrganization = {
   readonly name: string;
   // 改称・統合した学校の現在の名称（Masterの付随データ。該当しない組織はundefined）。
   readonly currentName?: OrganizationCurrentName;
+  // 所在都道府県（Masterの付随データ。出典つき。未登録の組織はundefined）。
+  readonly prefecture?: { readonly name: string; readonly sourceId: string };
 };
 
 export const players: readonly PublicPlayer[] = [
@@ -171,7 +180,14 @@ for (const player of players) {
 export const organizations: readonly PublicOrganization[] = [...organizationNamesById.entries()]
   .map(([id, name]) => {
     const currentName = (masterOrganizationCurrentNames as Record<string, OrganizationCurrentName>)[id];
-    return { id, name, slug: canonicalOrganizationSlug(id), ...(currentName ? { currentName } : {}) };
+    const prefecture = (masterOrganizationPrefectures as Record<string, { prefecture: string; sourceId: string }>)[id];
+    return {
+      id,
+      name,
+      slug: canonicalOrganizationSlug(id),
+      ...(currentName ? { currentName } : {}),
+      ...(prefecture ? { prefecture: { name: prefecture.prefecture, sourceId: prefecture.sourceId } } : {}),
+    };
   })
   .sort((left, right) => left.name.localeCompare(right.name, 'ja'));
 

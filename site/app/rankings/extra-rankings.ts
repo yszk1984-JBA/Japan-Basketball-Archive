@@ -49,6 +49,7 @@ export const EXTRA_RANKING_IDS = [
   'junior-high',
   'star-players-schools',
   'overseas',
+  'prefecture-high-school',
 ] as const;
 export type ExtraRankingId = (typeof EXTRA_RANKING_IDS)[number];
 
@@ -61,6 +62,7 @@ export const EXTRA_RANKING_PATHS: Record<ExtraRankingId, string> = {
   'junior-high': '/rankings/junior-high',
   'star-players-schools': '/rankings/star-players-schools',
   overseas: '/rankings/overseas',
+  'prefecture-high-school': '/rankings/prefecture-high-school',
 };
 
 const BLEAGUE_START_YEAR = 2016;
@@ -662,6 +664,95 @@ function overseas(): ExtraRanking {
   };
 }
 
+// 9. 高校の所在都道府県別（学校の所在地。選手の出身地ではない）
+const PREFECTURE_ORDER = [
+  '北海道', '青森県', '岩手県', '宮城県', '秋田県', '山形県', '福島県', '茨城県', '栃木県', '群馬県', '埼玉県', '千葉県',
+  '東京都', '神奈川県', '新潟県', '富山県', '石川県', '福井県', '山梨県', '長野県', '岐阜県', '静岡県', '愛知県', '三重県',
+  '滋賀県', '京都府', '大阪府', '兵庫県', '奈良県', '和歌山県', '鳥取県', '島根県', '岡山県', '広島県', '山口県', '徳島県',
+  '香川県', '愛媛県', '高知県', '福岡県', '佐賀県', '長崎県', '熊本県', '大分県', '宮崎県', '鹿児島県', '沖縄県',
+];
+
+function prefectureHighSchool(): ExtraRanking {
+  type Group = { prefecture: string; players: Set<string>; schools: Map<string, Set<string>> };
+  const groups = new Map<string, Group>();
+  let playersWithHighSchool = 0;
+  let playersCounted = 0;
+  for (const player of masterPlayers()) {
+    let hasHighSchool = false;
+    let counted = false;
+    for (const career of masterCareers(player)) {
+      if (!career.organizationId || categoryOf(career) !== 'hs') continue;
+      hasHighSchool = true;
+      const prefecture = getOrganizationById(career.organizationId)?.prefecture?.name;
+      if (!prefecture) continue;
+      counted = true;
+      const group = groups.get(prefecture) ?? { prefecture, players: new Set(), schools: new Map() };
+      group.players.add(player.id);
+      const school = group.schools.get(career.organizationId) ?? new Set<string>();
+      school.add(player.id);
+      group.schools.set(career.organizationId, school);
+      groups.set(prefecture, group);
+    }
+    if (hasHighSchool) playersWithHighSchool += 1;
+    if (counted) playersCounted += 1;
+  }
+  const rows = withRanks(
+    [...groups.values()]
+      .map((group) => {
+        const schools = [...group.schools.entries()].sort(
+          (left, right) => right[1].size - left[1].size || (getOrganizationById(left[0])?.name ?? '').localeCompare(getOrganizationById(right[0])?.name ?? '', 'ja'),
+        );
+        return {
+          key: group.prefecture,
+          name: { label: group.prefecture },
+          sub: { label: `${schools.length}校` },
+          count: group.players.size,
+          unit: '人',
+          items: schools.map(([organizationId, ids]) => {
+            const link = orgLink(organizationId, organizationId);
+            return { ...link, label: `${link.label}（${ids.size}人）` };
+          }),
+        };
+      })
+      .sort(
+        (left, right) =>
+          right.count - left.count || PREFECTURE_ORDER.indexOf(left.key) - PREFECTURE_ORDER.indexOf(right.key),
+      ),
+  );
+  const top = rows.filter((row) => row.rank === 1);
+  const missing = PREFECTURE_ORDER.filter((prefecture) => !groups.has(prefecture));
+  const title = 'B.LEAGUE選手の出身高校 都道府県別ランキング';
+  return {
+    id: 'prefecture-high-school',
+    path: EXTRA_RANKING_PATHS['prefecture-high-school'],
+    title,
+    crumb: '出身高校の都道府県別',
+    description:
+      '登録済みの選手が通った高校を、学校の所在都道府県ごとにまとめたランキングです。学校の所在地は文部科学省の学校コード一覧で確認しています。',
+    lede: `出身高校の所在地が分かっている選手は${playersCounted}人、都道府県は${rows.length}です。数えているのは学校の所在地で、選手の出身地（生まれ・育ち）ではありません。`,
+    share: top.length ? `${title}｜最多は${top.map((row) => row.key).join('・')}（${top[0].count}人）` : title,
+    headers: { name: '都道府県（学校の所在地）', count: '人数', items: '高校（人数）' },
+    points: [
+      top.length ? `最も多いのは${top.map((row) => row.key).join('・')}で、${top[0].count}人です。` : '',
+      rows.length >= 3
+        ? `上位3つ（${rows.slice(0, 3).map((row) => `${row.key}${row.count}人`).join('・')}）で、所在地が分かっている選手の${Math.round((rows.slice(0, 3).reduce((sum, row) => sum + row.count, 0) / Math.max(playersCounted, 1)) * 100)}%を占めます（2つの都道府県の高校に通った選手は両方で数えます）。`
+        : '',
+      missing.length ? `登録済みの選手の出身高校がまだない都道府県は${missing.length}あります（${missing.join('・')}）。` : '',
+    ].filter(Boolean),
+    notes: [
+      COMMON_NOTE,
+      '「都道府県」は高校の所在地です。選手の出身地（生まれ・育った場所）とは異なる場合があります。',
+      `学校の所在地は、文部科学省「学校コード」一覧（令和8年5月1日時点・暫定版）で確認しました。海外の高校と、所在地を確認中の一部の高校は数えていません（出身高校が登録されている${playersWithHighSchool}人のうち${playersCounted}人を集計）。`,
+      '転校などで2つの都道府県の高校に通った選手は、それぞれの都道府県で1人として数えます。',
+    ],
+    rows,
+    indexSummary: rows
+      .slice(0, 3)
+      .map((row) => `${row.rank}位 ${row.key}（${row.count}人）`)
+      .join('・'),
+  };
+}
+
 const builders: Record<ExtraRankingId, () => ExtraRanking> = {
   'club-high-school-alumni': clubHighSchoolAlumni,
   'high-school-to-pro': highSchoolToPro,
@@ -671,6 +762,7 @@ const builders: Record<ExtraRankingId, () => ExtraRanking> = {
   'junior-high': juniorHigh,
   'star-players-schools': starPlayersSchools,
   overseas,
+  'prefecture-high-school': prefectureHighSchool,
 };
 const cache = new Map<ExtraRankingId, ExtraRanking>();
 

@@ -345,6 +345,22 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
               ）。このページでは、資料に書かれた当時の名称で掲載しています。
             </p>
           ) : null}
+          {organization.prefecture ? (
+            <p className="jbaListB-currentName">
+              所在地：<strong>{organization.prefecture.name}</strong>（出典：
+              {(() => {
+                const source = getSources([organization.prefecture.sourceId])[0];
+                return source ? (
+                  <a href={source.url} target="_blank" rel="noreferrer">
+                    {source.publisher}「学校コード」一覧
+                  </a>
+                ) : (
+                  '文部科学省「学校コード」一覧'
+                );
+              })()}
+              ）。<a href="/rankings/prefecture-high-school">都道府県別ランキング</a>
+            </p>
+          ) : null}
           <AffiliateNotice pageType="organization" pageKey={organization.slug} />
           <ShareButtons
             url={`${siteUrl}/organizations/${organization.slug}`}
