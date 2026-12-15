@@ -1,0 +1,605 @@
+{
+ "batch": "056",
+ "sprint": "041",
+ "date": "2026-12-15",
+ "prefix": "B56W1",
+ "title": "大学の所在都道府県（本部の所在地、文部科学省 学校コード）",
+ "tier": "Tier 1・Tier 2",
+ "tier_reason": "校名が一覧と同じ大学はTier 1、字体の違い（鷗・鴎）で一致させた白鷗大学はTier 2。いずれも本部の所在地で、部の活動拠点（キャンパス）とは異なる場合がある（2026-12-15 Yuichiが「A：本部の所在地」を選択）",
+ "sources": {
+  "univ": {
+   "title": "文部科学省 学校コード一覧（令和8年5月1日時点・暫定版）大学、短期大学、高等専門学校 csv形式",
+   "publisher": "文部科学省",
+   "url": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html"
+  }
+ },
+ "new_persons": [],
+ "new_orgs": [],
+ "careers": [],
+ "corrections": [],
+ "person_facts": [],
+ "career_facts": [],
+ "org_facts": [
+  {
+   "organization_id": "ORG000015",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103233「東海大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000016",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103224「中央大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000018",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103162「専修大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000019",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "univ",
+   "locator": "学校コード F140310110767「日本経済大学」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000020",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103457「日本体育大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000030",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310102920「青山学院大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000031",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103206「拓殖大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000094",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "univ",
+   "locator": "学校コード F140310110669「九州国際大学」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000096",
+   "field": "prefecture",
+   "value": "山梨県",
+   "source": "univ",
+   "locator": "学校コード F119310105707「山梨学院大学」> 都道府県番号・学校所在地（山梨県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000099",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "univ",
+   "locator": "学校コード F127310107983「大阪学院大学」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000105",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "univ",
+   "locator": "学校コード F115310105140「新潟経営大学」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000121",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103395「日本大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000124",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103536「明治大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000128",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103180「大東文化大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000136",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103581「早稲田大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000145",
+   "field": "prefecture",
+   "value": "岩手県",
+   "source": "univ",
+   "locator": "学校コード F103310100764「富士大学」> 都道府県番号・学校所在地（岩手県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000148",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "univ",
+   "locator": "学校コード F127310108116「近畿大学」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000152",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "univ",
+   "locator": "学校コード F101310100141「札幌大学」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000166",
+   "field": "prefecture",
+   "value": "茨城県",
+   "source": "univ",
+   "locator": "学校コード F108110101423「筑波大学」> 都道府県番号・学校所在地（茨城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000168",
+   "field": "prefecture",
+   "value": "奈良県",
+   "source": "univ",
+   "locator": "学校コード F129310109266「天理大学」> 都道府県番号・学校所在地（奈良県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000185",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310102984「慶應義塾大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000188",
+   "field": "prefecture",
+   "value": "京都府",
+   "source": "univ",
+   "locator": "学校コード F126310107500「京都産業大学」> 都道府県番号・学校所在地（京都府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000189",
+   "field": "prefecture",
+   "value": "愛知県",
+   "source": "univ",
+   "locator": "学校コード F123310106595「中京大学」> 都道府県番号・学校所在地（愛知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000193",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "univ",
+   "locator": "学校コード F127310108009「大阪産業大学」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000196",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "univ",
+   "locator": "学校コード F128310108847「関西学院大学」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000197",
+   "field": "prefecture",
+   "value": "富山県",
+   "source": "univ",
+   "locator": "学校コード F116110105312「富山大学」> 都道府県番号・学校所在地（富山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000198",
+   "field": "prefecture",
+   "value": "愛知県",
+   "source": "univ",
+   "locator": "学校コード F123310106862「名古屋経済大学」> 都道府県番号・学校所在地（愛知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000199",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103858「明星大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000203",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103019「国士舘大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000207",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103484「法政大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000210",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "univ",
+   "locator": "学校コード F114310104641「神奈川大学」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000212",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103028「駒澤大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000214",
+   "field": "prefecture",
+   "value": "愛知県",
+   "source": "univ",
+   "locator": "学校コード F123310106611「名古屋学院大学」> 都道府県番号・学校所在地（愛知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000236",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "univ",
+   "locator": "学校コード F114310104650「関東学院大学」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000247",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310103368「東洋大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000250",
+   "field": "prefecture",
+   "value": "鹿児島県",
+   "source": "univ",
+   "locator": "学校コード F146110111639「鹿屋体育大学」> 都道府県番号・学校所在地（鹿児島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000268",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "univ",
+   "locator": "学校コード F128310108829「芦屋大学」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000301",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "univ",
+   "locator": "学校コード F127310108081「関西大学」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000309",
+   "field": "prefecture",
+   "value": "群馬県",
+   "source": "univ",
+   "locator": "学校コード F110310101826「上武大学」> 都道府県番号・学校所在地（群馬県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000328",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "univ",
+   "locator": "学校コード F140310110641「九州共立大学」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000340",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "univ",
+   "locator": "学校コード F127310108036「大阪体育大学」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000351",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "univ",
+   "locator": "学校コード F127110107861「大阪教育大学」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000354",
+   "field": "prefecture",
+   "value": "愛知県",
+   "source": "univ",
+   "locator": "学校コード F123310106791「愛知学泉大学」> 都道府県番号・学校所在地（愛知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000400",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "univ",
+   "locator": "学校コード F140310110687「九州産業大学」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000404",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "univ",
+   "locator": "学校コード F112310102486「国際武道大学」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000423",
+   "field": "prefecture",
+   "value": "京都府",
+   "source": "univ",
+   "locator": "学校コード F126310107617「立命館大学」> 都道府県番号・学校所在地（京都府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000424",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "univ",
+   "locator": "学校コード F112310102565「江戸川大学」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000441",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "univ",
+   "locator": "学校コード F113310102895「東京成徳大学」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000444",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "univ",
+   "locator": "学校コード F128310108963「神戸医療未来大学」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000449",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "univ",
+   "locator": "学校コード F140310110749「福岡大学」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000451",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "univ",
+   "locator": "学校コード F115310105113「新潟医療福祉大学」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000458",
+   "field": "prefecture",
+   "value": "京都府",
+   "source": "univ",
+   "locator": "学校コード F126310107626「龍谷大学」> 都道府県番号・学校所在地（京都府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000479",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "univ",
+   "locator": "学校コード F127310108027「大阪商業大学」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000727",
+   "field": "prefecture",
+   "value": "岡山県",
+   "source": "univ",
+   "locator": "学校コード F133310109545「岡山商科大学」> 都道府県番号・学校所在地（岡山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000745",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "univ",
+   "locator": "学校コード F128310108703「甲南大学」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000747",
+   "field": "prefecture",
+   "value": "宮城県",
+   "source": "univ",
+   "locator": "学校コード F104310100898「東北学院大学」> 都道府県番号・学校所在地（宮城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000755",
+   "field": "prefecture",
+   "value": "岩手県",
+   "source": "univ",
+   "locator": "学校コード F103110100731「岩手大学」> 都道府県番号・学校所在地（岩手県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000764",
+   "field": "prefecture",
+   "value": "青森県",
+   "source": "univ",
+   "locator": "学校コード F102310100649「八戸学院大学」> 都道府県番号・学校所在地（青森県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000779",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "univ",
+   "locator": "学校コード F127310108107「関西外国語大学」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000780",
+   "field": "prefecture",
+   "value": "宮城県",
+   "source": "univ",
+   "locator": "学校コード F104310100889「仙台大学」> 都道府県番号・学校所在地（宮城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000785",
+   "field": "prefecture",
+   "value": "石川県",
+   "source": "univ",
+   "locator": "学校コード F117110105393「金沢大学」> 都道府県番号・学校所在地（石川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000788",
+   "field": "prefecture",
+   "value": "滋賀県",
+   "source": "univ",
+   "locator": "学校コード F125310107342「びわこ成蹊スポーツ大学」> 都道府県番号・学校所在地（滋賀県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。校名が一致）"
+  },
+  {
+   "organization_id": "ORG000093",
+   "field": "prefecture",
+   "value": "栃木県",
+   "source": "univ",
+   "locator": "学校コード F109310101570「白鴎大学」> 都道府県番号・学校所在地（栃木県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（本部の所在地。表記の違い：一覧は「鴎」、Masterは「鷗」）"
+  }
+ ],
+ "tier_by_org": {
+  "ORG000015": "Tier 1",
+  "ORG000016": "Tier 1",
+  "ORG000018": "Tier 1",
+  "ORG000019": "Tier 1",
+  "ORG000020": "Tier 1",
+  "ORG000030": "Tier 1",
+  "ORG000031": "Tier 1",
+  "ORG000094": "Tier 1",
+  "ORG000096": "Tier 1",
+  "ORG000099": "Tier 1",
+  "ORG000105": "Tier 1",
+  "ORG000121": "Tier 1",
+  "ORG000124": "Tier 1",
+  "ORG000128": "Tier 1",
+  "ORG000136": "Tier 1",
+  "ORG000145": "Tier 1",
+  "ORG000148": "Tier 1",
+  "ORG000152": "Tier 1",
+  "ORG000166": "Tier 1",
+  "ORG000168": "Tier 1",
+  "ORG000185": "Tier 1",
+  "ORG000188": "Tier 1",
+  "ORG000189": "Tier 1",
+  "ORG000193": "Tier 1",
+  "ORG000196": "Tier 1",
+  "ORG000197": "Tier 1",
+  "ORG000198": "Tier 1",
+  "ORG000199": "Tier 1",
+  "ORG000203": "Tier 1",
+  "ORG000207": "Tier 1",
+  "ORG000210": "Tier 1",
+  "ORG000212": "Tier 1",
+  "ORG000214": "Tier 1",
+  "ORG000236": "Tier 1",
+  "ORG000247": "Tier 1",
+  "ORG000250": "Tier 1",
+  "ORG000268": "Tier 1",
+  "ORG000301": "Tier 1",
+  "ORG000309": "Tier 1",
+  "ORG000328": "Tier 1",
+  "ORG000340": "Tier 1",
+  "ORG000351": "Tier 1",
+  "ORG000354": "Tier 1",
+  "ORG000400": "Tier 1",
+  "ORG000404": "Tier 1",
+  "ORG000423": "Tier 1",
+  "ORG000424": "Tier 1",
+  "ORG000441": "Tier 1",
+  "ORG000444": "Tier 1",
+  "ORG000449": "Tier 1",
+  "ORG000451": "Tier 1",
+  "ORG000458": "Tier 1",
+  "ORG000479": "Tier 1",
+  "ORG000727": "Tier 1",
+  "ORG000745": "Tier 1",
+  "ORG000747": "Tier 1",
+  "ORG000755": "Tier 1",
+  "ORG000764": "Tier 1",
+  "ORG000779": "Tier 1",
+  "ORG000780": "Tier 1",
+  "ORG000785": "Tier 1",
+  "ORG000788": "Tier 1",
+  "ORG000093": "Tier 2"
+ },
+ "holds": [
+  {
+   "name": "東海大学九州",
+   "description": "キャンパス名で登録された組織。一覧は大学単位（東海大学・本部は東京都）のため、本部の所在地を付けると組織名と食い違う",
+   "next_check": "Yuichiの判断（キャンパスの所在地にするか、対象外にするか）"
+  },
+  {
+   "name": "東海大学 札幌キャンパス",
+   "description": "キャンパス名で登録された組織。一覧は大学単位（東海大学・本部は東京都）のため、本部の所在地を付けると組織名と食い違う",
+   "next_check": "Yuichiの判断（キャンパスの所在地にするか、対象外にするか）"
+  }
+ ]
+}
