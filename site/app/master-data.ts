@@ -201,6 +201,11 @@ export const masterApprovals = {
     "approvedAt": "2026-12-15",
     "verifiedCommit": "02012c4"
   },
+  "APP-AS042-20261215-01": {
+    "approvalId": "APP-AS042-20261215-01",
+    "approvedAt": "2026-12-15",
+    "verifiedCommit": "323af52"
+  },
   "APP-B005-20260921-01": {
     "approvalId": "APP-B005-20260921-01",
     "approvedAt": "2026-09-21",
@@ -19479,6 +19484,78 @@ export const masterSources = [
     "dataStatus": "master"
   },
   {
+    "id": "B57W1S0001",
+    "title": "平寿哉 選手プロフィール",
+    "publisher": "B.LEAGUE",
+    "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000389",
+    "location": "基本情報 > 生年月日2005年11月7日 / クラブ所属履歴 > 「2024-25 三河」〜「2025-26 三河」 / クラブ所属履歴 > 「2026-27 FE名古屋」",
+    "accessedAt": "2026-12-15",
+    "dataStatus": "master"
+  },
+  {
+    "id": "B57W1S0002",
+    "title": "髙木拓海 選手プロフィール",
+    "publisher": "B.LEAGUE",
+    "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000354",
+    "location": "基本情報 > 生年月日2001年7月4日 / クラブ所属履歴 > 「2023-24 大阪」〜「2024-25 大阪」 / クラブ所属履歴 > 「2026-27 奈良」",
+    "accessedAt": "2026-12-15",
+    "dataStatus": "master"
+  },
+  {
+    "id": "B57W1S0003",
+    "title": "今野海輝 選手プロフィール",
+    "publisher": "B.LEAGUE",
+    "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000575",
+    "location": "基本情報 > 生年月日2003年5月12日 / クラブ所属履歴 > 「2025-26 静岡」〜「2026-27 静岡」",
+    "accessedAt": "2026-12-15",
+    "dataStatus": "master"
+  },
+  {
+    "id": "B57W1S0004",
+    "title": "宮田諭 選手プロフィール",
+    "publisher": "B.LEAGUE",
+    "url": "https://www.bleague.jp/roster_detail/?PlayerID=8708",
+    "location": "基本情報 > 生年月日1978年1月9日 / クラブ所属履歴 > 「2016-17 東京EX」〜「2021-22 横浜EX」 / クラブ所属履歴 > 「2022-23 東京U」〜「2026-27 東京U」",
+    "accessedAt": "2026-12-15",
+    "dataStatus": "master"
+  },
+  {
+    "id": "B57W1S0005",
+    "title": "權藤隼斗 選手プロフィール",
+    "publisher": "B.LEAGUE",
+    "url": "https://www.bleague.jp/roster_detail/?PlayerID=51079",
+    "location": "基本情報 > 生年月日2004年12月28日 / クラブ所属履歴 > 「2025-26 埼玉」 / クラブ所属履歴 > 「2026-27 東京U」",
+    "accessedAt": "2026-12-15",
+    "dataStatus": "master"
+  },
+  {
+    "id": "B57W1S0006",
+    "title": "ジュフ・伴馬 選手プロフィール",
+    "publisher": "B.LEAGUE",
+    "url": "https://www.bleague.jp/roster_detail/?PlayerID=12591",
+    "location": "基本情報 > 生年月日1993年9月30日 / クラブ所属履歴 > 「2017-18 川崎」〜「2018-19 川崎」 / クラブ所属履歴 > 「2019-20 岩手」〜「2020-21 岩手」 / クラブ所属履歴 > 「2021-22 八王子」〜「2023-24 八王子」 / クラブ所属履歴 > 「2024-25 鹿児島」 / クラブ所属履歴 > 「2025-26 福島」 / クラブ所属履歴 > 「2026-27 熊本」",
+    "accessedAt": "2026-12-15",
+    "dataStatus": "master"
+  },
+  {
+    "id": "B57W1S0007",
+    "title": "松本礼太 選手プロフィール",
+    "publisher": "B.LEAGUE",
+    "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000138",
+    "location": "クラブ所属履歴 > 2026-27 香川",
+    "accessedAt": "2026-12-15",
+    "dataStatus": "master"
+  },
+  {
+    "id": "B57W1S0008",
+    "title": "香川ファイブアローズ 2026-27 退団済の選手一覧",
+    "publisher": "B.LEAGUE",
+    "url": "https://www.bleague.jp/roster/?tab=2&year=2026&club=722&e=%E9%80%80%E5%9B%A3%E6%B8%88&o=sort",
+    "location": "香川 2026-27 退団済 > ファイ パプ月瑠",
+    "accessedAt": "2026-12-15",
+    "dataStatus": "master"
+  },
+  {
     "id": "B5W1S0001",
     "title": "#17 崎濱秀斗選手加入（特別指定選手）のお知らせ",
     "publisher": "琉球ゴールデンキングス",
@@ -25235,12 +25312,13 @@ export const masterPlayers = [
     "id": "P000082",
     "slug": "p000082",
     "name": "松本 礼太",
-    "cardContext": "2025–2026年 · 徳島ガンバロウズ",
+    "cardContext": "2026年〜 · 香川ファイブアローズ",
     "dataStatus": "master",
     "approvalId": "APP-AS005-20260923-01",
     "enrichmentApprovalIds": [
       "APP-AS008-20260929-01",
-      "APP-AS021-20261030-01"
+      "APP-AS021-20261030-01",
+      "APP-AS042-20261215-01"
     ],
     "facts": [
       {
@@ -25358,6 +25436,19 @@ export const masterPlayers = [
           "B6W2S0009",
           "B6W2S0010"
         ]
+      },
+      {
+        "id": "C003812",
+        "period": "2026年〜",
+        "organization": "香川ファイブアローズ",
+        "startYear": 2026,
+        "endYear": null,
+        "organizationId": "ORG000224",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0007"
+        ]
       }
     ],
     "aliases": [],
@@ -25370,7 +25461,8 @@ export const masterPlayers = [
       "B31W1S0048": "クラブ所属履歴 > 「2021-22 琉球」〜「2022-23 琉球」 / クラブ所属履歴 > 「2021-22 琉球」 / クラブ所属履歴 > 「2022-23 琉球」 / クラブ所属履歴 > 「2023-24 茨城」 / クラブ所属履歴 > 「2024-25 大阪」 / クラブ所属履歴 > 「2024-25 越谷」",
       "B31W1S0008": "順位表 > クラブ「琉球ゴールデンキングス」（略称「琉球」、club_detail TeamID=701）",
       "B31W1S0015": "順位表 > クラブ「茨城ロボッツ」（略称「茨城」、club_detail TeamID=712）",
-      "B31W1S0016": "順位表 > クラブ「大阪エヴェッサ」（略称「大阪」、club_detail TeamID=700） / 順位表 > クラブ「越谷アルファーズ」（略称「越谷」、club_detail TeamID=745）"
+      "B31W1S0016": "順位表 > クラブ「大阪エヴェッサ」（略称「大阪」、club_detail TeamID=700） / 順位表 > クラブ「越谷アルファーズ」（略称「越谷」、club_detail TeamID=745）",
+      "B57W1S0007": "クラブ所属履歴 > 2026-27 香川"
     }
   },
   {
@@ -82338,11 +82430,12 @@ export const masterPlayers = [
     "id": "P000567",
     "slug": "p000567",
     "name": "ファイ パプ月瑠",
-    "cardContext": "2026年〜 · 香川ファイブアローズ",
+    "cardContext": "2026–2027年 · 香川ファイブアローズ",
     "dataStatus": "master",
     "approvalId": "APP-AS022-20261030-01",
     "enrichmentApprovalIds": [
-      "APP-AS029-20261121-01"
+      "APP-AS029-20261121-01",
+      "APP-AS042-20261215-01"
     ],
     "facts": [
       {
@@ -82470,15 +82563,16 @@ export const masterPlayers = [
       },
       {
         "id": "C002823",
-        "period": "2026年〜",
+        "period": "2026–2027年",
         "organization": "香川ファイブアローズ",
         "startYear": 2026,
-        "endYear": null,
+        "endYear": 2027,
         "organizationId": "ORG000224",
         "detail": "選手",
         "status": "master",
         "sourceIds": [
-          "B37W1S0002"
+          "B37W1S0002",
+          "B57W1S0008"
         ]
       }
     ],
@@ -82487,7 +82581,8 @@ export const masterPlayers = [
       "B37W1S0002": "基本情報 > 選手名 / 基本情報 > 生年月日：1987年6月22日 / クラブ所属履歴 > 「2016-17 横浜」 / クラブ所属履歴 > 「2017-18 福岡」 / クラブ所属履歴 > 「2018-19 大阪」 / クラブ所属履歴 > 「2019-20 北海道」〜「2020-21 北海道」 / クラブ所属履歴 > 「2021-22 佐賀」〜「2022-23 佐賀」 / クラブ所属履歴 > 「2023-24 新潟」〜「2024-25 新潟」 / クラブ所属履歴 > 「2026-27 香川」",
       "B47W1S0428": "基本情報 > 英語表記",
       "B37W1S0005": "本文：「延岡学園高校、関東学院大学を経て、当時bjリーグ所属の横浜ビー・コルセアーズでキャリアを始めた」 / 本文：「延岡学園高校、関東学院大学を経て…」",
-      "B44W1S0004": "生年月日：1987年6月22日"
+      "B44W1S0004": "生年月日：1987年6月22日",
+      "B57W1S0008": "香川 2026-27 退団済 > ファイ パプ月瑠"
     }
   },
   {
@@ -95274,6 +95369,351 @@ export const masterPlayers = [
     "sourceLocations": {
       "B53W3S0040": "基本情報 > 選手名：小林慎太郎 / 生年月日：1985年6月29日 / クラブ所属履歴 > 「2016-17 熊本」〜「2020-21 熊本」",
       "B53W3S0070": "本文 > 経歴：小林高校から東海大学に進む"
+    }
+  },
+  {
+    "id": "P000714",
+    "slug": "p000714",
+    "name": "平 寿哉",
+    "cardContext": "2026年〜 · ファイティングイーグルス名古屋",
+    "dataStatus": "master",
+    "approvalId": "APP-AS042-20261215-01",
+    "enrichmentApprovalIds": [],
+    "facts": [
+      {
+        "label": "生年月日",
+        "value": "2005年11月7日",
+        "context": "公式プロフィールで生年月日を確認",
+        "sourceIds": [
+          "B57W1S0001"
+        ]
+      }
+    ],
+    "careers": [
+      {
+        "id": "C003797",
+        "period": "2024–2026年",
+        "organization": "シーホース三河",
+        "startYear": 2024,
+        "endYear": 2026,
+        "organizationId": "ORG000130",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0001"
+        ]
+      },
+      {
+        "id": "C003798",
+        "period": "2026年〜",
+        "organization": "ファイティングイーグルス名古屋",
+        "startYear": 2026,
+        "endYear": null,
+        "organizationId": "ORG000180",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0001"
+        ]
+      }
+    ],
+    "aliases": [],
+    "sourceLocations": {
+      "B57W1S0001": "基本情報 > 生年月日2005年11月7日 / クラブ所属履歴 > 「2024-25 三河」〜「2025-26 三河」 / クラブ所属履歴 > 「2026-27 FE名古屋」"
+    }
+  },
+  {
+    "id": "P000715",
+    "slug": "p000715",
+    "name": "髙木 拓海",
+    "cardContext": "2026年〜 · バンビシャス奈良",
+    "dataStatus": "master",
+    "approvalId": "APP-AS042-20261215-01",
+    "enrichmentApprovalIds": [],
+    "facts": [
+      {
+        "label": "生年月日",
+        "value": "2001年7月4日",
+        "context": "公式プロフィールで生年月日を確認",
+        "sourceIds": [
+          "B57W1S0002"
+        ]
+      }
+    ],
+    "careers": [
+      {
+        "id": "C003799",
+        "period": "2023–2025年",
+        "organization": "大阪エヴェッサ",
+        "startYear": 2023,
+        "endYear": 2025,
+        "organizationId": "ORG000142",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0002"
+        ]
+      },
+      {
+        "id": "C003800",
+        "period": "2026年〜",
+        "organization": "バンビシャス奈良",
+        "startYear": 2026,
+        "endYear": null,
+        "organizationId": "ORG000171",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0002"
+        ]
+      }
+    ],
+    "aliases": [],
+    "sourceLocations": {
+      "B57W1S0002": "基本情報 > 生年月日2001年7月4日 / クラブ所属履歴 > 「2023-24 大阪」〜「2024-25 大阪」 / クラブ所属履歴 > 「2026-27 奈良」"
+    }
+  },
+  {
+    "id": "P000716",
+    "slug": "p000716",
+    "name": "今野 海輝",
+    "cardContext": "2025年〜 · ベルテックス静岡",
+    "dataStatus": "master",
+    "approvalId": "APP-AS042-20261215-01",
+    "enrichmentApprovalIds": [],
+    "facts": [
+      {
+        "label": "生年月日",
+        "value": "2003年5月12日",
+        "context": "公式プロフィールで生年月日を確認",
+        "sourceIds": [
+          "B57W1S0003"
+        ]
+      }
+    ],
+    "careers": [
+      {
+        "id": "C003801",
+        "period": "2025年〜",
+        "organization": "ベルテックス静岡",
+        "startYear": 2025,
+        "endYear": null,
+        "organizationId": "ORG000227",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0003"
+        ]
+      }
+    ],
+    "aliases": [],
+    "sourceLocations": {
+      "B57W1S0003": "基本情報 > 生年月日2003年5月12日 / クラブ所属履歴 > 「2025-26 静岡」〜「2026-27 静岡」"
+    }
+  },
+  {
+    "id": "P000717",
+    "slug": "p000717",
+    "name": "宮田 諭",
+    "cardContext": "2022年〜 · 東京ユナイテッドバスケットボールクラブ",
+    "dataStatus": "master",
+    "approvalId": "APP-AS042-20261215-01",
+    "enrichmentApprovalIds": [],
+    "facts": [
+      {
+        "label": "生年月日",
+        "value": "1978年1月9日",
+        "context": "公式プロフィールで生年月日を確認",
+        "sourceIds": [
+          "B57W1S0004"
+        ]
+      }
+    ],
+    "careers": [
+      {
+        "id": "C003802",
+        "period": "2016–2022年",
+        "organization": "横浜エクセレンス",
+        "startYear": 2016,
+        "endYear": 2022,
+        "organizationId": "ORG000090",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0004"
+        ]
+      },
+      {
+        "id": "C003803",
+        "period": "2022年〜",
+        "organization": "東京ユナイテッドバスケットボールクラブ",
+        "startYear": 2022,
+        "endYear": null,
+        "organizationId": "ORG000223",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0004"
+        ]
+      }
+    ],
+    "aliases": [],
+    "sourceLocations": {
+      "B57W1S0004": "基本情報 > 生年月日1978年1月9日 / クラブ所属履歴 > 「2016-17 東京EX」〜「2021-22 横浜EX」 / クラブ所属履歴 > 「2022-23 東京U」〜「2026-27 東京U」"
+    }
+  },
+  {
+    "id": "P000718",
+    "slug": "p000718",
+    "name": "權藤 隼斗",
+    "cardContext": "2026年〜 · 東京ユナイテッドバスケットボールクラブ",
+    "dataStatus": "master",
+    "approvalId": "APP-AS042-20261215-01",
+    "enrichmentApprovalIds": [],
+    "facts": [
+      {
+        "label": "生年月日",
+        "value": "2004年12月28日",
+        "context": "公式プロフィールで生年月日を確認",
+        "sourceIds": [
+          "B57W1S0005"
+        ]
+      }
+    ],
+    "careers": [
+      {
+        "id": "C003804",
+        "period": "2025–2026年",
+        "organization": "さいたまブロンコス",
+        "startYear": 2025,
+        "endYear": 2026,
+        "organizationId": "ORG000183",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0005"
+        ]
+      },
+      {
+        "id": "C003805",
+        "period": "2026年〜",
+        "organization": "東京ユナイテッドバスケットボールクラブ",
+        "startYear": 2026,
+        "endYear": null,
+        "organizationId": "ORG000223",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0005"
+        ]
+      }
+    ],
+    "aliases": [],
+    "sourceLocations": {
+      "B57W1S0005": "基本情報 > 生年月日2004年12月28日 / クラブ所属履歴 > 「2025-26 埼玉」 / クラブ所属履歴 > 「2026-27 東京U」"
+    }
+  },
+  {
+    "id": "P000719",
+    "slug": "p000719",
+    "name": "ジュフ・伴馬",
+    "cardContext": "2026年〜 · 熊本ヴォルターズ",
+    "dataStatus": "master",
+    "approvalId": "APP-AS042-20261215-01",
+    "enrichmentApprovalIds": [],
+    "facts": [
+      {
+        "label": "生年月日",
+        "value": "1993年9月30日",
+        "context": "公式プロフィールで生年月日を確認",
+        "sourceIds": [
+          "B57W1S0006"
+        ]
+      }
+    ],
+    "careers": [
+      {
+        "id": "C003806",
+        "period": "2017–2019年",
+        "organization": "川崎ブレイブサンダース",
+        "startYear": 2017,
+        "endYear": 2019,
+        "organizationId": "ORG000122",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0006"
+        ]
+      },
+      {
+        "id": "C003807",
+        "period": "2019–2021年",
+        "organization": "岩手ビッグブルズ",
+        "startYear": 2019,
+        "endYear": 2021,
+        "organizationId": "ORG000173",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0006"
+        ]
+      },
+      {
+        "id": "C003808",
+        "period": "2021–2024年",
+        "organization": "東京八王子ビートレインズ",
+        "startYear": 2021,
+        "endYear": 2024,
+        "organizationId": "ORG000111",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0006"
+        ]
+      },
+      {
+        "id": "C003809",
+        "period": "2024–2025年",
+        "organization": "鹿児島レブナイズ",
+        "startYear": 2024,
+        "endYear": 2025,
+        "organizationId": "ORG000101",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0006"
+        ]
+      },
+      {
+        "id": "C003810",
+        "period": "2025–2026年",
+        "organization": "福島ファイヤーボンズ",
+        "startYear": 2025,
+        "endYear": 2026,
+        "organizationId": "ORG000202",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0006"
+        ]
+      },
+      {
+        "id": "C003811",
+        "period": "2026年〜",
+        "organization": "熊本ヴォルターズ",
+        "startYear": 2026,
+        "endYear": null,
+        "organizationId": "ORG000067",
+        "detail": "選手",
+        "status": "master",
+        "sourceIds": [
+          "B57W1S0006"
+        ]
+      }
+    ],
+    "aliases": [],
+    "sourceLocations": {
+      "B57W1S0006": "基本情報 > 生年月日1993年9月30日 / クラブ所属履歴 > 「2017-18 川崎」〜「2018-19 川崎」 / クラブ所属履歴 > 「2019-20 岩手」〜「2020-21 岩手」 / クラブ所属履歴 > 「2021-22 八王子」〜「2023-24 八王子」 / クラブ所属履歴 > 「2024-25 鹿児島」 / クラブ所属履歴 > 「2025-26 福島」 / クラブ所属履歴 > 「2026-27 熊本」"
     }
   }
 ] as const;
