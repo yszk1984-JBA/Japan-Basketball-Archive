@@ -35,15 +35,17 @@
 - `APP-AS037-20261214-01`：Approval Sprint 037（B.PREMIER週次チェック（2026-12-13）、batch_052 wave_01、新規1名・Career追加2件・期間訂正0件・新規Organization 0件、Tier 2）
 - `APP-AS038-20261214-01`：Approval Sprint 038（B.LEAGUE（B1・B2）での所属が終わった選手 第3弾（在籍5〜6シーズン、40名）、batch_053 wave_01、新規40名・Career追加178件・期間訂正0件・新規Organization 20件、Tier 2）
 - `APP-AS039-20261215-01`：Approval Sprint 039（高校の所在都道府県（文部科学省 学校コード）、batch_054 wave_01、新規0名・Career追加0件・期間訂正0件・新規Organization 0件、Tier 1・Tier 2）
+- `APP-AS040-20261215-01`：Approval Sprint 040（高校の所在都道府県（保留だった5校）、batch_055 wave_01、新規0名・Career追加0件・期間訂正0件・新規Organization 0件、Tier 1・Tier 2）
+- `APP-AS041-20261215-01`：Approval Sprint 041（大学の所在都道府県（本部の所在地、文部科学省 学校コード）、batch_056 wave_01、新規0名・Career追加0件・期間訂正0件・新規Organization 0件、Tier 1・Tier 2）
 
 ## MASTER件数
 
 - Person：667件
 - Organization：708件
 - Career：3570件
-- Source：2351件
-- Evidence：13641件
-- Approval：41件
+- Source：2358件
+- Evidence：13712件
+- Approval：43件
 
 訂正：2026-10-04 B.PREMIER選手6名の現所属Career期間（`corrections/2026-10-04_premier_current_club_periods.md`）。2026-10-03 河村勇輝のCareer期間（`corrections/2026-10-03_p000064_career_periods.md`）。2026-10-01 重複Organizationの統合（白鷗大学・富田高校、`corrections/2026-10-01_org_merge_hakuoh_tomita.md`）。
 
