@@ -39,11 +39,111 @@ function periodsAt(player: PublicPlayer, organizationId: string): string {
   return periods.length > 0 ? `在籍 ${periods.join('、')}` : playerContext(player);
 }
 
+// この組織での在籍の最終年（複数回在籍した場合は最も新しい年）。終了年が未登録ならnull。
+// クラブ（seasonStart=true）では、終了年のない在籍を開始年のシーズン（開始年＋1年）で数える
+// （例：「2016年〜」＝2016-17シーズン＝B.LEAGUE開幕以降）。学校では推定しない。
+function lastYearAt(player: PublicPlayer, organizationId: string, seasonStart = false): number | null {
+  const years = player.careers
+    .filter((career) => career.organizationId === organizationId)
+    .map((career) =>
+      typeof career.endYear === 'number'
+        ? career.endYear
+        : seasonStart && typeof career.startYear === 'number'
+          ? career.startYear + 1
+          : null,
+    )
+    .filter((year): year is number => year !== null);
+  return years.length > 0 ? Math.max(...years) : null;
+}
+
+// 在籍の新しい順（最終年の降順）。最終年が未登録の選手は最後、同じ年は名前順。
+function sortByRecent(players: readonly PublicPlayer[], organizationId: string, seasonStart = false): PublicPlayer[] {
+  return [...players].sort((left, right) => {
+    const a = lastYearAt(left, organizationId, seasonStart);
+    const b = lastYearAt(right, organizationId, seasonStart);
+    if (a !== b) {
+      if (a === null) return 1;
+      if (b === null) return -1;
+      return b - a;
+    }
+    return left.name.localeCompare(right.name, 'ja');
+  });
+}
+
+// 学校ページの「在籍した年代」：在籍の最終年を10年ごとにまとめた人数（新しい年代から）。
+function decadeCounts(players: readonly PublicPlayer[], organizationId: string) {
+  const counts = new Map<number, number>();
+  let unknown = 0;
+  for (const player of players) {
+    const year = lastYearAt(player, organizationId);
+    if (year === null) {
+      unknown += 1;
+    } else {
+      const decade = Math.floor(year / 10) * 10;
+      counts.set(decade, (counts.get(decade) ?? 0) + 1);
+    }
+  }
+  return { decades: [...counts.entries()].sort((a, b) => b[0] - a[0]), unknown };
+}
+
+type RosterGroup = {
+  readonly key: string;
+  readonly eyebrow: string;
+  readonly title: string;
+  readonly badge: string;
+  readonly current?: boolean;
+  readonly players: readonly PublicPlayer[];
+};
+
+function RosterSection({
+  group,
+  organization,
+  isSchool,
+}: {
+  group: RosterGroup;
+  organization: PublicOrganization;
+  isSchool: boolean;
+}) {
+  if (group.players.length === 0) return null;
+  return (
+    <section className="jbaListB-section">
+      <div className="jbaListB-sectionHeading">
+        <div className="jbaListB-sectionHead">
+          <p className="jbaListB-eyebrow">{group.eyebrow}</p>
+          <h2>{group.title}</h2>
+        </div>
+        <span className="jbaListB-note">{group.players.length}人</span>
+      </div>
+      <div className="jbaListB-rosterList">
+        {group.players.map((player) => {
+          const relation = relationNote(player, organization, isSchool);
+          return (
+            <a
+              href={`/players/${player.slug}`}
+              className={group.current ? 'jbaListB-rosterRow jbaListB-rosterRowCurrent' : 'jbaListB-rosterRow'}
+              key={player.id}
+            >
+              <span className="jbaListB-rosterNumber">{group.badge}</span>
+              <div>
+                <strong className="jbaListB-rosterName">{player.name}</strong>
+                <p className="jbaListB-rosterMeta">{periodsAt(player, organization.id)}</p>
+                {relation ? <p className="jbaListB-rosterRelation">{relation}</p> : null}
+              </div>
+              <ArrowUpRight size={16} />
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
 // 名簿の1行に添える関係情報。クラブページでは出身校、学校ページでは直近の所属クラブ。
 function relationNote(player: PublicPlayer, organization: PublicOrganization, isSchool: boolean): string | null {
   if (isSchool) {
     const club = latestClubOf(player);
-    return club && club.id !== organization.id ? `直近の所属：${organizationNames([club])}` : null;
+    if (!club || club.id === organization.id) return null;
+    return `${getCurrentCareer(player) ? '現所属' : '直近の所属'}：${organizationNames([club])}`;
   }
   const schools = schoolsOf(player).filter((school) => school.id !== organization.id);
   return schools.length > 0 ? `出身：${organizationNames(schools)}` : null;
@@ -145,6 +245,78 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
   const candidatePlayers = relatedPlayers.filter((player) => player.dataStatus === 'candidate');
   const organizationSources = getSources(getOrganizationSourceIds(organization.id));
   const isSchool = isSchoolOrganization(organization);
+  // 学校ページ：現役（今クラブに所属）／クラブでの所属が終わった選手／クラブ所属の記録がない選手。
+  // クラブページ：現在の所属選手／過去の在籍者（B.LEAGUE開幕＝2016-17シーズン以降・それ以前・時期未確認）。
+  // いずれも在籍の新しい順。区別は本サイトに登録済みの経歴による。
+  const rosterGroups: RosterGroup[] = isSchool
+    ? [
+        {
+          key: 'active',
+          eyebrow: 'Active',
+          title: '現役の選手（クラブに所属中）',
+          badge: '現',
+          current: true,
+          players: sortByRecent(allMasterPlayers.filter((player) => getCurrentCareer(player)), organization.id),
+        },
+        {
+          key: 'former',
+          eyebrow: 'Former',
+          title: 'クラブでの所属が終わった選手',
+          badge: 'OB',
+          players: sortByRecent(
+            allMasterPlayers.filter((player) => !getCurrentCareer(player) && latestClubOf(player)),
+            organization.id,
+          ),
+        },
+        {
+          key: 'other',
+          eyebrow: 'Other',
+          title: 'クラブ所属の記録がない選手',
+          badge: '—',
+          players: sortByRecent(
+            allMasterPlayers.filter((player) => !getCurrentCareer(player) && !latestClubOf(player)),
+            organization.id,
+          ),
+        },
+      ]
+    : [
+        { key: 'current', eyebrow: 'Current roster', title: '現在の所属選手', badge: '現', current: true, players: sortByRecent(currentPlayers, organization.id, true) },
+        {
+          key: 'past-b',
+          eyebrow: 'Former players',
+          title: currentPlayers.length > 0 ? '過去に在籍した選手（B.LEAGUE開幕以降）' : '在籍した選手（B.LEAGUE開幕以降）',
+          badge: 'OB',
+          players: sortByRecent(
+            masterPlayers.filter((player) => (lastYearAt(player, organization.id, true) ?? 0) >= 2017),
+            organization.id,
+            true,
+          ),
+        },
+        {
+          key: 'past-pre',
+          eyebrow: 'Before B.LEAGUE',
+          title: currentPlayers.length > 0 ? '過去に在籍した選手（B.LEAGUE開幕前）' : '在籍した選手（B.LEAGUE開幕前）',
+          badge: 'OB',
+          players: sortByRecent(
+            masterPlayers.filter((player) => {
+              const year = lastYearAt(player, organization.id, true);
+              return year !== null && year < 2017;
+            }),
+            organization.id,
+            true,
+          ),
+        },
+        {
+          key: 'past-unknown',
+          eyebrow: 'Period unknown',
+          title: currentPlayers.length > 0 ? '過去に在籍した選手（在籍時期が未確認）' : '在籍した選手（在籍時期が未確認）',
+          badge: 'OB',
+          players: masterPlayers
+            .filter((player) => lastYearAt(player, organization.id, true) === null)
+            .sort((left, right) => left.name.localeCompare(right.name, 'ja')),
+        },
+      ];
+  const decades = isSchool ? decadeCounts(allMasterPlayers, organization.id) : null;
   const isClub = organizationKind(organization) === 'club';
   const schools = isClub ? schoolBreakdown(relatedPlayers, organization.id) : null;
   const clubs = isSchool ? clubBreakdown(relatedPlayers) : null;
@@ -205,86 +377,71 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
                 {relatedPlayers.length}人中{clubs.playersWithClub}人の所属を収録
               </span>
             </div>
-            <BreakdownList title="直近の所属クラブ" counts={clubs.clubs} />
+            <BreakdownList title="クラブ別の人数" counts={clubs.clubs} />
           </section>
         ) : null}
 
-        {currentPlayers.length > 0 ? (
+        {decades && decades.decades.length > 0 ? (
           <section className="jbaListB-section">
             <div className="jbaListB-sectionHeading">
               <div className="jbaListB-sectionHead">
-                <p className="jbaListB-eyebrow">Current roster</p>
-                <h2>現在の所属選手</h2>
+                <p className="jbaListB-eyebrow">By decade</p>
+                <h2>在籍した年代</h2>
               </div>
-              <span className="jbaListB-note">{currentPlayers.length}人</span>
+              <span className="jbaListB-note">在籍の最後の年で数えています</span>
             </div>
-            <div className="jbaListB-rosterList">
-              {currentPlayers.map((player) => (
-                <a href={`/players/${player.slug}`} className="jbaListB-rosterRow jbaListB-rosterRowCurrent" key={player.id}>
-                  <span className="jbaListB-rosterNumber">現</span>
-                  <div>
-                    <strong className="jbaListB-rosterName">{player.name}</strong>
-                    <p className="jbaListB-rosterMeta">{periodsAt(player, organization.id)} · {player.id} · Master</p>
-                    {relationNote(player, organization, isSchool) ? (
-                      <p className="jbaListB-rosterRelation">{relationNote(player, organization, isSchool)}</p>
-                    ) : null}
-                  </div>
-                  <ArrowUpRight size={16} />
-                </a>
+            <ul className="jbaListB-breakdownList">
+              {decades.decades.map(([decade, count]) => (
+                <li key={decade}>
+                  <span className="jbaListB-breakdownItem">
+                    <span>{decade}年代</span>
+                    <span className="jbaListB-breakdownCount">{count}人</span>
+                  </span>
+                </li>
               ))}
-            </div>
+              {decades.unknown > 0 ? (
+                <li>
+                  <span className="jbaListB-breakdownItem">
+                    <span>年が未確認</span>
+                    <span className="jbaListB-breakdownCount">{decades.unknown}人</span>
+                  </span>
+                </li>
+              ) : null}
+            </ul>
           </section>
         ) : null}
 
-        <section className="jbaListB-section">
-          <div className="jbaListB-sectionHeading">
-            <div className="jbaListB-sectionHead">
-              <p className="jbaListB-eyebrow">Approved Master</p>
-              <h2>{currentPlayers.length > 0 ? '過去の在籍者（承認済み）' : '承認済み人物'}</h2>
-            </div>
-            <span className="jbaListB-note">{masterPlayers.length} records</span>
-          </div>
-          <div className="jbaListB-rosterList">
-            {masterPlayers.map((player) => (
-              <a href={`/players/${player.slug}`} className="jbaListB-rosterRow" key={player.id}>
-                <span className="jbaListB-rosterNumber">M</span>
-                <div>
-                  <strong className="jbaListB-rosterName">{player.name}</strong>
-                  <p className="jbaListB-rosterMeta">{periodsAt(player, organization.id)} · {player.id} · Master</p>
-                  {relationNote(player, organization, isSchool) ? (
-                    <p className="jbaListB-rosterRelation">{relationNote(player, organization, isSchool)}</p>
-                  ) : null}
-                </div>
-                <ArrowUpRight size={16} />
-              </a>
-            ))}
-          </div>
-        </section>
+        {rosterGroups.map((group) => (
+          <RosterSection key={group.key} group={group} organization={organization} isSchool={isSchool} />
+        ))}
 
-        <section className="jbaListB-section">
-          <div className="jbaListB-sectionHeading">
-            <div className="jbaListB-sectionHead">
-              <p className="jbaListB-eyebrow">Candidate records</p>
-              <h2>確認中の人物</h2>
+        {candidatePlayers.length > 0 ? (
+          <section className="jbaListB-section">
+            <div className="jbaListB-sectionHeading">
+              <div className="jbaListB-sectionHead">
+                <p className="jbaListB-eyebrow">Candidate records</p>
+                <h2>確認中の選手（承認前）</h2>
+              </div>
+              <span className="jbaListB-note">{candidatePlayers.length}人</span>
             </div>
-            <span className="jbaListB-note">{candidatePlayers.length} records</span>
-          </div>
-          <div className="jbaListB-rosterList">
-            {candidatePlayers.map((player) => (
-              <a href={`/players/${player.slug}`} className="jbaListB-rosterRow" key={player.id}>
-                <span className="jbaListB-rosterNumber">{player.facts.find((fact) => fact.label === '背番号')?.value ?? '—'}</span>
-                <div>
-                  <strong className="jbaListB-rosterName">{player.name}</strong>
-                  <p className="jbaListB-rosterMeta">{periodsAt(player, organization.id)} · {player.id}</p>
-                  {relationNote(player, organization, isSchool) ? (
-                    <p className="jbaListB-rosterRelation">{relationNote(player, organization, isSchool)}</p>
-                  ) : null}
-                </div>
-                <ArrowUpRight size={16} />
-              </a>
-            ))}
-          </div>
-        </section>
+            <div className="jbaListB-rosterList">
+              {candidatePlayers.map((player) => {
+                const relation = relationNote(player, organization, isSchool);
+                return (
+                  <a href={`/players/${player.slug}`} className="jbaListB-rosterRow" key={player.id}>
+                    <span className="jbaListB-rosterNumber">{player.facts.find((fact) => fact.label === '背番号')?.value ?? '—'}</span>
+                    <div>
+                      <strong className="jbaListB-rosterName">{player.name}</strong>
+                      <p className="jbaListB-rosterMeta">{periodsAt(player, organization.id)}</p>
+                      {relation ? <p className="jbaListB-rosterRelation">{relation}</p> : null}
+                    </div>
+                    <ArrowUpRight size={16} />
+                  </a>
+                );
+              })}
+            </div>
+          </section>
+        ) : null}
 
         {relatedRankings.length > 0 ? (
           <section className="jbaListB-section">
@@ -326,6 +483,7 @@ export default async function OrganizationPage({ params }: { params: Promise<{ s
             この一覧は{organization.name}とのCareerが収録済みの人物だけを表示します。全関係者を示す名簿ではありません。
             {isClub ? '出身校・人数は、本サイトに登録済みの経歴から集計したものです。' : null}
             {isSchool ? '直近の所属クラブは、本サイトに登録済みの経歴のうち最も新しい所属です。現在の所属と異なる場合があります。' : null}
+            現役・所属終了の区別と在籍の年は、本サイトに登録済みの経歴によります（「生年月日からの推定」と書いた年を含みます）。
           </p>
         </section>
 

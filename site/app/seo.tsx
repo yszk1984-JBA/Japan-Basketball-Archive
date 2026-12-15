@@ -169,8 +169,8 @@ export function organizationPageMeta(
   const descriptions = {
     school: `${organization.name}に在籍記録のある選手${playerCount}人の進路（大学・クラブ）と経歴を、出典とともに掲載しています。`,
     club: currentCount
-      ? `${organization.name}の現在の所属選手${currentCount}人と、過去に所属した選手を含む計${playerCount}人の出身校・経歴を、出典とともに掲載しています。`
-      : `${organization.name}に所属記録のある選手${playerCount}人の出身校・経歴を、出典とともに掲載しています。`,
+      ? `${organization.name}の現在の所属選手${currentCount}人と、過去に在籍した選手${playerCount - currentCount}人の出身校・経歴を、出典とともに掲載しています。`
+      : `${organization.name}に過去に在籍した選手${playerCount}人の出身校・経歴を、出典とともに掲載しています。`,
     unknown: `${organization.name}に在籍記録のある選手${playerCount}人の経歴を、出典とともに掲載しています。`,
   };
   const summary = highlights ? `${highlights}。` : '';
