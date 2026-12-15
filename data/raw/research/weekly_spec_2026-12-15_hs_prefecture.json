@@ -1,0 +1,1886 @@
+{
+ "batch": "054",
+ "sprint": "039",
+ "date": "2026-12-15",
+ "prefix": "B54W1",
+ "title": "高校の所在都道府県（文部科学省 学校コード）",
+ "tier": "Tier 1・Tier 2",
+ "tier_reason": "校名が一覧と同じ学校はTier 1、表記の違い（略記・県立の有無・学校法人名・承認済みの現在の名称など）で一致させた学校はTier 2",
+ "sources": {
+  "east": {
+   "title": "文部科学省 学校コード一覧（令和8年5月1日時点・暫定版）東日本 csv形式(1)(2)",
+   "publisher": "文部科学省",
+   "url": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html"
+  },
+  "west": {
+   "title": "文部科学省 学校コード一覧（令和8年5月1日時点・暫定版）西日本 csv形式",
+   "publisher": "文部科学省",
+   "url": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html"
+  }
+ },
+ "new_persons": [],
+ "new_orgs": [],
+ "careers": [],
+ "corrections": [],
+ "person_facts": [],
+ "career_facts": [],
+ "org_facts": [
+  {
+   "organization_id": "ORG000010",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140313000162「福岡第一高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000119",
+   "field": "prefecture",
+   "value": "京都府",
+   "source": "west",
+   "locator": "学校コード D126310000193「洛南高等学校」> 都道府県番号・学校所在地（京都府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000120",
+   "field": "prefecture",
+   "value": "福井県",
+   "source": "east",
+   "locator": "学校コード D118310000013「北陸高等学校」> 都道府県番号・学校所在地（福井県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000123",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114313000066「桐光学園高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：「高校」の略記）"
+  },
+  {
+   "organization_id": "ORG000125",
+   "field": "prefecture",
+   "value": "長崎県",
+   "source": "west",
+   "locator": "学校コード D142210000024「長崎県立長崎西高等学校」> 都道府県番号・学校所在地（長崎県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000126",
+   "field": "prefecture",
+   "value": "沖縄県",
+   "source": "west",
+   "locator": "学校コード D147232700017「沖縄県立北中城高等学校」> 都道府県番号・学校所在地（沖縄県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000127",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140313000135「福岡大学附属大濠高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000131",
+   "field": "prefecture",
+   "value": "三重県",
+   "source": "east",
+   "locator": "学校コード D124210050132「三重県立四日市工業高等学校」> 都道府県番号・学校所在地（三重県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000133",
+   "field": "prefecture",
+   "value": "宮城県",
+   "source": "east",
+   "locator": "学校コード D104221010016「仙台市立仙台高等学校」> 都道府県番号・学校所在地（宮城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000134",
+   "field": "prefecture",
+   "value": "茨城県",
+   "source": "east",
+   "locator": "学校コード D108320300011「学校法人土浦日本大学学園土浦日本大学高等学校」> 都道府県番号・学校所在地（茨城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：一覧は校名の前に学校法人名）"
+  },
+  {
+   "organization_id": "ORG000146",
+   "field": "prefecture",
+   "value": "秋田県",
+   "source": "east",
+   "locator": "学校コード D105320159043「ノースアジア大学明桜高等学校」> 都道府県番号・学校所在地（秋田県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：承認済みの現在の名称で一致）"
+  },
+  {
+   "organization_id": "ORG000147",
+   "field": "prefecture",
+   "value": "宮城県",
+   "source": "east",
+   "locator": "学校コード D104391010044「仙台大学附属明成高等学校」> 都道府県番号・学校所在地（宮城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：承認済みの現在の名称で一致）"
+  },
+  {
+   "organization_id": "ORG000151",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101223100016「北海道恵庭南高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000154",
+   "field": "prefecture",
+   "value": "佐賀県",
+   "source": "west",
+   "locator": "学校コード D141290000036「佐賀県立佐賀北高等学校」> 都道府県番号・学校所在地（佐賀県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000156",
+   "field": "prefecture",
+   "value": "香川県",
+   "source": "west",
+   "locator": "学校コード D137320400015「尽誠学園高等学校」> 都道府県番号・学校所在地（香川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000159",
+   "field": "prefecture",
+   "value": "秋田県",
+   "source": "east",
+   "locator": "学校コード D105220256387「秋田県立能代工業高等学校」> 都道府県番号・学校所在地（秋田県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致、2021-05-27廃止）"
+  },
+  {
+   "organization_id": "ORG000165",
+   "field": "prefecture",
+   "value": "富山県",
+   "source": "east",
+   "locator": "学校コード D116320156034「富山第一高等学校」> 都道府県番号・学校所在地（富山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：「高校」の略記）"
+  },
+  {
+   "organization_id": "ORG000167",
+   "field": "prefecture",
+   "value": "山口県",
+   "source": "west",
+   "locator": "学校コード D135210000283「山口県立豊浦高等学校」> 都道府県番号・学校所在地（山口県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000170",
+   "field": "prefecture",
+   "value": "静岡県",
+   "source": "east",
+   "locator": "学校コード D122310000053「飛龍高等学校」> 都道府県番号・学校所在地（静岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000192",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "east",
+   "locator": "学校コード D115322700014「開志国際高等学校」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000194",
+   "field": "prefecture",
+   "value": "宮崎県",
+   "source": "west",
+   "locator": "学校コード D145320359098「延岡学園高等学校」> 都道府県番号・学校所在地（宮崎県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000195",
+   "field": "prefecture",
+   "value": "京都府",
+   "source": "west",
+   "locator": "学校コード D126310000077「東山高等学校」> 都道府県番号・学校所在地（京都府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000204",
+   "field": "prefecture",
+   "value": "静岡県",
+   "source": "east",
+   "locator": "学校コード D122310000320「藤枝明誠高等学校」> 都道府県番号・学校所在地（静岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000209",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113320100061「八王子学園八王子高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000211",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "east",
+   "locator": "学校コード D112210001261「船橋市立船橋高等学校」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000213",
+   "field": "prefecture",
+   "value": "愛知県",
+   "source": "east",
+   "locator": "学校コード D123310000114「中部大学第一高等学校」> 都道府県番号・学校所在地（愛知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000215",
+   "field": "prefecture",
+   "value": "群馬県",
+   "source": "east",
+   "locator": "学校コード D110310000020「前橋育英高等学校」> 都道府県番号・学校所在地（群馬県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000216",
+   "field": "prefecture",
+   "value": "埼玉県",
+   "source": "east",
+   "locator": "学校コード D111321800019「正智深谷高等学校」> 都道府県番号・学校所在地（埼玉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000217",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "east",
+   "locator": "学校コード D115320200013「帝京長岡高等学校」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000218",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128310000306「報徳学園高等学校」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000219",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127310000673「大阪桐蔭高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000220",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127310000548「近畿大学附属高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000230",
+   "field": "prefecture",
+   "value": "宮城県",
+   "source": "east",
+   "locator": "学校コード D104214060010「宮城県利府高等学校」> 都道府県番号・学校所在地（宮城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000232",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113310500184「日本大学豊山高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000233",
+   "field": "prefecture",
+   "value": "福島県",
+   "source": "east",
+   "locator": "学校コード D107220160095「福島県立福島南高等学校」> 都道府県番号・学校所在地（福島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000234",
+   "field": "prefecture",
+   "value": "栃木県",
+   "source": "east",
+   "locator": "学校コード D109210000061「栃木県立宇都宮工業高等学校」> 都道府県番号・学校所在地（栃木県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000235",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114320700019「アレセイア湘南高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000237",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114315000052「東海大学付属相模高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000240",
+   "field": "prefecture",
+   "value": "石川県",
+   "source": "east",
+   "locator": "学校コード D117320100058「北陸学院高等学校」> 都道府県番号・学校所在地（石川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000241",
+   "field": "prefecture",
+   "value": "静岡県",
+   "source": "east",
+   "locator": "学校コード D122310000044「沼津中央高等学校」> 都道府県番号・学校所在地（静岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000242",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113311500048「國學院大學久我山高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000243",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101310600123「東海大学付属札幌高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000246",
+   "field": "prefecture",
+   "value": "埼玉県",
+   "source": "east",
+   "locator": "学校コード D111210001048「埼玉県立越谷西高等学校」> 都道府県番号・学校所在地（埼玉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000248",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140210000222「福岡県立北筑高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000249",
+   "field": "prefecture",
+   "value": "沖縄県",
+   "source": "west",
+   "locator": "学校コード D147221300014「沖縄県立石川高等学校」> 都道府県番号・学校所在地（沖縄県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000251",
+   "field": "prefecture",
+   "value": "茨城県",
+   "source": "east",
+   "locator": "学校コード D108322000029「学校法人温習塾つくば秀英高等学校」> 都道府県番号・学校所在地（茨城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：一覧は校名の前に学校法人名）"
+  },
+  {
+   "organization_id": "ORG000254",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113311400012「実践学園高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000255",
+   "field": "prefecture",
+   "value": "青森県",
+   "source": "east",
+   "locator": "学校コード D102310000093「八戸学院光星高等学校」> 都道府県番号・学校所在地（青森県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000258",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114310000179「横浜清風高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000260",
+   "field": "prefecture",
+   "value": "群馬県",
+   "source": "east",
+   "locator": "学校コード D110210000022「群馬県立高崎高等学校」> 都道府県番号・学校所在地（群馬県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000261",
+   "field": "prefecture",
+   "value": "岩手県",
+   "source": "east",
+   "locator": "学校コード D103210000067「岩手県立盛岡南高等学校」> 都道府県番号・学校所在地（岩手県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致、2025-05-01廃止）"
+  },
+  {
+   "organization_id": "ORG000262",
+   "field": "prefecture",
+   "value": "埼玉県",
+   "source": "east",
+   "locator": "学校コード D111346400010「昌平高等学校」> 都道府県番号・学校所在地（埼玉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000263",
+   "field": "prefecture",
+   "value": "山形県",
+   "source": "east",
+   "locator": "学校コード D106220150034「山形県立山形南高等学校」> 都道府県番号・学校所在地（山形県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000264",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127310000334「大阪学院大学高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000265",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127210001102「大阪府立淀川工科高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000266",
+   "field": "prefecture",
+   "value": "岐阜県",
+   "source": "east",
+   "locator": "学校コード D121320100025「富田高等学校」> 都道府県番号・学校所在地（岐阜県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「私立」を前に付けた表記）"
+  },
+  {
+   "organization_id": "ORG000269",
+   "field": "prefecture",
+   "value": "広島県",
+   "source": "west",
+   "locator": "学校コード D134310000031「広陵高等学校」> 都道府県番号・学校所在地（広島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000270",
+   "field": "prefecture",
+   "value": "徳島県",
+   "source": "west",
+   "locator": "学校コード D136220100020「徳島県立城南高等学校」> 都道府県番号・学校所在地（徳島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000271",
+   "field": "prefecture",
+   "value": "沖縄県",
+   "source": "west",
+   "locator": "学校コード D147221200024「沖縄県立豊見城高等学校」> 都道府県番号・学校所在地（沖縄県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「県立」の表記なし）"
+  },
+  {
+   "organization_id": "ORG000272",
+   "field": "prefecture",
+   "value": "沖縄県",
+   "source": "west",
+   "locator": "学校コード D147320100025「興南高等学校」> 都道府県番号・学校所在地（沖縄県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000274",
+   "field": "prefecture",
+   "value": "岡山県",
+   "source": "west",
+   "locator": "学校コード D133310000023「岡山商科大学附属高等学校」> 都道府県番号・学校所在地（岡山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000275",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "east",
+   "locator": "学校コード D112210001298「柏市立柏高等学校」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000276",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101310600114「北海道文教大学附属高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000277",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113311900044「帝京高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「東京都私立」を前に付けた表記）"
+  },
+  {
+   "organization_id": "ORG000283",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113311200149「世田谷学園高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000284",
+   "field": "prefecture",
+   "value": "富山県",
+   "source": "east",
+   "locator": "学校コード D116234350013「富山県立泊高等学校」> 都道府県番号・学校所在地（富山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致、2022-05-01廃止）"
+  },
+  {
+   "organization_id": "ORG000286",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127310000771「関西大学北陽高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000287",
+   "field": "prefecture",
+   "value": "埼玉県",
+   "source": "east",
+   "locator": "学校コード D111210001057「埼玉県立大宮東高等学校」> 都道府県番号・学校所在地（埼玉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000288",
+   "field": "prefecture",
+   "value": "岩手県",
+   "source": "east",
+   "locator": "学校コード D103210000389「岩手県立一関工業高等学校」> 都道府県番号・学校所在地（岩手県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000289",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "east",
+   "locator": "学校コード D112310000493「東海大学付属浦安高等学校」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000290",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "east",
+   "locator": "学校コード D112210001289「習志野市立習志野高等学校」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000291",
+   "field": "prefecture",
+   "value": "長野県",
+   "source": "east",
+   "locator": "学校コード D120321700019「佐久長聖高等学校」> 都道府県番号・学校所在地（長野県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000292",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114236410018「神奈川県立山北高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000293",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113310500095「東洋大学京北高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：承認済みの現在の名称で一致）"
+  },
+  {
+   "organization_id": "ORG000297",
+   "field": "prefecture",
+   "value": "長野県",
+   "source": "east",
+   "locator": "学校コード D120321400012「東海大学付属諏訪高等学校」> 都道府県番号・学校所在地（長野県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000300",
+   "field": "prefecture",
+   "value": "高知県",
+   "source": "west",
+   "locator": "学校コード D139310000072「明徳義塾高等学校」> 都道府県番号・学校所在地（高知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000302",
+   "field": "prefecture",
+   "value": "宮城県",
+   "source": "east",
+   "locator": "学校コード D104391010053「東北高等学校」> 都道府県番号・学校所在地（宮城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000306",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "east",
+   "locator": "学校コード D112210000208「千葉県立幕張総合高等学校」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000316",
+   "field": "prefecture",
+   "value": "滋賀県",
+   "source": "west",
+   "locator": "学校コード D125320600017「光泉カトリック高等学校」> 都道府県番号・学校所在地（滋賀県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：承認済みの現在の名称で一致）"
+  },
+  {
+   "organization_id": "ORG000317",
+   "field": "prefecture",
+   "value": "岩手県",
+   "source": "east",
+   "locator": "学校コード D103210000664「盛岡市立高等学校」> 都道府県番号・学校所在地（岩手県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000318",
+   "field": "prefecture",
+   "value": "広島県",
+   "source": "west",
+   "locator": "学校コード D134210000015「広島県立広島皆実高等学校」> 都道府県番号・学校所在地（広島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「県立」の表記なし）"
+  },
+  {
+   "organization_id": "ORG000326",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "east",
+   "locator": "学校コード D112210000841「千葉県立八千代高等学校」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000327",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140310000122「折尾愛真高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000331",
+   "field": "prefecture",
+   "value": "石川県",
+   "source": "east",
+   "locator": "学校コード D117320100012「金沢高等学校」> 都道府県番号・学校所在地（石川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000332",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "east",
+   "locator": "学校コード D115220200042「新潟県立長岡工業高等学校」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000333",
+   "field": "prefecture",
+   "value": "宮城県",
+   "source": "east",
+   "locator": "学校コード D104391050027「東北生活文化大学高等学校」> 都道府県番号・学校所在地（宮城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000338",
+   "field": "prefecture",
+   "value": "愛知県",
+   "source": "east",
+   "locator": "学校コード D123310000132「至学館高等学校」> 都道府県番号・学校所在地（愛知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000339",
+   "field": "prefecture",
+   "value": "鳥取県",
+   "source": "west",
+   "locator": "学校コード D131210000018「鳥取県立鳥取東高等学校」> 都道府県番号・学校所在地（鳥取県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000341",
+   "field": "prefecture",
+   "value": "佐賀県",
+   "source": "west",
+   "locator": "学校コード D141290000027「佐賀県立佐賀東高等学校」> 都道府県番号・学校所在地（佐賀県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「県立」の表記なし）"
+  },
+  {
+   "organization_id": "ORG000342",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128210001361「兵庫県立淡路三原高等学校」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000347",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140321700015「九州産業大学付属九州産業高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000348",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "east",
+   "locator": "学校コード D115210000072「新潟県立新潟商業高等学校」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000349",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140213000137「福岡市立福岡西陵高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000350",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128210001370「神戸市立葺合高等学校」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000352",
+   "field": "prefecture",
+   "value": "長崎県",
+   "source": "west",
+   "locator": "学校コード D142210000015「長崎県立長崎東高等学校」> 都道府県番号・学校所在地（長崎県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「県立」の表記なし）"
+  },
+  {
+   "organization_id": "ORG000353",
+   "field": "prefecture",
+   "value": "福井県",
+   "source": "east",
+   "locator": "学校コード D118210000177「福井県立福井商業高等学校」> 都道府県番号・学校所在地（福井県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000357",
+   "field": "prefecture",
+   "value": "静岡県",
+   "source": "east",
+   "locator": "学校コード D122310000268「静岡学園高等学校」> 都道府県番号・学校所在地（静岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000358",
+   "field": "prefecture",
+   "value": "栃木県",
+   "source": "east",
+   "locator": "学校コード D109310000041「宇都宮短期大学附属高等学校」> 都道府県番号・学校所在地（栃木県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000359",
+   "field": "prefecture",
+   "value": "群馬県",
+   "source": "east",
+   "locator": "学校コード D110310000057「桐生第一高等学校」> 都道府県番号・学校所在地（群馬県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000363",
+   "field": "prefecture",
+   "value": "長野県",
+   "source": "east",
+   "locator": "学校コード D120320200052「松本第一高等学校」> 都道府県番号・学校所在地（長野県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000364",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101320200108「函館大学付属有斗高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000365",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101363700103「白樺学園高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000366",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113310300015「麻布高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000367",
+   "field": "prefecture",
+   "value": "山形県",
+   "source": "east",
+   "locator": "学校コード D106320351011「羽黒高等学校」> 都道府県番号・学校所在地（山形県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000368",
+   "field": "prefecture",
+   "value": "埼玉県",
+   "source": "east",
+   "locator": "学校コード D111321500012「西武学園文理高等学校」> 都道府県番号・学校所在地（埼玉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000369",
+   "field": "prefecture",
+   "value": "宮崎県",
+   "source": "west",
+   "locator": "学校コード D145220560175「宮崎県立小林高等学校」> 都道府県番号・学校所在地（宮崎県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000374",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140320300048「祐誠高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000375",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127210001344「大阪府立桜宮高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは設置者の表記なし（2022年に大阪市立から府立へ移管））"
+  },
+  {
+   "organization_id": "ORG000378",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128310000315「関西学院高等部」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：一覧の名称は「高等部」）"
+  },
+  {
+   "organization_id": "ORG000379",
+   "field": "prefecture",
+   "value": "沖縄県",
+   "source": "west",
+   "locator": "学校コード D147220100054「沖縄県立小禄高等学校」> 都道府県番号・学校所在地（沖縄県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000380",
+   "field": "prefecture",
+   "value": "福島県",
+   "source": "east",
+   "locator": "学校コード D107220460074「福島県立湯本高等学校」> 都道府県番号・学校所在地（福島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致、2022-05-01廃止）"
+  },
+  {
+   "organization_id": "ORG000383",
+   "field": "prefecture",
+   "value": "富山県",
+   "source": "east",
+   "locator": "学校コード D116220250031「富山県立高岡工芸高等学校」> 都道府県番号・学校所在地（富山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「県立」の表記なし）"
+  },
+  {
+   "organization_id": "ORG000384",
+   "field": "prefecture",
+   "value": "福島県",
+   "source": "east",
+   "locator": "学校コード D107220260049「福島県立若松商業高等学校」> 都道府県番号・学校所在地（福島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000387",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101320500114「海星学院高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000389",
+   "field": "prefecture",
+   "value": "茨城県",
+   "source": "east",
+   "locator": "学校コード D108222400018「茨城県立守谷高等学校」> 都道府県番号・学校所在地（茨城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「県立」の表記なし）"
+  },
+  {
+   "organization_id": "ORG000390",
+   "field": "prefecture",
+   "value": "佐賀県",
+   "source": "west",
+   "locator": "学校コード D141290000045「佐賀県立唐津東高等学校」> 都道府県番号・学校所在地（佐賀県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000391",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113310800029「中央学院大学中央高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000392",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140320700017「柳川高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000393",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140313000215「中村学園三陽高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000396",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101322800108「クラーク記念国際高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000399",
+   "field": "prefecture",
+   "value": "岐阜県",
+   "source": "east",
+   "locator": "学校コード D121242100012「岐阜県立岐阜農林高等学校」> 都道府県番号・学校所在地（岐阜県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000401",
+   "field": "prefecture",
+   "value": "広島県",
+   "source": "west",
+   "locator": "学校コード D134310000219「如水館高等学校」> 都道府県番号・学校所在地（広島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000402",
+   "field": "prefecture",
+   "value": "鹿児島県",
+   "source": "west",
+   "locator": "学校コード D146210000208「鹿児島県立川内高等学校」> 都道府県番号・学校所在地（鹿児島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000403",
+   "field": "prefecture",
+   "value": "茨城県",
+   "source": "east",
+   "locator": "学校コード D108220100060「茨城県立水戸商業高等学校」> 都道府県番号・学校所在地（茨城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000405",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "east",
+   "locator": "学校コード D112310000439「八千代松陰高等学校」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000406",
+   "field": "prefecture",
+   "value": "愛媛県",
+   "source": "west",
+   "locator": "学校コード D138320100053「新田高等学校」> 都道府県番号・学校所在地（愛媛県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000407",
+   "field": "prefecture",
+   "value": "愛知県",
+   "source": "east",
+   "locator": "学校コード D123310000454「安城学園高等学校」> 都道府県番号・学校所在地（愛知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000408",
+   "field": "prefecture",
+   "value": "千葉県",
+   "source": "east",
+   "locator": "学校コード D112310000386「日本体育大学柏高等学校」> 都道府県番号・学校所在地（千葉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000409",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114310000204「横浜高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000417",
+   "field": "prefecture",
+   "value": "石川県",
+   "source": "east",
+   "locator": "学校コード D117320100021「金沢学院大学附属高等学校」> 都道府県番号・学校所在地（石川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000422",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128210000914「兵庫県立尼崎小田高等学校」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000426",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "east",
+   "locator": "学校コード D115221000015「新潟県立十日町高等学校」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000431",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113321500038「NHK学園高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000432",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101320400106「旭川志峯高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：承認済みの現在の名称で一致）"
+  },
+  {
+   "organization_id": "ORG000437",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113310400050「保善高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000438",
+   "field": "prefecture",
+   "value": "宮崎県",
+   "source": "west",
+   "locator": "学校コード D145220160026「宮崎県立宮崎工業高等学校」> 都道府県番号・学校所在地（宮崎県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000439",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127310000888「大阪商業大学高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000440",
+   "field": "prefecture",
+   "value": "富山県",
+   "source": "east",
+   "locator": "学校コード D116320256015「学校法人高岡第一学園高岡第一高等学校」> 都道府県番号・学校所在地（富山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：一覧は校名の前に学校法人名）"
+  },
+  {
+   "organization_id": "ORG000442",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128310000397「甲南高等学校」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000443",
+   "field": "prefecture",
+   "value": "鳥取県",
+   "source": "west",
+   "locator": "学校コード D131310000025「鳥取城北高等学校」> 都道府県番号・学校所在地（鳥取県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000445",
+   "field": "prefecture",
+   "value": "東京都",
+   "source": "east",
+   "locator": "学校コード D113299907062「東京都立日野高等学校」> 都道府県番号・学校所在地（東京都）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000447",
+   "field": "prefecture",
+   "value": "愛媛県",
+   "source": "west",
+   "locator": "学校コード D138220100073「愛媛県立松山工業高等学校」> 都道府県番号・学校所在地（愛媛県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000448",
+   "field": "prefecture",
+   "value": "徳島県",
+   "source": "west",
+   "locator": "学校コード D136220100011「徳島県立城東高等学校」> 都道府県番号・学校所在地（徳島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000450",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "east",
+   "locator": "学校コード D115310000025「北越高等学校」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000452",
+   "field": "prefecture",
+   "value": "滋賀県",
+   "source": "west",
+   "locator": "学校コード D125220100078「滋賀県立瀬田工業高等学校」> 都道府県番号・学校所在地（滋賀県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000453",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140222000012「福岡県立宗像高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000456",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128310000137「彩星工科高等学校」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：承認済みの現在の名称で一致）"
+  },
+  {
+   "organization_id": "ORG000457",
+   "field": "prefecture",
+   "value": "広島県",
+   "source": "west",
+   "locator": "学校コード D134310000184「呉港高等学校」> 都道府県番号・学校所在地（広島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：「高校」の略記）"
+  },
+  {
+   "organization_id": "ORG000459",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101323400100「札幌日本大学高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000462",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101210100031「市立札幌旭丘高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：一覧の表記は「市立札幌旭丘」（Masterは「北海道札幌旭丘」））"
+  },
+  {
+   "organization_id": "ORG000464",
+   "field": "prefecture",
+   "value": "愛媛県",
+   "source": "west",
+   "locator": "学校コード D138320200034「今治精華高等学校」> 都道府県番号・学校所在地（愛媛県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000467",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114313000020「法政大学第二高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000468",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140220400021「福岡県立直方高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000469",
+   "field": "prefecture",
+   "value": "熊本県",
+   "source": "west",
+   "locator": "学校コード D143310000012「九州学院高等学校」> 都道府県番号・学校所在地（熊本県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000470",
+   "field": "prefecture",
+   "value": "鹿児島県",
+   "source": "west",
+   "locator": "学校コード D146210000486「鹿児島市立鹿児島商業高等学校」> 都道府県番号・学校所在地（鹿児島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000471",
+   "field": "prefecture",
+   "value": "山形県",
+   "source": "east",
+   "locator": "学校コード D106320151031「日本大学山形高等学校」> 都道府県番号・学校所在地（山形県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000474",
+   "field": "prefecture",
+   "value": "富山県",
+   "source": "east",
+   "locator": "学校コード D116220150078「富山県立富山工業高等学校」> 都道府県番号・学校所在地（富山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000475",
+   "field": "prefecture",
+   "value": "高知県",
+   "source": "west",
+   "locator": "学校コード D139310000063「高知中央高等学校」> 都道府県番号・学校所在地（高知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000476",
+   "field": "prefecture",
+   "value": "大分県",
+   "source": "west",
+   "locator": "学校コード D144210000264「大分県立大分豊府高等学校」> 都道府県番号・学校所在地（大分県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000477",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128310000164「育英高等学校」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000484",
+   "field": "prefecture",
+   "value": "茨城県",
+   "source": "east",
+   "locator": "学校コード D108220100015「茨城県立水戸第一高等学校」> 都道府県番号・学校所在地（茨城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000503",
+   "field": "prefecture",
+   "value": "石川県",
+   "source": "east",
+   "locator": "学校コード D117220100112「金沢市立工業高等学校」> 都道府県番号・学校所在地（石川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000517",
+   "field": "prefecture",
+   "value": "長崎県",
+   "source": "west",
+   "locator": "学校コード D142310000120「西海学園高等学校」> 都道府県番号・学校所在地（長崎県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000728",
+   "field": "prefecture",
+   "value": "岩手県",
+   "source": "east",
+   "locator": "学校コード D103210000272「岩手県立黒沢尻工業高等学校」> 都道府県番号・学校所在地（岩手県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000730",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114221210021「神奈川県立厚木東高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致、2024-05-01廃止）"
+  },
+  {
+   "organization_id": "ORG000731",
+   "field": "prefecture",
+   "value": "山口県",
+   "source": "west",
+   "locator": "学校コード D135310000129「誠英高等学校」> 都道府県番号・学校所在地（山口県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000732",
+   "field": "prefecture",
+   "value": "熊本県",
+   "source": "west",
+   "locator": "学校コード D143310000067「東海大学付属熊本星翔高等学校」> 都道府県番号・学校所在地（熊本県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000733",
+   "field": "prefecture",
+   "value": "栃木県",
+   "source": "east",
+   "locator": "学校コード D109310000023「文星芸術大学附属高等学校」> 都道府県番号・学校所在地（栃木県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000734",
+   "field": "prefecture",
+   "value": "香川県",
+   "source": "west",
+   "locator": "学校コード D137320100027「高松中央高等学校」> 都道府県番号・学校所在地（香川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000735",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140313000055「九州産業大学付属九州高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000736",
+   "field": "prefecture",
+   "value": "鹿児島県",
+   "source": "west",
+   "locator": "学校コード D146210000299「鹿児島県立加治木工業高等学校」> 都道府県番号・学校所在地（鹿児島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：Masterは「県立」の表記なし）"
+  },
+  {
+   "organization_id": "ORG000738",
+   "field": "prefecture",
+   "value": "愛知県",
+   "source": "east",
+   "locator": "学校コード D123310000212「名古屋大谷高等学校」> 都道府県番号・学校所在地（愛知県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000741",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127310000879「大商学園高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000742",
+   "field": "prefecture",
+   "value": "静岡県",
+   "source": "east",
+   "locator": "学校コード D122310000366「浜松開誠館高等学校」> 都道府県番号・学校所在地（静岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000743",
+   "field": "prefecture",
+   "value": "徳島県",
+   "source": "west",
+   "locator": "学校コード D136220100100「徳島市立高等学校」> 都道府県番号・学校所在地（徳島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000744",
+   "field": "prefecture",
+   "value": "兵庫県",
+   "source": "west",
+   "locator": "学校コード D128210000889「兵庫県立川西緑台高等学校」> 都道府県番号・学校所在地（兵庫県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000746",
+   "field": "prefecture",
+   "value": "福島県",
+   "source": "east",
+   "locator": "学校コード D107220160059「福島県立福島工業高等学校」> 都道府県番号・学校所在地（福島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（表記の違い：「高校」の略記・「県立」の表記なし）"
+  },
+  {
+   "organization_id": "ORG000748",
+   "field": "prefecture",
+   "value": "新潟県",
+   "source": "east",
+   "locator": "学校コード D115220200024「新潟県立長岡大手高等学校」> 都道府県番号・学校所在地（新潟県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000749",
+   "field": "prefecture",
+   "value": "福島県",
+   "source": "east",
+   "locator": "学校コード D107320361027「日本大学東北高等学校」> 都道府県番号・学校所在地（福島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000750",
+   "field": "prefecture",
+   "value": "静岡県",
+   "source": "east",
+   "locator": "学校コード D122210000331「静岡県立清水東高等学校」> 都道府県番号・学校所在地（静岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000751",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127210000318「大阪府立八尾高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000754",
+   "field": "prefecture",
+   "value": "青森県",
+   "source": "east",
+   "locator": "学校コード D102210000040「青森県立弘前高等学校」> 都道府県番号・学校所在地（青森県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000757",
+   "field": "prefecture",
+   "value": "福岡県",
+   "source": "west",
+   "locator": "学校コード D140213000093「福岡市立福翔高等学校」> 都道府県番号・学校所在地（福岡県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000758",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114210010295「神奈川県立霧が丘高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000759",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127210000416「大阪府立岸和田高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000760",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101221700032「北海道大麻高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000761",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127210000639「大阪府立豊島高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000762",
+   "field": "prefecture",
+   "value": "神奈川県",
+   "source": "east",
+   "locator": "学校コード D114320100042「横須賀学院高等学校」> 都道府県番号・学校所在地（神奈川県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000763",
+   "field": "prefecture",
+   "value": "茨城県",
+   "source": "east",
+   "locator": "学校コード D108221700035「茨城県立取手松陽高等学校」> 都道府県番号・学校所在地（茨城県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000765",
+   "field": "prefecture",
+   "value": "埼玉県",
+   "source": "east",
+   "locator": "学校コード D111210000049「埼玉県立春日部高等学校」> 都道府県番号・学校所在地（埼玉県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000766",
+   "field": "prefecture",
+   "value": "宮崎県",
+   "source": "west",
+   "locator": "学校コード D145220260123「宮崎県立都城農業高等学校」> 都道府県番号・学校所在地（宮崎県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000767",
+   "field": "prefecture",
+   "value": "栃木県",
+   "source": "east",
+   "locator": "学校コード D109310000014「作新学院高等学校」> 都道府県番号・学校所在地（栃木県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000768",
+   "field": "prefecture",
+   "value": "沖縄県",
+   "source": "west",
+   "locator": "学校コード D147221100025「沖縄県立美来工科高等学校」> 都道府県番号・学校所在地（沖縄県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000770",
+   "field": "prefecture",
+   "value": "島根県",
+   "source": "west",
+   "locator": "学校コード D132220100051「島根県立松江東高等学校」> 都道府県番号・学校所在地（島根県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000774",
+   "field": "prefecture",
+   "value": "群馬県",
+   "source": "east",
+   "locator": "学校コード D110310000066「樹徳高等学校」> 都道府県番号・学校所在地（群馬県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000778",
+   "field": "prefecture",
+   "value": "大阪府",
+   "source": "west",
+   "locator": "学校コード D127210000951「大阪府立山田高等学校」> 都道府県番号・学校所在地（大阪府）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000781",
+   "field": "prefecture",
+   "value": "群馬県",
+   "source": "east",
+   "locator": "学校コード D110210000530「群馬県立太田工業高等学校」> 都道府県番号・学校所在地（群馬県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000782",
+   "field": "prefecture",
+   "value": "福島県",
+   "source": "east",
+   "locator": "学校コード D107242160017「福島県立坂下高等学校」> 都道府県番号・学校所在地（福島県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致、2022-05-01廃止）"
+  },
+  {
+   "organization_id": "ORG000783",
+   "field": "prefecture",
+   "value": "北海道",
+   "source": "east",
+   "locator": "学校コード D101310300126「札幌光星高等学校」> 都道府県番号・学校所在地（北海道）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000784",
+   "field": "prefecture",
+   "value": "岡山県",
+   "source": "west",
+   "locator": "学校コード D133210000070「岡山県立倉敷青陵高等学校」> 都道府県番号・学校所在地（岡山県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000786",
+   "field": "prefecture",
+   "value": "岐阜県",
+   "source": "east",
+   "locator": "学校コード D121321100014「美濃加茂高等学校」> 都道府県番号・学校所在地（岐阜県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  },
+  {
+   "organization_id": "ORG000787",
+   "field": "prefecture",
+   "value": "滋賀県",
+   "source": "west",
+   "locator": "学校コード D125220600028「滋賀県立草津高等学校」> 都道府県番号・学校所在地（滋賀県）",
+   "summary": "文部科学省 学校コード一覧の学校所在地（校名が一致）"
+  }
+ ],
+ "tier_by_org": {
+  "ORG000010": "Tier 1",
+  "ORG000119": "Tier 1",
+  "ORG000120": "Tier 1",
+  "ORG000123": "Tier 2",
+  "ORG000125": "Tier 1",
+  "ORG000126": "Tier 1",
+  "ORG000127": "Tier 1",
+  "ORG000131": "Tier 1",
+  "ORG000133": "Tier 1",
+  "ORG000134": "Tier 2",
+  "ORG000146": "Tier 2",
+  "ORG000147": "Tier 2",
+  "ORG000151": "Tier 1",
+  "ORG000154": "Tier 1",
+  "ORG000156": "Tier 1",
+  "ORG000159": "Tier 1",
+  "ORG000165": "Tier 2",
+  "ORG000167": "Tier 1",
+  "ORG000170": "Tier 1",
+  "ORG000192": "Tier 1",
+  "ORG000194": "Tier 1",
+  "ORG000195": "Tier 1",
+  "ORG000204": "Tier 1",
+  "ORG000209": "Tier 1",
+  "ORG000211": "Tier 1",
+  "ORG000213": "Tier 1",
+  "ORG000215": "Tier 1",
+  "ORG000216": "Tier 1",
+  "ORG000217": "Tier 1",
+  "ORG000218": "Tier 1",
+  "ORG000219": "Tier 1",
+  "ORG000220": "Tier 1",
+  "ORG000230": "Tier 1",
+  "ORG000232": "Tier 1",
+  "ORG000233": "Tier 1",
+  "ORG000234": "Tier 1",
+  "ORG000235": "Tier 1",
+  "ORG000237": "Tier 1",
+  "ORG000240": "Tier 1",
+  "ORG000241": "Tier 1",
+  "ORG000242": "Tier 1",
+  "ORG000243": "Tier 1",
+  "ORG000246": "Tier 1",
+  "ORG000248": "Tier 1",
+  "ORG000249": "Tier 1",
+  "ORG000251": "Tier 2",
+  "ORG000254": "Tier 1",
+  "ORG000255": "Tier 1",
+  "ORG000258": "Tier 1",
+  "ORG000260": "Tier 1",
+  "ORG000261": "Tier 1",
+  "ORG000262": "Tier 1",
+  "ORG000263": "Tier 1",
+  "ORG000264": "Tier 1",
+  "ORG000265": "Tier 1",
+  "ORG000266": "Tier 2",
+  "ORG000269": "Tier 1",
+  "ORG000270": "Tier 1",
+  "ORG000271": "Tier 2",
+  "ORG000272": "Tier 1",
+  "ORG000274": "Tier 1",
+  "ORG000275": "Tier 1",
+  "ORG000276": "Tier 1",
+  "ORG000277": "Tier 2",
+  "ORG000283": "Tier 1",
+  "ORG000284": "Tier 1",
+  "ORG000286": "Tier 1",
+  "ORG000287": "Tier 1",
+  "ORG000288": "Tier 1",
+  "ORG000289": "Tier 1",
+  "ORG000290": "Tier 1",
+  "ORG000291": "Tier 1",
+  "ORG000292": "Tier 1",
+  "ORG000293": "Tier 2",
+  "ORG000297": "Tier 1",
+  "ORG000300": "Tier 1",
+  "ORG000302": "Tier 1",
+  "ORG000306": "Tier 1",
+  "ORG000316": "Tier 2",
+  "ORG000317": "Tier 1",
+  "ORG000318": "Tier 2",
+  "ORG000326": "Tier 1",
+  "ORG000327": "Tier 1",
+  "ORG000331": "Tier 1",
+  "ORG000332": "Tier 1",
+  "ORG000333": "Tier 1",
+  "ORG000338": "Tier 1",
+  "ORG000339": "Tier 1",
+  "ORG000341": "Tier 2",
+  "ORG000342": "Tier 1",
+  "ORG000347": "Tier 1",
+  "ORG000348": "Tier 1",
+  "ORG000349": "Tier 1",
+  "ORG000350": "Tier 1",
+  "ORG000352": "Tier 2",
+  "ORG000353": "Tier 1",
+  "ORG000357": "Tier 1",
+  "ORG000358": "Tier 1",
+  "ORG000359": "Tier 1",
+  "ORG000363": "Tier 1",
+  "ORG000364": "Tier 1",
+  "ORG000365": "Tier 1",
+  "ORG000366": "Tier 1",
+  "ORG000367": "Tier 1",
+  "ORG000368": "Tier 1",
+  "ORG000369": "Tier 1",
+  "ORG000374": "Tier 1",
+  "ORG000375": "Tier 2",
+  "ORG000378": "Tier 2",
+  "ORG000379": "Tier 1",
+  "ORG000380": "Tier 1",
+  "ORG000383": "Tier 2",
+  "ORG000384": "Tier 1",
+  "ORG000387": "Tier 1",
+  "ORG000389": "Tier 2",
+  "ORG000390": "Tier 1",
+  "ORG000391": "Tier 1",
+  "ORG000392": "Tier 1",
+  "ORG000393": "Tier 1",
+  "ORG000396": "Tier 1",
+  "ORG000399": "Tier 1",
+  "ORG000401": "Tier 1",
+  "ORG000402": "Tier 1",
+  "ORG000403": "Tier 1",
+  "ORG000405": "Tier 1",
+  "ORG000406": "Tier 1",
+  "ORG000407": "Tier 1",
+  "ORG000408": "Tier 1",
+  "ORG000409": "Tier 1",
+  "ORG000417": "Tier 1",
+  "ORG000422": "Tier 1",
+  "ORG000426": "Tier 1",
+  "ORG000431": "Tier 1",
+  "ORG000432": "Tier 2",
+  "ORG000437": "Tier 1",
+  "ORG000438": "Tier 1",
+  "ORG000439": "Tier 1",
+  "ORG000440": "Tier 2",
+  "ORG000442": "Tier 1",
+  "ORG000443": "Tier 1",
+  "ORG000445": "Tier 1",
+  "ORG000447": "Tier 1",
+  "ORG000448": "Tier 1",
+  "ORG000450": "Tier 1",
+  "ORG000452": "Tier 1",
+  "ORG000453": "Tier 1",
+  "ORG000456": "Tier 2",
+  "ORG000457": "Tier 2",
+  "ORG000459": "Tier 1",
+  "ORG000462": "Tier 2",
+  "ORG000464": "Tier 1",
+  "ORG000467": "Tier 1",
+  "ORG000468": "Tier 1",
+  "ORG000469": "Tier 1",
+  "ORG000470": "Tier 1",
+  "ORG000471": "Tier 1",
+  "ORG000474": "Tier 1",
+  "ORG000475": "Tier 1",
+  "ORG000476": "Tier 1",
+  "ORG000477": "Tier 1",
+  "ORG000484": "Tier 1",
+  "ORG000503": "Tier 1",
+  "ORG000517": "Tier 1",
+  "ORG000728": "Tier 1",
+  "ORG000730": "Tier 1",
+  "ORG000731": "Tier 1",
+  "ORG000732": "Tier 1",
+  "ORG000733": "Tier 1",
+  "ORG000734": "Tier 1",
+  "ORG000735": "Tier 1",
+  "ORG000736": "Tier 2",
+  "ORG000738": "Tier 1",
+  "ORG000741": "Tier 1",
+  "ORG000742": "Tier 1",
+  "ORG000743": "Tier 1",
+  "ORG000744": "Tier 1",
+  "ORG000746": "Tier 2",
+  "ORG000748": "Tier 1",
+  "ORG000749": "Tier 1",
+  "ORG000750": "Tier 1",
+  "ORG000751": "Tier 1",
+  "ORG000754": "Tier 1",
+  "ORG000757": "Tier 1",
+  "ORG000758": "Tier 1",
+  "ORG000759": "Tier 1",
+  "ORG000760": "Tier 1",
+  "ORG000761": "Tier 1",
+  "ORG000762": "Tier 1",
+  "ORG000763": "Tier 1",
+  "ORG000765": "Tier 1",
+  "ORG000766": "Tier 1",
+  "ORG000767": "Tier 1",
+  "ORG000768": "Tier 1",
+  "ORG000770": "Tier 1",
+  "ORG000774": "Tier 1",
+  "ORG000778": "Tier 1",
+  "ORG000781": "Tier 1",
+  "ORG000782": "Tier 1",
+  "ORG000783": "Tier 1",
+  "ORG000784": "Tier 1",
+  "ORG000786": "Tier 1",
+  "ORG000787": "Tier 1"
+ },
+ "holds": [
+  {
+   "name": "桜丘高等学校",
+   "description": "同名の私立「桜丘高等学校」が東京・愛知・三重に3校あり特定できない",
+   "next_check": "学校公式サイト・自治体の資料で確認"
+  },
+  {
+   "name": "海星高等学校",
+   "description": "同名の私立「海星高等学校」が三重・長崎に2校あり特定できない",
+   "next_check": "学校公式サイト・自治体の資料で確認"
+  },
+  {
+   "name": "高志高等学校",
+   "description": "一覧の「高志高等学校」は福井県立のみ。新潟市立高志の可能性もあり特定できない",
+   "next_check": "学校公式サイト・自治体の資料で確認"
+  },
+  {
+   "name": "新潟市立高志高等学校",
+   "description": "一覧に「新潟市立高志高等学校」はなく「新潟市立高志中等教育学校」のみ",
+   "next_check": "学校公式サイト・自治体の資料で確認"
+  },
+  {
+   "name": "御影工業高等学校",
+   "description": "2020年以降の一覧に見当たらない（閉校・統合の可能性）",
+   "next_check": "学校公式サイト・自治体の資料で確認"
+  },
+  {
+   "name": "神奈川県立秦野南が丘高等学校",
+   "description": "2020年以降の一覧に見当たらない（閉校・統合の可能性）",
+   "next_check": "学校公式サイト・自治体の資料で確認"
+  },
+  {
+   "name": "浜松学院高等学校",
+   "description": "一覧に「浜松学院高等学校」はなく「浜松学院興誠高等学校」のみ",
+   "next_check": "学校公式サイト・自治体の資料で確認"
+  }
+ ]
+}
