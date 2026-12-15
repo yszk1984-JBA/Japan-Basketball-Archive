@@ -1,0 +1,305 @@
+{
+ "batch": "057",
+ "sprint": "042",
+ "date": "2026-12-15",
+ "prefix": "B57W1",
+ "title": "B.ONE週次チェック（2026-12-15）",
+ "tier": "Tier 2",
+ "tier_reason": "新規Personと既存Masterの期間の訂正を含むため（Sprint 025・037と同じ扱い）",
+ "sources": {
+  "p51000389": {
+   "title": "平寿哉 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000389"
+  },
+  "p51000354": {
+   "title": "髙木拓海 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000354"
+  },
+  "p51000575": {
+   "title": "今野海輝 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000575"
+  },
+  "p8708": {
+   "title": "宮田諭 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8708"
+  },
+  "p51079": {
+   "title": "權藤隼斗 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51079"
+  },
+  "p12591": {
+   "title": "ジュフ・伴馬 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=12591"
+  },
+  "matsumoto": {
+   "title": "松本礼太 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000138"
+  },
+  "kagawa_left": {
+   "title": "香川ファイブアローズ 2026-27 退団済の選手一覧",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster/?tab=2&year=2026&club=722&e=%E9%80%80%E5%9B%A3%E6%B8%88&o=sort"
+  }
+ },
+ "new_persons": [
+  {
+   "person_id": "P000714",
+   "name": "平 寿哉",
+   "birth_date": "2005-11-07",
+   "source": "p51000389",
+   "locator": "基本情報 > 生年月日2005年11月7日"
+  },
+  {
+   "person_id": "P000715",
+   "name": "髙木 拓海",
+   "birth_date": "2001-07-04",
+   "source": "p51000354",
+   "locator": "基本情報 > 生年月日2001年7月4日"
+  },
+  {
+   "person_id": "P000716",
+   "name": "今野 海輝",
+   "birth_date": "2003-05-12",
+   "source": "p51000575",
+   "locator": "基本情報 > 生年月日2003年5月12日"
+  },
+  {
+   "person_id": "P000717",
+   "name": "宮田 諭",
+   "birth_date": "1978-01-09",
+   "source": "p8708",
+   "locator": "基本情報 > 生年月日1978年1月9日"
+  },
+  {
+   "person_id": "P000718",
+   "name": "權藤 隼斗",
+   "birth_date": "2004-12-28",
+   "source": "p51079",
+   "locator": "基本情報 > 生年月日2004年12月28日"
+  },
+  {
+   "person_id": "P000719",
+   "name": "ジュフ・伴馬",
+   "birth_date": "1993-09-30",
+   "source": "p12591",
+   "locator": "基本情報 > 生年月日1993年9月30日"
+  }
+ ],
+ "new_orgs": [],
+ "careers": [
+  {
+   "career_id": "C003797",
+   "person_id": "P000714",
+   "organization_id": "ORG000130",
+   "start": "2024",
+   "end": "2026",
+   "source": "p51000389",
+   "locator": "クラブ所属履歴 > 「2024-25 三河」〜「2025-26 三河」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 728に対応）"
+  },
+  {
+   "career_id": "C003798",
+   "person_id": "P000714",
+   "organization_id": "ORG000180",
+   "start": "2026",
+   "end": "",
+   "source": "p51000389",
+   "locator": "クラブ所属履歴 > 「2026-27 FE名古屋」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 717に対応）。2026-27在籍中（B.ONE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003799",
+   "person_id": "P000715",
+   "organization_id": "ORG000142",
+   "start": "2023",
+   "end": "2025",
+   "source": "p51000354",
+   "locator": "クラブ所属履歴 > 「2023-24 大阪」〜「2024-25 大阪」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 700に対応）"
+  },
+  {
+   "career_id": "C003800",
+   "person_id": "P000715",
+   "organization_id": "ORG000171",
+   "start": "2026",
+   "end": "",
+   "source": "p51000354",
+   "locator": "クラブ所属履歴 > 「2026-27 奈良」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 719に対応）。2026-27在籍中（B.ONE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003801",
+   "person_id": "P000716",
+   "organization_id": "ORG000227",
+   "start": "2025",
+   "end": "",
+   "source": "p51000575",
+   "locator": "クラブ所属履歴 > 「2025-26 静岡」〜「2026-27 静岡」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 1637に対応）。2026-27在籍中（B.ONE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003802",
+   "person_id": "P000717",
+   "organization_id": "ORG000090",
+   "start": "2016",
+   "end": "2022",
+   "source": "p8708",
+   "locator": "クラブ所属履歴 > 「2016-17 東京EX」〜「2021-22 横浜EX」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 714に対応）"
+  },
+  {
+   "career_id": "C003803",
+   "person_id": "P000717",
+   "organization_id": "ORG000223",
+   "start": "2022",
+   "end": "",
+   "source": "p8708",
+   "locator": "クラブ所属履歴 > 「2022-23 東京U」〜「2026-27 東京U」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2725に対応）。2026-27在籍中（B.ONE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003804",
+   "person_id": "P000718",
+   "organization_id": "ORG000183",
+   "start": "2025",
+   "end": "2026",
+   "source": "p51079",
+   "locator": "クラブ所属履歴 > 「2025-26 埼玉」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 744に対応）"
+  },
+  {
+   "career_id": "C003805",
+   "person_id": "P000718",
+   "organization_id": "ORG000223",
+   "start": "2026",
+   "end": "",
+   "source": "p51079",
+   "locator": "クラブ所属履歴 > 「2026-27 東京U」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 2725に対応）。2026-27在籍中（B.ONE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003806",
+   "person_id": "P000719",
+   "organization_id": "ORG000122",
+   "start": "2017",
+   "end": "2019",
+   "source": "p12591",
+   "locator": "クラブ所属履歴 > 「2017-18 川崎」〜「2018-19 川崎」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 727に対応）"
+  },
+  {
+   "career_id": "C003807",
+   "person_id": "P000719",
+   "organization_id": "ORG000173",
+   "start": "2019",
+   "end": "2021",
+   "source": "p12591",
+   "locator": "クラブ所属履歴 > 「2019-20 岩手」〜「2020-21 岩手」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 709に対応）"
+  },
+  {
+   "career_id": "C003808",
+   "person_id": "P000719",
+   "organization_id": "ORG000111",
+   "start": "2021",
+   "end": "2024",
+   "source": "p12591",
+   "locator": "クラブ所属履歴 > 「2021-22 八王子」〜「2023-24 八王子」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 749に対応）"
+  },
+  {
+   "career_id": "C003809",
+   "person_id": "P000719",
+   "organization_id": "ORG000101",
+   "start": "2024",
+   "end": "2025",
+   "source": "p12591",
+   "locator": "クラブ所属履歴 > 「2024-25 鹿児島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 725に対応）"
+  },
+  {
+   "career_id": "C003810",
+   "person_id": "P000719",
+   "organization_id": "ORG000202",
+   "start": "2025",
+   "end": "2026",
+   "source": "p12591",
+   "locator": "クラブ所属履歴 > 「2025-26 福島」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 711に対応）"
+  },
+  {
+   "career_id": "C003811",
+   "person_id": "P000719",
+   "organization_id": "ORG000067",
+   "start": "2026",
+   "end": "",
+   "source": "p12591",
+   "locator": "クラブ所属履歴 > 「2026-27 熊本」",
+   "summary": "B.LEAGUE公式の所属履歴（略称は公式順位表でTeamID 724に対応）。2026-27在籍中（B.ONE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003812",
+   "person_id": "P000082",
+   "organization_id": "ORG000224",
+   "start": "2026",
+   "end": "",
+   "source": "matsumoto",
+   "locator": "クラブ所属履歴 > 2026-27 香川",
+   "summary": "B.LEAGUE公式プロフィールのクラブ所属履歴（2026-27 香川、在籍中）。B.ONE公式の2026-27選手一覧にも掲載"
+  }
+ ],
+ "corrections": [
+  {
+   "career_id": "C002823",
+   "new_start": "2026",
+   "new_end": "2027",
+   "source": "kagawa_left",
+   "locator": "香川 2026-27 退団済 > ファイ パプ月瑠",
+   "reason": "B.LEAGUE公式の香川2026-27「退団済」一覧に掲載（2026-27シーズン中に退団）"
+  }
+ ],
+ "holds": [
+  {
+   "name": "平 寿哉",
+   "description": "出身校：B.LEAGUE公式プロフィールに記載なし、クラブの発表でも確認できず",
+   "next_check": "クラブ公式の加入発表で確認"
+  },
+  {
+   "name": "髙木 拓海",
+   "description": "出身校：B.LEAGUE公式プロフィールに記載なし、クラブの発表でも確認できず",
+   "next_check": "クラブ公式の加入発表で確認"
+  },
+  {
+   "name": "今野 海輝",
+   "description": "出身校：B.LEAGUE公式プロフィールに記載なし、クラブの発表でも確認できず",
+   "next_check": "クラブ公式の加入発表で確認"
+  },
+  {
+   "name": "宮田 諭",
+   "description": "出身校：B.LEAGUE公式プロフィールに記載なし、クラブの発表でも確認できず",
+   "next_check": "クラブ公式の加入発表で確認"
+  },
+  {
+   "name": "權藤 隼斗",
+   "description": "出身校：B.LEAGUE公式プロフィールに記載なし、クラブの発表でも確認できず",
+   "next_check": "クラブ公式の加入発表で確認"
+  },
+  {
+   "name": "ジュフ・伴馬",
+   "description": "出身校：B.LEAGUE公式プロフィールに記載なし、クラブの発表でも確認できず",
+   "next_check": "クラブ公式の加入発表で確認"
+  },
+  {
+   "name": "ファイ パプ月瑠",
+   "description": "香川退団後の所属：B.LEAGUE公式プロフィールに記載なし。記録しない",
+   "next_check": ""
+  }
+ ]
+}
