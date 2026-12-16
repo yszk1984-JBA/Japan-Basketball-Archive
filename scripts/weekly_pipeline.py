@@ -144,7 +144,7 @@ def candidate(spec: Spec) -> None:
             errors.append(f"{f['organization_id']}: MasterにないOrganization")
         ev("Organization", f["organization_id"], f["field"], f["value"], f["source"], f["locator"], f["summary"], f.get("note", ""))
     for f in d.get("person_facts", []):
-        if f["person_id"] not in people:
+        if f["person_id"] not in people and f["person_id"] not in {n["person_id"] for n in d.get("new_persons", [])}:
             errors.append(f"{f['person_id']}: MasterにないPerson")
         ev("Person", f["person_id"], f["field"], f["value"], f["source"], f["locator"], f["summary"], f.get("note", ""))
     corrections = []
