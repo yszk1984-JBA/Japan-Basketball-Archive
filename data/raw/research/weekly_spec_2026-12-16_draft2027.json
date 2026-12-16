@@ -1,0 +1,2520 @@
+{
+ "batch": "058",
+ "sprint": "043",
+ "date": "2026-12-16",
+ "prefix": "B58W1",
+ "title": "B.LEAGUE DRAFT 2027 志望選手（2026年12月15日付リスト）",
+ "tier": "Tier 1",
+ "tier_reason": "B.LEAGUE公式の志望選手リストの記載をそのまま登録（氏名・生年月日・所属団体・志望選手であること）。既存の9人は氏名と生年月日がMasterと一致",
+ "sources": {
+  "draftlist": {
+   "title": "ドラフト志望選手リストの公示（B.LEAGUE DRAFT 2027、2026年12月15日付）",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/news/draftlist/"
+  }
+ },
+ "new_persons": [
+  {
+   "person_id": "P000720",
+   "name": "南口 皐",
+   "birth_date": "2003-05-19",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「南口 皐」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「南口 皐」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000721",
+   "name": "白石 亮平",
+   "birth_date": "2005-03-20",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「白石 亮平」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「白石 亮平」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000722",
+   "name": "安河内 ジャスティン",
+   "birth_date": "2004-03-21",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「安河内 ジャスティン」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「安河内 ジャスティン」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000723",
+   "name": "土屋 来嵐",
+   "birth_date": "2004-06-05",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「土屋 来嵐」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「土屋 来嵐」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000724",
+   "name": "フェイヒー カレン 洋真",
+   "birth_date": "2005-10-20",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「フェイヒー カレン 洋真」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「フェイヒー カレン 洋真」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000725",
+   "name": "城戸 賢心",
+   "birth_date": "2004-08-29",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「城戸 賢心」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「城戸 賢心」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000726",
+   "name": "髙橋 亮介",
+   "birth_date": "2004-07-15",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙橋 亮介」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙橋 亮介」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000727",
+   "name": "広瀬 孝一",
+   "birth_date": "2005-08-16",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「広瀬 孝一」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「広瀬 孝一」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000728",
+   "name": "鎌田 殊吏葉",
+   "birth_date": "2005-06-03",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鎌田 殊吏葉」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鎌田 殊吏葉」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000729",
+   "name": "重井 史士",
+   "birth_date": "2004-06-28",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「重井 史士」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「重井 史士」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000730",
+   "name": "ベネディクト 研一郎",
+   "birth_date": "2008-06-04",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ベネディクト 研一郎」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ベネディクト 研一郎」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000731",
+   "name": "アービー カリル 寿喜亜",
+   "birth_date": "2003-11-28",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「アービー カリル 寿喜亜」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「アービー カリル 寿喜亜」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000732",
+   "name": "木村 祐誠",
+   "birth_date": "2003-09-11",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「木村 祐誠」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「木村 祐誠」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000733",
+   "name": "ルイス・ロバートソン",
+   "birth_date": "2003-12-03",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ルイス・ロバートソン」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ルイス・ロバートソン」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000734",
+   "name": "岸田 虎之介",
+   "birth_date": "2006-06-25",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岸田 虎之介」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岸田 虎之介」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000735",
+   "name": "中武 陸",
+   "birth_date": "2004-09-07",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中武 陸」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中武 陸」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000736",
+   "name": "下山 瑛司",
+   "birth_date": "2004-08-16",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「下山 瑛司」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「下山 瑛司」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000737",
+   "name": "組崎 マテウス",
+   "birth_date": "2004-05-21",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「組崎 マテウス」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「組崎 マテウス」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000738",
+   "name": "本田 蕗以",
+   "birth_date": "2008-08-02",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「本田 蕗以」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「本田 蕗以」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000739",
+   "name": "喜多 海斗",
+   "birth_date": "2003-07-01",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「喜多 海斗」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「喜多 海斗」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000740",
+   "name": "勝元 アウス",
+   "birth_date": "2006-12-15",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「勝元 アウス」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「勝元 アウス」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000741",
+   "name": "佐々木 響也",
+   "birth_date": "2003-09-24",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「佐々木 響也」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「佐々木 響也」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000742",
+   "name": "伊藤 陽海",
+   "birth_date": "2004-08-23",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「伊藤 陽海」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「伊藤 陽海」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000743",
+   "name": "古澤 然",
+   "birth_date": "2005-02-19",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「古澤 然」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「古澤 然」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000744",
+   "name": "永田 瑞樹",
+   "birth_date": "2004-09-16",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「永田 瑞樹」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「永田 瑞樹」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000745",
+   "name": "萩原 慎吾",
+   "birth_date": "2004-12-08",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「萩原 慎吾」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「萩原 慎吾」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000746",
+   "name": "西村 宗大",
+   "birth_date": "2005-03-31",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「西村 宗大」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「西村 宗大」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000747",
+   "name": "石原 史隆",
+   "birth_date": "2002-04-24",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石原 史隆」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石原 史隆」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000748",
+   "name": "白石 裕己",
+   "birth_date": "2003-07-22",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「白石 裕己」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「白石 裕己」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000749",
+   "name": "江口 桜平",
+   "birth_date": "2005-09-17",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「江口 桜平」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「江口 桜平」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000750",
+   "name": "片原 飛斗",
+   "birth_date": "2004-07-09",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「片原 飛斗」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「片原 飛斗」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000751",
+   "name": "柄澤 日向",
+   "birth_date": "2005-01-21",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「柄澤 日向」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「柄澤 日向」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000752",
+   "name": "塚田 大聖",
+   "birth_date": "2004-07-01",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「塚田 大聖」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「塚田 大聖」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000753",
+   "name": "緒方 耀太",
+   "birth_date": "2004-08-29",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「緒方 耀太」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「緒方 耀太」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000754",
+   "name": "伊藤 勇ジャスティン",
+   "birth_date": "2004-01-22",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「伊藤 勇ジャスティン」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「伊藤 勇ジャスティン」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000755",
+   "name": "鬼澤 伸太朗",
+   "birth_date": "2004-06-29",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鬼澤 伸太朗」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鬼澤 伸太朗」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000756",
+   "name": "鈴木 隆太",
+   "birth_date": "2005-02-10",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鈴木 隆太」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鈴木 隆太」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000757",
+   "name": "三浦 健一",
+   "birth_date": "2004-09-07",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「三浦 健一」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「三浦 健一」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000758",
+   "name": "山口 隼",
+   "birth_date": "2004-04-20",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山口 隼」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山口 隼」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000759",
+   "name": "角野 寛伍",
+   "birth_date": "2004-08-24",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「角野 寛伍」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「角野 寛伍」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000760",
+   "name": "山田 哲汰",
+   "birth_date": "2004-07-17",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山田 哲汰」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山田 哲汰」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000761",
+   "name": "髙山 鈴琉",
+   "birth_date": "2004-07-26",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙山 鈴琉」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙山 鈴琉」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000762",
+   "name": "石口 直",
+   "birth_date": "2005-01-09",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石口 直」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石口 直」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000763",
+   "name": "新郷 礼音",
+   "birth_date": "2007-12-03",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「新郷 礼音」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「新郷 礼音」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000764",
+   "name": "加藤 律輝",
+   "birth_date": "2004-06-30",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「加藤 律輝」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「加藤 律輝」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000765",
+   "name": "坂口 大和",
+   "birth_date": "2004-05-17",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂口 大和」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂口 大和」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000766",
+   "name": "大江 悠斗",
+   "birth_date": "2004-04-09",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「大江 悠斗」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「大江 悠斗」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000767",
+   "name": "溝上 恵大",
+   "birth_date": "2004-04-25",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「溝上 恵大」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「溝上 恵大」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000768",
+   "name": "久井 理稔",
+   "birth_date": "2004-05-23",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「久井 理稔」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「久井 理稔」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000769",
+   "name": "朝田 健心",
+   "birth_date": "2004-10-09",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「朝田 健心」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「朝田 健心」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000770",
+   "name": "上野山 波空",
+   "birth_date": "2005-02-05",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「上野山 波空」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「上野山 波空」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000771",
+   "name": "小田 健太",
+   "birth_date": "2004-06-09",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「小田 健太」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「小田 健太」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000772",
+   "name": "櫻井 空良",
+   "birth_date": "2004-04-06",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「櫻井 空良」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「櫻井 空良」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000773",
+   "name": "塚本 夏生",
+   "birth_date": "2004-06-01",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「塚本 夏生」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「塚本 夏生」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000774",
+   "name": "堀川 海",
+   "birth_date": "2004-11-17",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「堀川 海」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「堀川 海」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000775",
+   "name": "武藤 俊太朗",
+   "birth_date": "2005-02-04",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「武藤 俊太朗」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「武藤 俊太朗」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000776",
+   "name": "深谷 ナナ",
+   "birth_date": "2004-04-30",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「深谷 ナナ」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「深谷 ナナ」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000777",
+   "name": "芦田 真人",
+   "birth_date": "2004-05-29",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「芦田 真人」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「芦田 真人」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000778",
+   "name": "広瀬 洸生",
+   "birth_date": "2004-10-04",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「広瀬 洸生」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「広瀬 洸生」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000779",
+   "name": "比嘉 一竣",
+   "birth_date": "2004-06-10",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「比嘉 一竣」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「比嘉 一竣」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000780",
+   "name": "岡村 翼",
+   "birth_date": "2004-09-02",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岡村 翼」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岡村 翼」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000781",
+   "name": "齋藤 晴",
+   "birth_date": "2004-10-23",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「齋藤 晴」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「齋藤 晴」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000782",
+   "name": "関 峻作",
+   "birth_date": "2004-07-13",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「関 峻作」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「関 峻作」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000783",
+   "name": "坂上 颯歩",
+   "birth_date": "2004-09-14",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂上 颯歩」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂上 颯歩」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000784",
+   "name": "髙木 来希",
+   "birth_date": "2004-04-19",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙木 来希」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙木 来希」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000785",
+   "name": "石井 凜太郎",
+   "birth_date": "2004-05-01",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石井 凜太郎」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石井 凜太郎」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000786",
+   "name": "嶋本 昇太",
+   "birth_date": "2004-05-22",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「嶋本 昇太」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「嶋本 昇太」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000787",
+   "name": "高田 笙",
+   "birth_date": "2001-10-11",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「高田 笙」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「高田 笙」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000788",
+   "name": "岸本 拓也",
+   "birth_date": "2005-02-25",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岸本 拓也」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岸本 拓也」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000789",
+   "name": "住吉 大和",
+   "birth_date": "2005-01-13",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「住吉 大和」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「住吉 大和」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000790",
+   "name": "天内 悠斗",
+   "birth_date": "2004-04-06",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「天内 悠斗」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「天内 悠斗」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000791",
+   "name": "副島 成翔",
+   "birth_date": "2004-12-09",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「副島 成翔」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「副島 成翔」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000792",
+   "name": "坂本 康成",
+   "birth_date": "2004-10-12",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂本 康成」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂本 康成」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000793",
+   "name": "内山 遥樹",
+   "birth_date": "2005-03-04",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「内山 遥樹」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「内山 遥樹」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000794",
+   "name": "中川 知定真",
+   "birth_date": "2004-10-29",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中川 知定真」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中川 知定真」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000795",
+   "name": "尾﨑 匠朗",
+   "birth_date": "2005-02-02",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「尾﨑 匠朗」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「尾﨑 匠朗」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000796",
+   "name": "横山 蒼太",
+   "birth_date": "2004-06-08",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「横山 蒼太」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「横山 蒼太」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000797",
+   "name": "直井 隼也",
+   "birth_date": "2005-01-07",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「直井 隼也」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「直井 隼也」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000798",
+   "name": "ルーニー 慧",
+   "birth_date": "2005-01-06",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ルーニー 慧」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ルーニー 慧」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000799",
+   "name": "柳澤 舜",
+   "birth_date": "2004-11-17",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「柳澤 舜」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「柳澤 舜」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000800",
+   "name": "梶谷 崇太",
+   "birth_date": "2005-01-02",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「梶谷 崇太」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「梶谷 崇太」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000801",
+   "name": "鍋田 憲伸",
+   "birth_date": "2004-04-07",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鍋田 憲伸」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鍋田 憲伸」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000802",
+   "name": "山﨑 成隆",
+   "birth_date": "2004-10-31",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山﨑 成隆」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山﨑 成隆」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000803",
+   "name": "濱田 卓也",
+   "birth_date": "2004-04-23",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「濱田 卓也」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「濱田 卓也」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000804",
+   "name": "山﨑 慎之助",
+   "birth_date": "2004-04-07",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山﨑 慎之助」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山﨑 慎之助」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000805",
+   "name": "中馬 空輝",
+   "birth_date": "2004-04-11",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中馬 空輝」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中馬 空輝」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000806",
+   "name": "樋口ジョセフ ファライ翔",
+   "birth_date": "2004-04-15",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「樋口ジョセフ ファライ翔」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「樋口ジョセフ ファライ翔」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000807",
+   "name": "境 アリーム",
+   "birth_date": "2004-07-13",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「境 アリーム」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「境 アリーム」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000808",
+   "name": "八重樫 ショーン龍",
+   "birth_date": "2004-10-06",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「八重樫 ショーン龍」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「八重樫 ショーン龍」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000809",
+   "name": "内藤 晴樹",
+   "birth_date": "2004-06-07",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「内藤 晴樹」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「内藤 晴樹」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000810",
+   "name": "楾 ルイス",
+   "birth_date": "2008-01-01",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「楾 ルイス」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「楾 ルイス」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000811",
+   "name": "山内 リザク 琉衣",
+   "birth_date": "2005-03-11",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山内 リザク 琉衣」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山内 リザク 琉衣」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  },
+  {
+   "person_id": "P000812",
+   "name": "小田 晟",
+   "birth_date": "2004-08-07",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「小田 晟」",
+   "birth_locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「小田 晟」 > 生年月日",
+   "birth_summary": "B.LEAGUE公式の志望選手リストで生年月日を確認"
+  }
+ ],
+ "new_orgs": [
+  {
+   "organization_id": "ORG000791",
+   "name": "国際基督教大学"
+  },
+  {
+   "organization_id": "ORG000792",
+   "name": "埼玉工業大学"
+  },
+  {
+   "organization_id": "ORG000793",
+   "name": "金沢工業大学"
+  },
+  {
+   "organization_id": "ORG000794",
+   "name": "Bob Jones University"
+  },
+  {
+   "organization_id": "ORG000795",
+   "name": "Dalton State College"
+  },
+  {
+   "organization_id": "ORG000796",
+   "name": "阪南大学"
+  },
+  {
+   "organization_id": "ORG000797",
+   "name": "星槎道都大学"
+  },
+  {
+   "organization_id": "ORG000798",
+   "name": "同志社大学"
+  },
+  {
+   "organization_id": "ORG000799",
+   "name": "静岡産業大学"
+  },
+  {
+   "organization_id": "ORG000800",
+   "name": "玉川大学"
+  },
+  {
+   "organization_id": "ORG000801",
+   "name": "流通科学大学"
+  }
+ ],
+ "careers": [
+  {
+   "career_id": "C003813",
+   "person_id": "P000721",
+   "organization_id": "ORG000031",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「白石 亮平」 > 所属団体「拓殖大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月15日公示時点）"
+  },
+  {
+   "career_id": "C003814",
+   "person_id": "P000722",
+   "organization_id": "ORG000791",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「安河内 ジャスティン」 > 所属団体「国際基督教大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月15日公示時点）"
+  },
+  {
+   "career_id": "C003815",
+   "person_id": "P000723",
+   "organization_id": "ORG000018",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「土屋 来嵐」 > 所属団体「専修大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月15日公示時点）"
+  },
+  {
+   "career_id": "C003816",
+   "person_id": "P000725",
+   "organization_id": "ORG000136",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「城戸 賢心」 > 所属団体「早稲田大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月14日公示時点）"
+  },
+  {
+   "career_id": "C003817",
+   "person_id": "P000726",
+   "organization_id": "ORG000199",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙橋 亮介」 > 所属団体「明星大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月14日公示時点）"
+  },
+  {
+   "career_id": "C003818",
+   "person_id": "P000728",
+   "organization_id": "ORG000792",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鎌田 殊吏葉」 > 所属団体「埼玉工業大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月14日公示時点）"
+  },
+  {
+   "career_id": "C003819",
+   "person_id": "P000729",
+   "organization_id": "ORG000793",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「重井 史士」 > 所属団体「金沢工業大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月11日公示時点）"
+  },
+  {
+   "career_id": "C003820",
+   "person_id": "P000733",
+   "organization_id": "ORG000794",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ルイス・ロバートソン」 > 所属団体「Bob Jones University」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月8日公示時点）"
+  },
+  {
+   "career_id": "C003821",
+   "person_id": "P000735",
+   "organization_id": "ORG000400",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中武 陸」 > 所属団体「九州産業大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月7日公示時点）"
+  },
+  {
+   "career_id": "C003822",
+   "person_id": "P000736",
+   "organization_id": "ORG000136",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「下山 瑛司」 > 所属団体「早稲田大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月4日公示時点）"
+  },
+  {
+   "career_id": "C003823",
+   "person_id": "P000737",
+   "organization_id": "ORG000019",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「組崎 マテウス」 > 所属団体「日本経済大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月3日公示時点）"
+  },
+  {
+   "career_id": "C003824",
+   "person_id": "P000738",
+   "organization_id": "ORG000127",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「本田 蕗以」 > 所属団体「福岡大学附属大濠高等学校」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月3日公示時点）"
+  },
+  {
+   "career_id": "C003825",
+   "person_id": "P000741",
+   "organization_id": "ORG000795",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「佐々木 響也」 > 所属団体「Dalton State College」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月1日公示時点）"
+  },
+  {
+   "career_id": "C003826",
+   "person_id": "P000742",
+   "organization_id": "ORG000400",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「伊藤 陽海」 > 所属団体「九州産業大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年12月1日公示時点）"
+  },
+  {
+   "career_id": "C003827",
+   "person_id": "P000743",
+   "organization_id": "ORG000018",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「古澤 然」 > 所属団体「専修大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月30日公示時点）"
+  },
+  {
+   "career_id": "C003828",
+   "person_id": "P000744",
+   "organization_id": "ORG000796",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「永田 瑞樹」 > 所属団体「阪南大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月30日公示時点）"
+  },
+  {
+   "career_id": "C003829",
+   "person_id": "P000745",
+   "organization_id": "ORG000796",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「萩原 慎吾」 > 所属団体「阪南大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月30日公示時点）"
+  },
+  {
+   "career_id": "C003830",
+   "person_id": "P000746",
+   "organization_id": "ORG000301",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「西村 宗大」 > 所属団体「関西大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月27日公示時点）"
+  },
+  {
+   "career_id": "C003831",
+   "person_id": "P000749",
+   "organization_id": "ORG000797",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「江口 桜平」 > 所属団体「星槎道都大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月24日公示時点）"
+  },
+  {
+   "career_id": "C003832",
+   "person_id": "P000750",
+   "organization_id": "ORG000188",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「片原 飛斗」 > 所属団体「京都産業大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月24日公示時点）"
+  },
+  {
+   "career_id": "C003833",
+   "person_id": "P000751",
+   "organization_id": "ORG000798",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「柄澤 日向」 > 所属団体「同志社大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月24日公示時点）"
+  },
+  {
+   "career_id": "C003834",
+   "person_id": "P000752",
+   "organization_id": "ORG000124",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「塚田 大聖」 > 所属団体「明治大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月20日公示時点）"
+  },
+  {
+   "career_id": "C003835",
+   "person_id": "P000753",
+   "organization_id": "ORG000797",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「緒方 耀太」 > 所属団体「星槎道都大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月19日公示時点）"
+  },
+  {
+   "career_id": "C003836",
+   "person_id": "P000755",
+   "organization_id": "ORG000124",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鬼澤 伸太朗」 > 所属団体「明治大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月16日公示時点）"
+  },
+  {
+   "career_id": "C003837",
+   "person_id": "P000756",
+   "organization_id": "ORG000799",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鈴木 隆太」 > 所属団体「静岡産業大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月16日公示時点）"
+  },
+  {
+   "career_id": "C003838",
+   "person_id": "P000757",
+   "organization_id": "ORG000136",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「三浦 健一」 > 所属団体「早稲田大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月13日公示時点）"
+  },
+  {
+   "career_id": "C003839",
+   "person_id": "P000758",
+   "organization_id": "ORG000018",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山口 隼」 > 所属団体「専修大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月11日公示時点）"
+  },
+  {
+   "career_id": "C003840",
+   "person_id": "P000759",
+   "organization_id": "ORG000020",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「角野 寛伍」 > 所属団体「日本体育大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月5日公示時点）"
+  },
+  {
+   "career_id": "C003841",
+   "person_id": "P000760",
+   "organization_id": "ORG000121",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山田 哲汰」 > 所属団体「日本大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月4日公示時点）"
+  },
+  {
+   "career_id": "C003842",
+   "person_id": "P000761",
+   "organization_id": "ORG000016",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙山 鈴琉」 > 所属団体「中央大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月4日公示時点）"
+  },
+  {
+   "career_id": "C003843",
+   "person_id": "P000762",
+   "organization_id": "ORG000016",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石口 直」 > 所属団体「中央大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月4日公示時点）"
+  },
+  {
+   "career_id": "C003844",
+   "person_id": "P000764",
+   "organization_id": "ORG000018",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「加藤 律輝」 > 所属団体「専修大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月2日公示時点）"
+  },
+  {
+   "career_id": "C003845",
+   "person_id": "P000765",
+   "organization_id": "ORG000016",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂口 大和」 > 所属団体「中央大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月2日公示時点）"
+  },
+  {
+   "career_id": "C003846",
+   "person_id": "P000766",
+   "organization_id": "ORG000020",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「大江 悠斗」 > 所属団体「日本体育大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年11月2日公示時点）"
+  },
+  {
+   "career_id": "C003847",
+   "person_id": "P000767",
+   "organization_id": "ORG000196",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「溝上 恵大」 > 所属団体「関西学院大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月30日公示時点）"
+  },
+  {
+   "career_id": "C003848",
+   "person_id": "P000768",
+   "organization_id": "ORG000121",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「久井 理稔」 > 所属団体「日本大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月30日公示時点）"
+  },
+  {
+   "career_id": "C003849",
+   "person_id": "P000769",
+   "organization_id": "ORG000020",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「朝田 健心」 > 所属団体「日本体育大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月28日公示時点）"
+  },
+  {
+   "career_id": "C003850",
+   "person_id": "P000770",
+   "organization_id": "ORG000030",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「上野山 波空」 > 所属団体「青山学院大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月27日公示時点）"
+  },
+  {
+   "career_id": "C003851",
+   "person_id": "P000771",
+   "organization_id": "ORG000020",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「小田 健太」 > 所属団体「日本体育大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月26日公示時点）"
+  },
+  {
+   "career_id": "C003852",
+   "person_id": "P000772",
+   "organization_id": "ORG000441",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「櫻井 空良」 > 所属団体「東京成徳大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月23日公示時点）"
+  },
+  {
+   "career_id": "C003853",
+   "person_id": "P000773",
+   "organization_id": "ORG000020",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「塚本 夏生」 > 所属団体「日本体育大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月23日公示時点）"
+  },
+  {
+   "career_id": "C003854",
+   "person_id": "P000774",
+   "organization_id": "ORG000792",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「堀川 海」 > 所属団体「埼玉工業大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月21日公示時点）"
+  },
+  {
+   "career_id": "C003855",
+   "person_id": "P000775",
+   "organization_id": "ORG000124",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「武藤 俊太朗」 > 所属団体「明治大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月19日公示時点）"
+  },
+  {
+   "career_id": "C003856",
+   "person_id": "P000776",
+   "organization_id": "ORG000309",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「深谷 ナナ」 > 所属団体「上武大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月9日公示時点）"
+  },
+  {
+   "career_id": "C003857",
+   "person_id": "P000777",
+   "organization_id": "ORG000030",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「芦田 真人」 > 所属団体「青山学院大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月5日公示時点）"
+  },
+  {
+   "career_id": "C003858",
+   "person_id": "P000778",
+   "organization_id": "ORG000030",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「広瀬 洸生」 > 所属団体「青山学院大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月5日公示時点）"
+  },
+  {
+   "career_id": "C003859",
+   "person_id": "P000779",
+   "organization_id": "ORG000203",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「比嘉 一竣」 > 所属団体「国士舘大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月5日公示時点）"
+  },
+  {
+   "career_id": "C003860",
+   "person_id": "P000780",
+   "organization_id": "ORG000203",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岡村 翼」 > 所属団体「国士舘大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月5日公示時点）"
+  },
+  {
+   "career_id": "C003861",
+   "person_id": "P000781",
+   "organization_id": "ORG000096",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「齋藤 晴」 > 所属団体「山梨学院大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月5日公示時点）"
+  },
+  {
+   "career_id": "C003862",
+   "person_id": "P000782",
+   "organization_id": "ORG000203",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「関 峻作」 > 所属団体「国士舘大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月2日公示時点）"
+  },
+  {
+   "career_id": "C003863",
+   "person_id": "P000783",
+   "organization_id": "ORG000203",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂上 颯歩」 > 所属団体「国士舘大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月1日公示時点）"
+  },
+  {
+   "career_id": "C003864",
+   "person_id": "P000784",
+   "organization_id": "ORG000214",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙木 来希」 > 所属団体「名古屋学院大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年10月1日公示時点）"
+  },
+  {
+   "career_id": "C003865",
+   "person_id": "P000785",
+   "organization_id": "ORG000168",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石井 凜太郎」 > 所属団体「天理大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月30日公示時点）"
+  },
+  {
+   "career_id": "C003866",
+   "person_id": "P000786",
+   "organization_id": "ORG000168",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「嶋本 昇太」 > 所属団体「天理大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月30日公示時点）"
+  },
+  {
+   "career_id": "C003867",
+   "person_id": "P000788",
+   "organization_id": "ORG000800",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岸本 拓也」 > 所属団体「玉川大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月28日公示時点）"
+  },
+  {
+   "career_id": "C003868",
+   "person_id": "P000789",
+   "organization_id": "ORG000207",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「住吉 大和」 > 所属団体「法政大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月25日公示時点）"
+  },
+  {
+   "career_id": "C003869",
+   "person_id": "P000790",
+   "organization_id": "ORG000166",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「天内 悠斗」 > 所属団体「筑波大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月25日公示時点）"
+  },
+  {
+   "career_id": "C003870",
+   "person_id": "P000791",
+   "organization_id": "ORG000166",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「副島 成翔」 > 所属団体「筑波大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月25日公示時点）"
+  },
+  {
+   "career_id": "C003871",
+   "person_id": "P000792",
+   "organization_id": "ORG000166",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂本 康成」 > 所属団体「筑波大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月25日公示時点）"
+  },
+  {
+   "career_id": "C003872",
+   "person_id": "P000793",
+   "organization_id": "ORG000212",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「内山 遥樹」 > 所属団体「駒澤大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月25日公示時点）"
+  },
+  {
+   "career_id": "C003873",
+   "person_id": "P000794",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中川 知定真」 > 所属団体「東海大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003874",
+   "person_id": "P000795",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「尾﨑 匠朗」 > 所属団体「東海大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003875",
+   "person_id": "P000796",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「横山 蒼太」 > 所属団体「東海大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003876",
+   "person_id": "P000797",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「直井 隼也」 > 所属団体「東海大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003877",
+   "person_id": "P000798",
+   "organization_id": "ORG000015",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ルーニー 慧」 > 所属団体「東海大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003878",
+   "person_id": "P000799",
+   "organization_id": "ORG000247",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「柳澤 舜」 > 所属団体「東洋大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003879",
+   "person_id": "P000800",
+   "organization_id": "ORG000424",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「梶谷 崇太」 > 所属団体「江戸川大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003880",
+   "person_id": "P000801",
+   "organization_id": "ORG000207",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鍋田 憲伸」 > 所属団体「法政大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003881",
+   "person_id": "P000802",
+   "organization_id": "ORG000212",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山﨑 成隆」 > 所属団体「駒澤大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月24日公示時点）"
+  },
+  {
+   "career_id": "C003882",
+   "person_id": "P000803",
+   "organization_id": "ORG000801",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「濱田 卓也」 > 所属団体「流通科学大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月18日公示時点）"
+  },
+  {
+   "career_id": "C003883",
+   "person_id": "P000804",
+   "organization_id": "ORG000189",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山﨑 慎之助」 > 所属団体「中京大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月17日公示時点）"
+  },
+  {
+   "career_id": "C003884",
+   "person_id": "P000805",
+   "organization_id": "ORG000189",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中馬 空輝」 > 所属団体「中京大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月17日公示時点）"
+  },
+  {
+   "career_id": "C003885",
+   "person_id": "P000807",
+   "organization_id": "ORG000093",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「境 アリーム」 > 所属団体「白鷗大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月7日公示時点）"
+  },
+  {
+   "career_id": "C003886",
+   "person_id": "P000808",
+   "organization_id": "ORG000093",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「八重樫 ショーン龍」 > 所属団体「白鷗大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月7日公示時点）"
+  },
+  {
+   "career_id": "C003887",
+   "person_id": "P000809",
+   "organization_id": "ORG000093",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「内藤 晴樹」 > 所属団体「白鷗大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月7日公示時点）"
+  },
+  {
+   "career_id": "C003888",
+   "person_id": "P000811",
+   "organization_id": "ORG000128",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山内 リザク 琉衣」 > 所属団体「大東文化大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月1日公示時点）"
+  },
+  {
+   "career_id": "C003889",
+   "person_id": "P000812",
+   "organization_id": "ORG000128",
+   "start": "",
+   "end": "",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「小田 晟」 > 所属団体「大東文化大学」",
+   "summary": "B.LEAGUE公式の志望選手リストの所属団体（2026年9月1日公示時点）"
+  }
+ ],
+ "corrections": [],
+ "person_facts": [
+  {
+   "person_id": "P000720",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月15日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「南口 皐」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000721",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月15日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「白石 亮平」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000722",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月15日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「安河内 ジャスティン」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000723",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月15日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「土屋 来嵐」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000724",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月15日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「フェイヒー カレン 洋真」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000534",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月14日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「佐古 竜誠」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000725",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月14日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「城戸 賢心」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000726",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月14日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙橋 亮介」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000727",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月14日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「広瀬 孝一」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000728",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月14日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鎌田 殊吏葉」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000537",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月14日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「福田 健人」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000392",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月14日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「佐伯 崚介」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000227",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月14日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「久岡 賢太郎」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000729",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月11日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「重井 史士」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000730",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月11日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ベネディクト 研一郎」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000731",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月9日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「アービー カリル 寿喜亜」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000732",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月9日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「木村 祐誠」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000733",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月8日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ルイス・ロバートソン」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000734",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月8日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岸田 虎之介」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000735",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月7日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中武 陸」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000553",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月4日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ニモ 正義」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000736",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月4日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「下山 瑛司」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000737",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月3日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「組崎 マテウス」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000738",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月3日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「本田 蕗以」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000739",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月2日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「喜多 海斗」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000740",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月1日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「勝元 アウス」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000741",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月1日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「佐々木 響也」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000742",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年12月1日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「伊藤 陽海」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000743",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月30日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「古澤 然」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000744",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月30日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「永田 瑞樹」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000745",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月30日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「萩原 慎吾」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000746",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月27日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「西村 宗大」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000747",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月26日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石原 史隆」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000748",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月25日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「白石 裕己」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000749",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「江口 桜平」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000750",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「片原 飛斗」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000328",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「新井 翔太」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000751",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「柄澤 日向」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000752",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月20日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「塚田 大聖」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000753",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月19日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「緒方 耀太」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000754",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月16日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「伊藤 勇ジャスティン」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000755",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月16日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鬼澤 伸太朗」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000756",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月16日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鈴木 隆太」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000757",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月13日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「三浦 健一」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000758",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月11日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山口 隼」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000759",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月5日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「角野 寛伍」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000760",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月4日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山田 哲汰」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000761",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月4日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙山 鈴琉」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000762",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月4日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石口 直」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000763",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月2日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「新郷 礼音」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000764",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月2日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「加藤 律輝」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000765",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月2日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂口 大和」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000766",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年11月2日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「大江 悠斗」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000767",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月30日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「溝上 恵大」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000768",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月30日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「久井 理稔」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000769",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月28日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「朝田 健心」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000770",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月27日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「上野山 波空」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000771",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月26日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「小田 健太」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000772",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月23日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「櫻井 空良」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000773",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月23日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「塚本 夏生」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000774",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月21日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「堀川 海」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000775",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月19日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「武藤 俊太朗」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000776",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月9日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「深谷 ナナ」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000777",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月5日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「芦田 真人」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000778",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月5日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「広瀬 洸生」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000779",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月5日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「比嘉 一竣」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000780",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月5日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岡村 翼」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000781",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月5日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「齋藤 晴」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000782",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月2日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「関 峻作」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000783",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月1日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂上 颯歩」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000784",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年10月1日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「髙木 来希」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000785",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月30日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「石井 凜太郎」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000786",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月30日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「嶋本 昇太」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000787",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月29日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「高田 笙」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000788",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月28日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「岸本 拓也」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000789",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月25日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「住吉 大和」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000790",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月25日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「天内 悠斗」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000791",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月25日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「副島 成翔」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000792",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月25日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「坂本 康成」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000793",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月25日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「内山 遥樹」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000794",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中川 知定真」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000795",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「尾﨑 匠朗」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000074",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「轟 琉維」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000796",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「横山 蒼太」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000797",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「直井 隼也」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000798",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「ルーニー 慧」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000799",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「柳澤 舜」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000800",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「梶谷 崇太」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000801",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「鍋田 憲伸」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000802",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月24日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山﨑 成隆」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000803",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月18日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「濱田 卓也」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000804",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月17日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山﨑 慎之助」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000805",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月17日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「中馬 空輝」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000806",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月16日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「樋口ジョセフ ファライ翔」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000718",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月15日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「權藤 隼斗」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000673",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月11日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「リヴァース 怜央」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000807",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月7日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「境 アリーム」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000808",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月7日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「八重樫 ショーン龍」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000809",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月7日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「内藤 晴樹」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000810",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月2日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「楾 ルイス」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000811",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月1日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「山内 リザク 琉衣」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  },
+  {
+   "person_id": "P000812",
+   "field": "draft",
+   "value": "B.LEAGUE DRAFT 2027 志望選手（2026年9月1日公示）",
+   "source": "draftlist",
+   "locator": "B.LEAGUE DRAFT 2027志望選手リスト（2026年12月15日付）> 氏名「小田 晟」 > 公示日",
+   "summary": "B.LEAGUE公式の志望選手リストに掲載（志望届を受理）"
+  }
+ ],
+ "career_facts": [],
+ "holds": [
+  {
+   "name": "南口 皐",
+   "description": "所属団体「Fantasista Ltd.」は学校かチームか分からないため、所属は登録していない（氏名・生年月日・志望は登録）",
+   "next_check": "所属団体の公式サイト等で確認"
+  },
+  {
+   "name": "ベネディクト 研一郎",
+   "description": "所属団体「Masters Academy International」は学校かチームか分からないため、所属は登録していない（氏名・生年月日・志望は登録）",
+   "next_check": "所属団体の公式サイト等で確認"
+  },
+  {
+   "name": "木村 祐誠",
+   "description": "所属団体「WRAITH」は学校かチームか分からないため、所属は登録していない（氏名・生年月日・志望は登録）",
+   "next_check": "所属団体の公式サイト等で確認"
+  },
+  {
+   "name": "岸田 虎之介",
+   "description": "所属団体「Pablo laso Academy」は学校かチームか分からないため、所属は登録していない（氏名・生年月日・志望は登録）",
+   "next_check": "所属団体の公式サイト等で確認"
+  },
+  {
+   "name": "高田 笙",
+   "description": "所属団体「Nuova Accademia di Belle Arti」は学校かチームか分からないため、所属は登録していない（氏名・生年月日・志望は登録）",
+   "next_check": "所属団体の公式サイト等で確認"
+  }
+ ]
+}
