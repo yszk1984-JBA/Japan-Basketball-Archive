@@ -272,7 +272,13 @@ def main() -> None:
                 "sourceIds": unique([row["source_id"] for row in career_evidence]),
             })
 
-        latest = public_careers[-1]
+        # 所属の記録がない人物（例：所属団体が書かれていないドラフト志望選手）は、志望などの事実をカードに出す。
+        if public_careers:
+            latest = public_careers[-1]
+            card_context = f"{latest['period']} · {latest['organization']}"
+        else:
+            draft_fact = next((row["candidate_value"] for row in person_evidence if row["field_name"] == "draft"), "")
+            card_context = draft_fact or "所属の記録なし"
         # Per-player locators: shared sources (e.g. one standings page used
         # for many players) otherwise show every other player's locators.
         player_locators: dict[str, list[str]] = defaultdict(list)
@@ -285,7 +291,7 @@ def main() -> None:
             "id": person_id,
             "slug": PUBLIC_SLUGS.get(person_id, person_id.lower()),
             "name": person["name"],
-            "cardContext": f"{latest['period']} · {latest['organization']}",
+            "cardContext": card_context,
             "dataStatus": "master",
             "approvalId": approval_by_person[person_id],
             "enrichmentApprovalIds": enrichment_by_person.get(person_id, []),
