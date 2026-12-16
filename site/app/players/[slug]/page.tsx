@@ -123,6 +123,7 @@ export default async function PlayerPage({ params }: { params: Promise<{ slug: s
               <h2>経歴の概要</h2>
             </div>
             <p>{summary.join('')}</p>
+            <p className="jbaListB-ganttUndated">出典で確認できた経歴だけをもとにまとめています。</p>
           </section>
         )}
 
