@@ -1,0 +1,25 @@
+{
+ "batch": "059",
+ "sprint": "044",
+ "date": "2026-12-21",
+ "prefix": "B59W1",
+ "title": "期限付移籍した選手の元クラブの所属終了（伊久江ロイ英輝・久岡幸太郎）",
+ "tier": "Tier 1",
+ "tier_reason": "現役選手のクラブ公式発表をそのまま記録（推定なし）。終了年はシーズン途中の退団の決まり（終了2027）に合わせる",
+ "sources": {
+  "kawasaki_25930": {"title": "伊久江ロイ英輝選手 期限付移籍のお知らせ", "publisher": "川崎ブレイブサンダース", "url": "https://kawasaki-bravethunders.com/news/detail/id=25930"},
+  "ibaraki_25789": {"title": "#14 久岡 幸太郎選手 期限付移籍のお知らせ", "publisher": "茨城ロボッツ", "url": "https://www.ibarakirobots.win/news/detail/id=25789"}
+ },
+ "corrections": [
+  {"career_id": "C001542", "new_start": "2025", "new_end": "2027", "source": "kawasaki_25930", "locator": "本文（2026-12-03発表）", "reason": "2026-27シーズン途中に愛媛オレンジバイキングスへ期限付移籍（移籍先はC003616で登録済み）。シーズン途中の退団は終了2027"},
+  {"career_id": "C000732", "new_start": "2023", "new_end": "2027", "source": "ibaraki_25789", "locator": "本文（2026-12-02発表）・経歴「2026年12月〜 金沢サムライズ（期限付移籍）」", "reason": "2026年12月1日付で金沢サムライズへ期限付移籍（移籍先はC003615で登録済み）。シーズン途中の退団は終了2027。開始2023はB.LEAGUE公式プロフィール（2023-24〜）どおりで変更しない"}
+ ],
+ "career_facts": [
+  {"career_id": "C001542", "field": "contract_type", "value": "2026-12に愛媛オレンジバイキングスへ期限付移籍（2026-27シーズン終了まで）", "source": "kawasaki_25930", "locator": "本文", "summary": "クラブ公式の発表"},
+  {"career_id": "C000732", "field": "contract_type", "value": "2026-12-01付で金沢サムライズへ期限付移籍", "source": "ibaraki_25789", "locator": "本文", "summary": "クラブ公式の発表"}
+ ],
+ "holds": [
+  {"name": "期限付移籍の記録方法の統一", "description": "石川裕大（C000844 宇都宮、終了2025／東京Z）など過去の期限付移籍は記録の仕方がまちまち。今回は「シーズン途中の退団は終了2027」に合わせた。過去分をそろえるかは別途判断", "next_check": "次回の週次チェック"},
+  {"name": "期限付移籍期間の満了", "description": "伊久江は2026-27シーズン終了まで、久岡は終了日の記載なし。満了後に元クラブへ戻る場合は新しいCareerで記録する", "next_check": "2027年5月以降"}
+ ]
+}
