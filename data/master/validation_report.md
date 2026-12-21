@@ -6,12 +6,12 @@
 
 - 検証：PASS
 - エラー：0件
-- Person：521件
-- Organization：436件
-- Career：2603件
-- Source：1349件
-- Evidence：9634件
-- Approval：25件
+- Person：766件
+- Organization：718件
+- Career：3663件
+- Source：2369件
+- Evidence：14228件
+- Approval：46件
 - Publication：4件
 
 ## エラー
