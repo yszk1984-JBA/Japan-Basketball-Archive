@@ -8734,7 +8734,7 @@ B43W1E0001,Career,C002891,organization_id,ORG000569,B43W1S0001,本文 > 「1993�
 B43W1E0002,Career,C002891,role,Player,B43W1S0001,本文 > 「1993年4月、横浜市立大道中学校に入学」,選手としての所属,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：高校・大学が一致）
 B43W1E0003,Career,C002892,organization_id,ORG000570,B43W1S0002,本文 > 「|中学校=南砺市立福野中学校」,Wikipedia日本語版の記事で出身中学校を確認（公式資料では未確認）,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0004,Career,C002892,role,Player,B43W1S0002,本文 > 「|中学校=南砺市立福野中学校」,選手としての所属,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
-B43W1E0005,Career,C002893,organization_id,ORG000571,B43W1S0003,本文 > 「コザ中学校から福岡第一高校に進学」,Wikipedia日本語版の記事で出身中学校を確認（公式資料では未確認）,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
+B43W1E0005,Career,C002893,organization_id,ORG000524,B43W1S0003,本文 > 「コザ中学校から福岡第一高校に進学」,Wikipedia日本語版の記事で出身中学校を確認（公式資料では未確認）,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0006,Career,C002893,role,Player,B43W1S0003,本文 > 「コザ中学校から福岡第一高校に進学」,選手としての所属,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0007,Career,C002894,organization_id,ORG000572,B43W1S0004,本文 > 「|中学校=神戸市立長峰中学校」,Wikipedia日本語版の記事で出身中学校を確認（公式資料では未確認）,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0008,Career,C002894,role,Player,B43W1S0004,本文 > 「|中学校=神戸市立長峰中学校」,選手としての所属,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
@@ -8774,7 +8774,7 @@ B43W1E0041,Career,C002911,organization_id,ORG000525,B43W1S0021,本文 > 「|中�
 B43W1E0042,Career,C002911,role,Player,B43W1S0021,本文 > 「|中学校=福岡市立西福岡中学校」,選手としての所属,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0043,Career,C002912,organization_id,ORG000525,B43W1S0022,本文 > 「中学校は福岡市立西福岡中学校 (福岡県) に進学」,Wikipedia日本語版の記事で出身中学校を確認（公式資料では未確認）,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0044,Career,C002912,role,Player,B43W1S0022,本文 > 「中学校は福岡市立西福岡中学校 (福岡県) に進学」,選手としての所属,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
-B43W1E0045,Career,C002913,organization_id,ORG000571,B43W1S0023,本文 > 「コザ中学校から福岡第一高校に進学」,Wikipedia日本語版の記事で出身中学校を確認（公式資料では未確認）,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
+B43W1E0045,Career,C002913,organization_id,ORG000524,B43W1S0023,本文 > 「コザ中学校から福岡第一高校に進学」,Wikipedia日本語版の記事で出身中学校を確認（公式資料では未確認）,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0046,Career,C002913,role,Player,B43W1S0023,本文 > 「コザ中学校から福岡第一高校に進学」,選手としての所属,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0047,Career,C002914,organization_id,ORG000587,B43W1S0024,本文 > 「| 中学校 = 吹田市立佐井寺中学校」,Wikipedia日本語版の記事で出身中学校を確認（公式資料では未確認）,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
 B43W1E0048,Career,C002914,role,Player,B43W1S0024,本文 > 「| 中学校 = 吹田市立佐井寺中学校」,選手としての所属,SUPPORTED,2026-11-21,公式未確認：Wikipedia日本語版（同一人物の確認：生年月日が一致）
