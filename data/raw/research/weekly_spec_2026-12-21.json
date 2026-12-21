@@ -1,0 +1,328 @@
+{
+ "batch": "060",
+ "sprint": "045",
+ "date": "2026-12-21",
+ "prefix": "B60W1",
+ "title": "B.PREMIER・B.ONE週次チェック（2026-12-21）",
+ "tier": "Tier 2",
+ "tier_reason": "新規Personと既存Masterの期間の訂正を含むため（Sprint 037・042と同じ扱い）",
+ "sources": {
+  "p8452": {
+   "title": "アイラ・ブラウン 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=8452"
+  },
+  "fuk_release": {
+   "title": "B.LEAGUE 2026-27シーズン選手契約解除（アイラ・ブラウン選手）のお知らせ",
+   "publisher": "福島ファイヤーボンズ",
+   "url": "https://firebonds.jp/news/detail/id=19270"
+  },
+  "chibaj_sign": {
+   "title": "2026-27シーズン アイラ・ブラウン選手契約締結のお知らせ",
+   "publisher": "千葉ジェッツ",
+   "url": "https://chibajets.jp/news/detail/id=27652"
+  },
+  "p20795": {
+   "title": "柳澤舜 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=20795"
+  },
+  "aomori_yanagisawa": {
+   "title": "【お知らせ】柳澤舜選手 りそなグループ Bリーグ 2026-27シーズン 特別指定選手登録について",
+   "publisher": "青森ワッツ",
+   "url": "https://aomori-wats.jp/news/detail/id=21371"
+  },
+  "p34486": {
+   "title": "横山蒼太 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=34486"
+  },
+  "kagawa_yokoyama": {
+   "title": "【香川ファイブアローズ】横山蒼太選手 2026-27シーズン 特別指定選手として加入のお知らせ",
+   "publisher": "株式会社ファイブアローズ（香川ファイブアローズ）",
+   "url": "https://prtimes.com/main/html/rd/p/000000765.000060406.html"
+  },
+  "p51000351": {
+   "title": "菅野陸 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000351"
+  },
+  "fuk_sugeno": {
+   "title": "B.LEAGUE 2026-27 シーズン 特別指定選手登録（菅野陸選手）のお知らせ",
+   "publisher": "福島ファイヤーボンズ",
+   "url": "https://firebonds.jp/news/detail/id=19309"
+  },
+  "p51000733": {
+   "title": "藤田照瑛 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000733"
+  },
+  "niigata_fujita": {
+   "title": "藤田 照瑛 選手加入のお知らせ",
+   "publisher": "新潟アルビレックスBB",
+   "url": "https://www.albirex.com/news/detail/id=25211"
+  },
+  "bbking_fujita": {
+   "title": "新潟が練習生の藤田照瑛を特別指定選手として登録…地元出身で新潟経営大在学中の22歳",
+   "publisher": "バスケットボールキング",
+   "url": "https://basketballking.jp/news/japan/20261218/648854.html"
+  },
+  "p33869": {
+   "title": "森田稀羅 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=33869"
+  },
+  "fe_morita": {
+   "title": "【2026-27シーズン】#2 森田稀羅 選手 登録のお知らせ",
+   "publisher": "ファイティングイーグルス名古屋",
+   "url": "https://www.fightingeagles.jp/news/detail/id=20709"
+  }
+ },
+ "new_persons": [
+  {
+   "person_id": "P000813",
+   "name": "菅野 陸",
+   "birth_date": "2006-03-08",
+   "source": "p51000351",
+   "locator": "基本情報 > 生年月日2006年3月8日｜20歳"
+  },
+  {
+   "person_id": "P000814",
+   "name": "藤田 照瑛",
+   "birth_date": "2004-07-08",
+   "source": "p51000733",
+   "locator": "基本情報 > 生年月日2004年7月8日｜22歳"
+  },
+  {
+   "person_id": "P000815",
+   "name": "森田 稀羅",
+   "birth_date": "2004-11-10",
+   "source": "p33869",
+   "locator": "基本情報 > 生年月日2004年11月10日｜22歳"
+  }
+ ],
+ "new_orgs": [
+  {
+   "organization_id": "ORG000802",
+   "name": "帝京安積高等学校"
+  },
+  {
+   "organization_id": "ORG000803",
+   "name": "新潟県立新潟工業高等学校"
+  },
+  {
+   "organization_id": "ORG000804",
+   "name": "新潟市立新潟柳都中学校"
+  }
+ ],
+ "careers": [
+  {
+   "career_id": "C003890",
+   "person_id": "P000813",
+   "organization_id": "ORG000202",
+   "start": "2023",
+   "end": "2024",
+   "source": "p51000351",
+   "locator": "クラブ所属履歴 > 「2023-24 福島」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表の経歴に「2024.1月～3月 福島ファイヤーボンズ特別指定選手」"
+  },
+  {
+   "career_id": "C003891",
+   "person_id": "P000813",
+   "organization_id": "ORG000202",
+   "start": "2025",
+   "end": "",
+   "source": "p51000351",
+   "locator": "クラブ所属履歴 > 「2025-26 福島」〜「2026-27 福島」",
+   "summary": "B.LEAGUE公式の所属履歴（2024-25は履歴になし）。クラブ公式の発表では2026-27シーズンの特別指定選手（2026-12-17）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003892",
+   "person_id": "P000813",
+   "organization_id": "ORG000802",
+   "start": "2021",
+   "end": "2024",
+   "source": "fuk_sugeno",
+   "locator": "プロフィール > 出身校：帝京安積高等学校",
+   "summary": "クラブ公式の発表で出身校を確認（生年月日がB.LEAGUE公式プロフィールと一致）",
+   "note": "推定値：生年月日から日本の学年制で算出（2006年3月8日生まれ＝2005年度生まれ → 高校2021年4月〜2024年3月）"
+  },
+  {
+   "career_id": "C003893",
+   "person_id": "P000813",
+   "organization_id": "ORG000096",
+   "start": "",
+   "end": "",
+   "source": "fuk_sugeno",
+   "locator": "経歴 > 2026年現在 山梨学院大学(在学中：3年生)",
+   "summary": "クラブ公式の発表で大学の在籍を確認。入学年は記録しない"
+  },
+  {
+   "career_id": "C003894",
+   "person_id": "P000814",
+   "organization_id": "ORG000052",
+   "start": "2026",
+   "end": "",
+   "source": "p51000733",
+   "locator": "クラブ所属履歴 > 「2026-27 新潟」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では特別指定選手として登録（2026-12-18）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003895",
+   "person_id": "P000814",
+   "organization_id": "ORG000803",
+   "start": "",
+   "end": "",
+   "source": "niigata_fujita",
+   "locator": "プロフィール > 出身校：新潟県立新潟工業高等学校",
+   "summary": "クラブ公式の発表で出身校を確認（生年月日がB.LEAGUE公式プロフィールと一致）。期間はHOLD（経歴の「2021-23」が生年月日からの学年と合わない）"
+  },
+  {
+   "career_id": "C003896",
+   "person_id": "P000814",
+   "organization_id": "ORG000105",
+   "start": "2023",
+   "end": "",
+   "source": "niigata_fujita",
+   "locator": "経歴 > 2023-　新潟経営大学(在学中)",
+   "summary": "クラブ公式の発表の経歴で大学の在籍と開始年を確認"
+  },
+  {
+   "career_id": "C003897",
+   "person_id": "P000814",
+   "organization_id": "ORG000804",
+   "start": "",
+   "end": "",
+   "source": "bbking_fujita",
+   "locator": "本文：新潟市立新潟柳都中学校時代には令和元年度全国中学校体育大会第49回全国中学校バスケットボール大会に出場",
+   "summary": "スポーツメディアの記事。同じ記事の高校（新潟県立新潟工業高校）・大学（新潟経営大学）がクラブ公式の発表と一致",
+   "note": "公式未確認：バスケットボールキング（2026-12-18）"
+  },
+  {
+   "career_id": "C003898",
+   "person_id": "P000815",
+   "organization_id": "ORG000180",
+   "start": "2026",
+   "end": "",
+   "source": "p33869",
+   "locator": "クラブ所属履歴 > 「2026-27 FE名古屋」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では2026-27シーズンの特別指定選手として登録（2026-12-18）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003899",
+   "person_id": "P000815",
+   "organization_id": "ORG000124",
+   "start": "",
+   "end": "",
+   "source": "fe_morita",
+   "locator": "プロフィール > 出身校：明治大学",
+   "summary": "クラブ公式の発表で出身校を確認（生年月日がB.LEAGUE公式プロフィールと一致）。入学年は記録しない"
+  },
+  {
+   "career_id": "C003900",
+   "person_id": "P000799",
+   "organization_id": "ORG000182",
+   "start": "2026",
+   "end": "",
+   "source": "p20795",
+   "locator": "クラブ所属履歴 > 「2026-27 青森」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では2026-27シーズンの特別指定選手として登録（2026-12-17）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003901",
+   "person_id": "P000799",
+   "organization_id": "ORG000127",
+   "start": "2020",
+   "end": "2023",
+   "source": "aomori_yanagisawa",
+   "locator": "プロフィール > 経歴：福岡大学附属大濠高等学校 → 東洋大学（在学中）",
+   "summary": "クラブ公式の発表で高校を確認（生年月日がMasterと一致）",
+   "note": "推定値：生年月日から日本の学年制で算出（2004年11月17日生まれ＝2004年度生まれ → 高校2020年4月〜2023年3月）"
+  },
+  {
+   "career_id": "C003902",
+   "person_id": "P000796",
+   "organization_id": "ORG000224",
+   "start": "2026",
+   "end": "",
+   "source": "p34486",
+   "locator": "クラブ所属履歴 > 「2026-27 香川」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブの発表では2026-27シーズンの特別指定選手として加入（2026-12-18）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003903",
+   "person_id": "P000611",
+   "organization_id": "ORG000118",
+   "start": "2026",
+   "end": "",
+   "source": "p8452",
+   "locator": "クラブ所属履歴 > 「2026-27 千葉J」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表で選手契約の締結を確認（2026-12-15）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  }
+ ],
+ "corrections": [
+  {
+   "career_id": "C003302",
+   "new_start": "2026",
+   "new_end": "2027",
+   "source": "fuk_release",
+   "locator": "本文：短期契約を結んでいた #33 アイラ・ブラウン選手と選手契約を解除（2026-12-02）",
+   "reason": "福島ファイヤーボンズ公式の発表で2026-27シーズン中の契約解除を確認（B.LEAGUE公式プロフィールも「2026-27 福島」の後に「2026-27 千葉J」）"
+  }
+ ],
+ "person_facts": [
+  {
+   "person_id": "P000611",
+   "field": "birth_date",
+   "value": "1982-08-03",
+   "source": "p8452",
+   "locator": "基本情報 > 生年月日1982年8月3日｜44歳",
+   "summary": "B.LEAGUE公式プロフィールで生年月日を確認（Masterの値と一致。これまでの裏付けはWikipedia日本語版のみ）"
+  }
+ ],
+ "career_facts": [
+  {
+   "career_id": "C003878",
+   "field": "organization_id",
+   "value": "ORG000247",
+   "source": "aomori_yanagisawa",
+   "locator": "プロフィール > 経歴：… → 東洋大学（在学中）",
+   "summary": "クラブ公式の発表で大学の在籍を確認"
+  },
+  {
+   "career_id": "C003875",
+   "field": "organization_id",
+   "value": "ORG000015",
+   "source": "kagawa_yokoyama",
+   "locator": "プロフィール > 出身校：東海大学（在学中）",
+   "summary": "クラブの発表で大学の在籍を確認"
+  }
+ ],
+ "holds": [
+  {
+   "name": "藤田 照瑛",
+   "description": "新潟県立新潟工業高等学校の期間：クラブ公式の経歴は「2021-23」だが、生年月日（2004年7月8日＝2004年度生まれ）からは2020年4月入学となり合わない。表記の誤りが疑われるため期間を入れない（推定値も入れない）",
+   "next_check": "新潟工業高校・大会記録（全国大会のロスター）で在学期間を確認"
+  },
+  {
+   "name": "横山 蒼太",
+   "description": "出身高校：B.LEAGUE公式プロフィール・クラブの発表に記載なし",
+   "next_check": "東海大学・関東大学連盟の資料で確認"
+  },
+  {
+   "name": "森田 稀羅",
+   "description": "出身高校：クラブ公式の発表に記載なし（報道・明治大学の部のページに北陸学院高校とあるが、今回はクラブ公式で確認できるものだけを使う）",
+   "next_check": "明治大学バスケットボール部の公式ページを資料として使うか、Yuichiに確認"
+  },
+  {
+   "name": "菅野 陸",
+   "description": "中学校・ユース（福島ファイヤーボンズU15 2018-21）：クラブ公式の経歴にあるが、中学校名は記載なし。U15はクラブのユースチームとしての扱いが未決定のため記録しない",
+   "next_check": "中学校名を大会記録で確認。ユースチームの扱いをYuichiに確認"
+  },
+  {
+   "name": "アイラ・ブラウン",
+   "description": "福島（TeamID 711）の2026-27「退団済」一覧に載っていない（短期契約のため一覧に出ないと思われるが未確認）。終了年はクラブ公式の契約解除の発表で判断",
+   "next_check": "なし（参考）"
+  }
+ ]
+}
