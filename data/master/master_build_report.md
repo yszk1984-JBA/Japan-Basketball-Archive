@@ -40,15 +40,16 @@
 - `APP-AS042-20261215-01`：Approval Sprint 042（B.ONE週次チェック（2026-12-15）、batch_057 wave_01、新規6名・Career追加16件・期間訂正1件・新規Organization 0件、Tier 2）
 - `APP-AS043-20261216-01`：Approval Sprint 043（B.LEAGUE DRAFT 2027 志望選手（2026年12月15日付リスト）、batch_058 wave_01、新規93名・Career追加77件・期間訂正0件・新規Organization 11件、Tier 1）
 - `APP-AS044-20261221-01`：Approval Sprint 044（期限付移籍した選手の元クラブの所属終了（伊久江ロイ英輝・久岡幸太郎）、batch_059 wave_01、新規0名・Career追加0件・期間訂正2件・新規Organization 0件、Tier 1）
+- `APP-AS045-20261221-01`：Approval Sprint 045（B.PREMIER・B.ONE週次チェック（2026-12-21）、batch_060 wave_01、新規3名・Career追加14件・期間訂正1件・新規Organization 3件、Tier 2）
 
 ## MASTER件数
 
-- Person：766件
-- Organization：719件
-- Career：3663件
-- Source：2369件
-- Evidence：14228件
-- Approval：46件
+- Person：769件
+- Organization：721件
+- Career：3677件
+- Source：2382件
+- Evidence：14279件
+- Approval：47件
 
 訂正：2026-10-04 B.PREMIER選手6名の現所属Career期間（`corrections/2026-10-04_premier_current_club_periods.md`）。2026-10-03 河村勇輝のCareer期間（`corrections/2026-10-03_p000064_career_periods.md`）。2026-10-01 重複Organizationの統合（白鷗大学・富田高校、`corrections/2026-10-01_org_merge_hakuoh_tomita.md`）。
 
