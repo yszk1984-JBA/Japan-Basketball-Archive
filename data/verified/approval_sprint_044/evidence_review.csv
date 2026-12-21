@@ -1,0 +1,5 @@
+record_id,entity_type,entity_id,field_name,candidate_value,source_id,source_locator,evidence_summary,assessment,checked_at,issue_note
+B59W1E0001,Career,C001542,contract_type,2026-12に愛媛オレンジバイキングスへ期限付移籍（2026-27シーズン終了まで）,B59W1S0001,本文,クラブ公式の発表,SUPPORTED,2026-12-21,
+B59W1E0002,Career,C000732,contract_type,2026-12-01付で金沢サムライズへ期限付移籍,B59W1S0002,本文,クラブ公式の発表,SUPPORTED,2026-12-21,
+B59W1E0003,Career,C001542,end,2027,B59W1S0001,本文（2026-12-03発表）,2026-27シーズン途中に愛媛オレンジバイキングスへ期限付移籍（移籍先はC003616で登録済み）。シーズン途中の退団は終了2027,SUPPORTED,2026-12-21,
+B59W1E0004,Career,C000732,end,2027,B59W1S0002,本文（2026-12-02発表）・経歴「2026年12月〜 金沢サムライズ（期限付移籍）」,2026年12月1日付で金沢サムライズへ期限付移籍（移籍先はC003615で登録済み）。シーズン途中の退団は終了2027。開始2023はB.LEAGUE公式プロフィール（2023-24〜）どおりで変更しない,SUPPORTED,2026-12-21,
