@@ -4,6 +4,9 @@ import { siteUrl } from './app/site-url';
 // 旧ドメイン（japanbasketballarchive.com）へのアクセスをrosterline.jpへ301転送する。
 // CloudflareのRedirect Ruleでも転送しているが、Googlebotには転送されず200が返るケースが
 // 確認されたため（2026-10-08、Search ConsoleのURL検査）、アプリ側でも同じ転送を行う。
+// 2026-12-25に全ページを事前生成して静的ファイルとして配信する形に変えたため、このプログラムは
+// 静的ファイルが見つからないURL（404・下の内部キー等）でしか動かない。旧ドメインの転送は、
+// Cloudflare側（旧ドメインをWorkerから外し、Redirect Ruleだけで転送）で行う。
 const LEGACY_HOSTS = new Set(['japanbasketballarchive.com', 'www.japanbasketballarchive.com']);
 
 // vinextが出力する内部キー（例：/players/p000419:13vaz3c、/organizations/org000010:1r0gtlh:0）を

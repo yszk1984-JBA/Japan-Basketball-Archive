@@ -9,7 +9,6 @@ import {
   getOrganizationSourceIds,
   getSources,
   organizationDisplayName,
-  organizationSlugAliases,
   organizations,
   playerContext,
   type PublicOrganization,
@@ -197,10 +196,9 @@ function formatYearMonth(value: string): string {
 }
 
 export function generateStaticParams() {
-  return [
-    ...organizations.map((organization) => ({ slug: organization.slug })),
-    ...Object.keys(organizationSlugAliases).map((slug) => ({ slug })),
-  ];
+  // 旧URL（organizationSlugAliases）は事前生成しない。転送はpublic/_redirectsで行う（静的配信では
+  // permanentRedirectを書き出せないため）。
+  return organizations.map((organization) => ({ slug: organization.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {

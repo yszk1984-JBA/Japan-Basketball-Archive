@@ -22,7 +22,7 @@ const PRIVACY_UPDATED_AT = '2026-11-28';
 // lastmodは、各ページの内容の元になったMasterデータの承認日から決める（固定日付にしない）。
 // Googleはlastmodが実際の更新と一致している場合だけ参考にするため、承認日のないページ
 // （Candidateの選手）には付けない。changefreq・priorityはGoogleが使わないため出力しない。
-export default function sitemap(): MetadataRoute.Sitemap {
+export function buildSitemap(): MetadataRoute.Sitemap {
   const dataUpdatedAt = siteDataUpdatedAt();
 
   const playerPages: MetadataRoute.Sitemap = players.filter(isPlayerIndexable).map((player) => {

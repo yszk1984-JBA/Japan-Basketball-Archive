@@ -1,7 +1,7 @@
 'use client';
 /* oxlint-disable next/no-html-link-for-pages -- Hosted Vinext navigation requires full-page links for reliable route changes. */
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 export type TopSearchEntry = {
   readonly kind: 'player' | 'organization';
@@ -23,9 +23,35 @@ export function normalizeSearchText(value: string): string {
 
 // トップページの検索ボックス。入力に合わせて選手・組織の候補を表示し、
 // Enter（または「検索」）で選手一覧ページ（/players?q=…）の絞り込み結果に移動する。
-export function TopSearch({ entries }: { entries: readonly TopSearchEntry[] }) {
+// 検索候補は /search-index.json から、入力欄が使われたときに一度だけ読み込む
+// （全ページのHTMLに候補を埋め込まないため）。
+let searchIndexPromise: Promise<readonly TopSearchEntry[]> | null = null;
+function loadSearchIndex(): Promise<readonly TopSearchEntry[]> {
+  searchIndexPromise ??= fetch('/search-index.json')
+    .then((response) => (response.ok ? (response.json() as Promise<TopSearchEntry[]>) : []))
+    .catch(() => {
+      searchIndexPromise = null;
+      return [];
+    });
+  return searchIndexPromise;
+}
+
+export function TopSearch() {
   const [query, setQuery] = useState('');
+  const [entries, setEntries] = useState<readonly TopSearchEntry[]>([]);
+  const [wantsIndex, setWantsIndex] = useState(false);
   const normalized = normalizeSearchText(query);
+
+  useEffect(() => {
+    if (!wantsIndex) return;
+    let active = true;
+    void loadSearchIndex().then((loaded) => {
+      if (active) setEntries(loaded);
+    });
+    return () => {
+      active = false;
+    };
+  }, [wantsIndex]);
 
   const results = useMemo(() => {
     if (normalized === '') return [];
@@ -62,7 +88,11 @@ export function TopSearch({ entries }: { entries: readonly TopSearchEntry[] }) {
             placeholder="例：比江島慎、洛南高等学校、宇都宮ブレックス"
             autoComplete="off"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onFocus={() => setWantsIndex(true)}
+            onChange={(event) => {
+              setWantsIndex(true);
+              setQuery(event.target.value);
+            }}
             aria-controls="top-search-results"
           />
         </div>
