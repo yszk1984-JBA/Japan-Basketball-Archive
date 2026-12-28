@@ -1,0 +1,323 @@
+{
+ "batch": "061",
+ "sprint": "046",
+ "date": "2026-12-28",
+ "prefix": "B61W1",
+ "title": "B.PREMIER・B.ONE週次チェック（2026-12-28）",
+ "tier": "Tier 2",
+ "tier_reason": "新規Personを含むため（Sprint 037・042・045と同じ扱い）",
+ "sources": {
+  "p37481": {
+   "title": "深澤桜太 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=37481"
+  },
+  "gunma_fukasawa": {
+   "title": "深澤桜太 選手 特別指定選手として加入のお知らせ",
+   "publisher": "群馬クレインサンダーズ",
+   "url": "https://g-crane-thunders.jp/news/detail/id=22530"
+  },
+  "p51000735": {
+   "title": "山本真輝 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000735"
+  },
+  "osaka_yamamoto": {
+   "title": "【お知らせ】山本真輝選手(特別指定選手)加入",
+   "publisher": "大阪エヴェッサ",
+   "url": "https://www.evessa.com/news/detail/id=25176"
+  },
+  "p40870": {
+   "title": "松本星希 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=40870"
+  },
+  "fuk_matsumoto": {
+   "title": "B.LEAGUE 2026-27 シーズン 特別指定選手登録（松本星希選手）のお知らせ",
+   "publisher": "福島ファイヤーボンズ",
+   "url": "https://firebonds.jp/news/detail/id=19318"
+  },
+  "p37911": {
+   "title": "舘山洸騎 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=37911"
+  },
+  "nara_tateyama": {
+   "title": "#1 舘山洸騎選手（特別指定選手）加入のお知らせ",
+   "publisher": "バンビシャス奈良",
+   "url": "https://bambitious.jp/news/detail/id=22336"
+  },
+  "p51000457": {
+   "title": "轟琉維 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000457"
+  },
+  "saga_todoroki": {
+   "title": "#2 轟 琉維選手(特別指定選手)加入のお知らせ",
+   "publisher": "佐賀バルーナーズ",
+   "url": "https://ballooners.jp/news/detail/id=52758"
+  },
+  "p40560": {
+   "title": "深谷ナナ 選手プロフィール",
+   "publisher": "B.LEAGUE",
+   "url": "https://www.bleague.jp/roster_detail/?PlayerID=40560"
+  },
+  "aomori_fukaya": {
+   "title": "【お知らせ】深谷ナナ選手 りそなグループ Bリーグ 2026-27シーズン 特別指定選手登録について",
+   "publisher": "青森ワッツ",
+   "url": "https://aomori-wats.jp/news/detail/id=21375"
+  }
+ },
+ "new_persons": [
+  {
+   "person_id": "P000816",
+   "name": "深澤 桜太",
+   "birth_date": "2006-03-14",
+   "source": "p37481",
+   "locator": "基本情報 > 生年月日2006年3月14日｜20歳"
+  },
+  {
+   "person_id": "P000817",
+   "name": "山本 真輝",
+   "birth_date": "2006-01-21",
+   "source": "p51000735",
+   "locator": "基本情報 > 生年月日2006年1月21日｜20歳"
+  },
+  {
+   "person_id": "P000818",
+   "name": "松本 星希",
+   "birth_date": "2006-11-07",
+   "source": "p40870",
+   "locator": "基本情報 > 生年月日2006年11月7日｜20歳"
+  },
+  {
+   "person_id": "P000819",
+   "name": "舘山 洸騎",
+   "birth_date": "2005-11-17",
+   "source": "p37911",
+   "locator": "基本情報 > 生年月日2005年11月17日｜21歳"
+  }
+ ],
+ "new_orgs": [
+  {
+   "organization_id": "ORG000805",
+   "name": "大阪府立佐野高等学校"
+  },
+  {
+   "organization_id": "ORG000806",
+   "name": "大阪経済大学"
+  },
+  {
+   "organization_id": "ORG000807",
+   "name": "阪南大学高等学校"
+  },
+  {
+   "organization_id": "ORG000808",
+   "name": "The Skill Factory"
+  },
+  {
+   "organization_id": "ORG000809",
+   "name": "Lake Land College"
+  }
+ ],
+ "careers": [
+  {
+   "career_id": "C003904",
+   "person_id": "P000816",
+   "organization_id": "ORG000143",
+   "start": "2026",
+   "end": "",
+   "source": "p37481",
+   "locator": "クラブ所属履歴 > 「2026-27 群馬」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では特別指定選手として加入（2026-12-24）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003905",
+   "person_id": "P000816",
+   "organization_id": "ORG000016",
+   "start": "",
+   "end": "",
+   "source": "gunma_fukasawa",
+   "locator": "プロフィール > 出身校：中央大学（在学中）",
+   "summary": "クラブ公式の発表で大学の在籍を確認（生年月日がB.LEAGUE公式プロフィールと一致）。入学年は記録しない"
+  },
+  {
+   "career_id": "C003906",
+   "person_id": "P000817",
+   "organization_id": "ORG000142",
+   "start": "2026",
+   "end": "",
+   "source": "p51000735",
+   "locator": "クラブ所属履歴 > 「2026-27 大阪」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では特別指定選手として加入（2026-12-25）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003907",
+   "person_id": "P000817",
+   "organization_id": "ORG000805",
+   "start": "2021",
+   "end": "2024",
+   "source": "osaka_yamamoto",
+   "locator": "経歴 >（出身校）大阪府立佐野高等学校→大阪経済大学(在学中)",
+   "summary": "クラブ公式の発表で出身高校を確認（生年月日がB.LEAGUE公式プロフィールと一致）",
+   "note": "推定値：生年月日から日本の学年制で算出（2006年1月21日生まれ＝2005年度生まれ → 高校2021年4月〜2024年3月）"
+  },
+  {
+   "career_id": "C003908",
+   "person_id": "P000817",
+   "organization_id": "ORG000806",
+   "start": "",
+   "end": "",
+   "source": "osaka_yamamoto",
+   "locator": "経歴 >（出身校）大阪府立佐野高等学校→大阪経済大学(在学中)",
+   "summary": "クラブ公式の発表で大学の在籍を確認。入学年は記録しない"
+  },
+  {
+   "career_id": "C003909",
+   "person_id": "P000818",
+   "organization_id": "ORG000202",
+   "start": "2026",
+   "end": "",
+   "source": "p40870",
+   "locator": "クラブ所属履歴 > 「2026-27 福島」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では2026-27シーズンの特別指定選手（2026-12-21）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003910",
+   "person_id": "P000818",
+   "organization_id": "ORG000807",
+   "start": "2022",
+   "end": "2025",
+   "source": "fuk_matsumoto",
+   "locator": "プロフィール > 出身校：阪南大学高等学校",
+   "summary": "クラブ公式の発表で出身高校を確認（生年月日がB.LEAGUE公式プロフィールと一致）",
+   "note": "推定値：生年月日から日本の学年制で算出（2006年11月7日生まれ＝2006年度生まれ → 高校2022年4月〜2025年3月）"
+  },
+  {
+   "career_id": "C003911",
+   "person_id": "P000818",
+   "organization_id": "ORG000188",
+   "start": "",
+   "end": "",
+   "source": "fuk_matsumoto",
+   "locator": "経歴 > 2026年現在 京都産業大学(在学中：2年生)",
+   "summary": "クラブ公式の発表で大学の在籍を確認。入学年は記録しない"
+  },
+  {
+   "career_id": "C003912",
+   "person_id": "P000819",
+   "organization_id": "ORG000171",
+   "start": "2026",
+   "end": "",
+   "source": "p37911",
+   "locator": "クラブ所属履歴 > 「2026-27 奈良」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では2026-27シーズンの特別指定選手として加入（2026-12-25）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003913",
+   "person_id": "P000819",
+   "organization_id": "ORG000808",
+   "start": "2023",
+   "end": "2024",
+   "source": "nara_tateyama",
+   "locator": "経歴 > 2023-24　The Skill Factory",
+   "summary": "クラブ公式の発表の経歴（生年月日がB.LEAGUE公式プロフィールと一致）。表記どおりのシーズン"
+  },
+  {
+   "career_id": "C003914",
+   "person_id": "P000819",
+   "organization_id": "ORG000809",
+   "start": "2024",
+   "end": "2026",
+   "source": "nara_tateyama",
+   "locator": "経歴 > 2024-26　Lake Land College",
+   "summary": "クラブ公式の発表の経歴。表記どおりのシーズン"
+  },
+  {
+   "career_id": "C003915",
+   "person_id": "P000074",
+   "organization_id": "ORG000048",
+   "start": "2026",
+   "end": "",
+   "source": "p51000457",
+   "locator": "クラブ所属履歴 > 「2026-27 佐賀」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では2026-27シーズンの特別指定選手として加入（2026-12-25、経歴「2026- 佐賀バルーナーズ 特別指定選手」）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）。2025-26のCareer（C000264）とは別の在籍"
+  },
+  {
+   "career_id": "C003916",
+   "person_id": "P000776",
+   "organization_id": "ORG000182",
+   "start": "2026",
+   "end": "",
+   "source": "p40560",
+   "locator": "クラブ所属履歴 > 「2026-27 青森」",
+   "summary": "B.LEAGUE公式の所属履歴。クラブ公式の発表では2026-27シーズンの特別指定選手として登録（2026-12-24）。2026-27在籍中（B.LEAGUE公式の選手一覧にも掲載）"
+  },
+  {
+   "career_id": "C003917",
+   "person_id": "P000776",
+   "organization_id": "ORG000233",
+   "start": "2020",
+   "end": "2023",
+   "source": "aomori_fukaya",
+   "locator": "プロフィール > 経歴：福島県立福島南高等学校→上武大学（在学中）",
+   "summary": "クラブ公式の発表で出身高校を確認（生年月日がMasterと一致）",
+   "note": "推定値：生年月日から日本の学年制で算出（2004年4月30日生まれ＝2004年度生まれ → 高校2020年4月〜2023年3月）"
+  }
+ ],
+ "corrections": [],
+ "person_facts": [],
+ "career_facts": [
+  {
+   "career_id": "C003856",
+   "field": "organization_id",
+   "value": "ORG000309",
+   "source": "aomori_fukaya",
+   "locator": "プロフィール > 経歴：… → 上武大学（在学中）",
+   "summary": "クラブ公式の発表で大学の在籍を確認"
+  },
+  {
+   "career_id": "C000262",
+   "field": "organization_id",
+   "value": "ORG000015",
+   "source": "saga_todoroki",
+   "locator": "プロフィール > 出身校：福岡第一高校-東海大学(在学中)",
+   "summary": "クラブ公式の発表で大学の在籍を確認"
+  },
+  {
+   "career_id": "C000261",
+   "field": "organization_id",
+   "value": "ORG000010",
+   "source": "saga_todoroki",
+   "locator": "プロフィール > 出身校：福岡第一高校-東海大学(在学中)",
+   "summary": "クラブ公式の発表で出身高校を確認"
+  }
+ ],
+ "holds": [
+  {
+   "name": "深澤 桜太",
+   "description": "出身高校・中学校：B.LEAGUE公式プロフィール・クラブ公式の発表に記載なし",
+   "next_check": "中央大学・関東大学連盟の資料、大会記録で確認"
+  },
+  {
+   "name": "舘山 洸騎",
+   "description": "出身高校：クラブ公式の発表は「桜丘高等学校」とだけあり、どの学校か特定できない（Masterの桜丘高等学校 ORG000161 は愛知県の学校。本人の出身地は神奈川県）。同じ学校か確かめられないため登録しない。期間も入れない（The Skill Factory「2023-24」と生年月日からの卒業年 2024年3月が重なり、推定値の前提が確かでない）",
+   "next_check": "大会記録・報道で高校の所在地を確認し、ORG000161と同じか別の学校かをYuichiと決める"
+  },
+  {
+   "name": "山本 真輝／松本 星希／深谷 ナナ",
+   "description": "中学校：クラブ公式の発表に記載なし",
+   "next_check": "大会記録（全国中学校大会・ジュニアウインターカップ）で確認"
+  },
+  {
+   "name": "轟 琉維",
+   "description": "参考：既存のアルバルク東京のCareer（C000263）は 2025〜2025（暦年で記録）。B.LEAGUE公式の所属履歴・佐賀の発表では「2024-25」で、今の決まり（開始＝最初のシーズンの開始年）なら 2024〜2025。今回は訂正しない",
+   "next_check": "Yuichiに、C000263を2024〜2025に直すか確認"
+  },
+  {
+   "name": "深谷 ナナ",
+   "description": "参考：体重がクラブ公式の発表（80kg）とB.LEAGUE公式プロフィール（87kg）で違う。体重はMasterに入れていないため扱わない",
+   "next_check": "なし（参考）"
+  }
+ ]
+}
