@@ -151,6 +151,8 @@ export function isPlayerIndexable(player: { dataStatus: string; careers: readonl
 // highlights：「主な出身高校：〇〇（3人）、…」のような、ページ固有の要約（descriptionの末尾に付ける）。
 // クラブは「〇〇 選手」「〇〇 選手一覧」「〇〇 過去 選手」の検索が多い（Search Console 2026-11）ため、
 // タイトルに「選手一覧（現在・過去）」を入れる。学校は「〇〇 バスケ 有名 選手」型の検索が多いため「OB」を入れる。
+// 学校のdescriptionには「プロ選手・有名選手」を入れる（ウインターカップ2026で「〇〇 バスケ 有名 選手」の検索が増えたが、
+// 6〜8位でCTR 1%未満だったため。2026-12-30、学校ページ全体に適用し、前後で「有名 選手」型の検索のCTRを比べる）。
 // currentCount はクラブの現在の所属選手数（Master Dataで終了年のない所属）。descriptionの冒頭に使う。
 export function organizationPageMeta(
   organization: PublicOrganization,
@@ -167,7 +169,7 @@ export function organizationPageMeta(
     unknown: `${name}の在籍選手一覧（${playerCount}人）`,
   };
   const descriptions = {
-    school: `${organization.name}に在籍記録のある選手${playerCount}人の進路（大学・クラブ）と経歴を、出典とともに掲載しています。`,
+    school: `${organization.name}出身のプロ選手・有名選手など、在籍記録のある${playerCount}人の進路（大学・クラブ）と経歴を、出典とともに掲載しています。`,
     club: currentCount
       ? `${organization.name}の現在の所属選手${currentCount}人と、過去に在籍した選手${playerCount - currentCount}人の出身校・経歴を、出典とともに掲載しています。`
       : `${organization.name}に過去に在籍した選手${playerCount}人の出身校・経歴を、出典とともに掲載しています。`,
